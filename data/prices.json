@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T01:10:49.355263+00:00",
+  "lastUpdated": "2026-12-02T01:20:00.449272+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,126 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_f7432141",
+          "name": "Aula F75 Wireless Gaming Mechanical Keyboard - Cedar Green - Greywood Switch V3",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 12290,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Cedar-Green-keyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1796132200",
+          "url": "https://www.pakbyte.pk/products/aula-f75-wireless-gaming-mechanical-keyboard-cedar-green-greywood-switch-v3",
+          "history": [
+            12290
+          ]
+        },
+        {
+          "id": "pakbyte_0257a082",
+          "name": "Aula F75 75% Layout Wired Mechanical Gaming Keyboard - Thunder Black - Pink Switches",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 7490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/epomaker-x-aula-f75-black-keyboard-price-in-pakistan-pakbyte.webp?v=1796130074",
+          "url": "https://www.pakbyte.pk/products/aula-f75-75-layout-wired-mechanical-gaming-keyboard-thunder-black-pink-switches",
+          "history": [
+            7490
+          ]
+        },
+        {
+          "id": "pakbyte_3a72ccdb",
+          "name": "Aula F75 75% Layout Wired Mechanical Gaming Keyboard - Glacier Blue - Pink Switches",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 7490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-wired-version-glacier-blue-keyboard-price-in-pakistan-pakbyte.webp?v=1796113601",
+          "url": "https://www.pakbyte.pk/products/aula-f75-75-layout-wired-mechanical-gaming-keyboard-glacier-blue-pink-switches",
+          "history": [
+            7490
+          ]
+        },
+        {
+          "id": "pakbyte_d427d76c",
+          "name": "Aula F75 75% Layout Wired Mechanical Gaming Keyboard - White - Red Switches",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 7490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-wired-version-white-keyboard-price-in-pakistan-pakbyte_1.webp?v=1796111931",
+          "url": "https://www.pakbyte.pk/products/aula-f75-75-layout-wired-mechanical-gaming-keyboard-white",
+          "history": [
+            7490
+          ]
+        },
+        {
+          "id": "pakbyte_f0bd8bc5",
+          "name": "Aula F75 75% Layout Wired Mechanical Gaming Keyboard - Black - Blue Switches",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 7490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-wired-version-black-keyboard-price-in-pakistan-pakbyte_1.webp?v=1796111627",
+          "url": "https://www.pakbyte.pk/products/aula-f75-75-layout-wired-mechanical-gaming-keyboard-blue-switches",
+          "history": [
+            7490
+          ]
+        },
+        {
+          "id": "pakbyte_8f6f580a",
+          "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Black Contour - Turquoise Swit",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 17990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-Leobog-HI75C-Pro-Mechanical-Gaming-Aluminum-Keyboard-Black-Contour--Turquoise-Switches-Price-in-Pakistan-Pakbyte.jpg?v=1796109079",
+          "url": "https://www.pakbyte.pk/products/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-keyboard-black-contour-turquoise-switches",
+          "history": [
+            17990
+          ]
+        },
+        {
+          "id": "pakbyte_2a6ddc5c",
+          "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Vanilla Ice Cream - Star Vecto",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 16990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-vanilla-keyboard-price-in-pakistan-pakbyte.webp?v=1796107052",
+          "url": "https://www.pakbyte.pk/products/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-keyboard-vanilla-ice-cream-star-vector-switch",
+          "history": [
+            16990
+          ]
+        },
+        {
+          "id": "pakbyte_dce7ed67",
+          "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Baileys Irish Cream",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 17990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-keyboard-price-in-pakistan-pakbyte.webp?v=1796105026",
+          "url": "https://www.pakbyte.pk/products/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-keyboard-baileys-irish-cream",
+          "history": [
+            17990
+          ]
+        },
         {
           "id": "pakbyte_e202b1e8",
           "name": "Aula Leobog HI65 Tri-Mode Mechanical Keyboard - Silent Cotton Candy Switch - Obsidian Blac",
@@ -20,6 +140,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi65-tri-mode-aluminum-gasket-mechanical-keyboard-price-in-pakistan-pakbyte_7.webp?v=1796027748",
           "url": "https://www.pakbyte.pk/products/aula-leobog-hi65-tri-mode-mechanical-keyboard-silent-cotton-candy-switch-obsidian-black",
           "history": [
+            25990,
             25990
           ]
         },
@@ -35,6 +156,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi65-tri-mode-aluminum-gasket-mechanical-keyboard-price-in-pakistan-pakbyte_3.webp?v=1796027169",
           "url": "https://www.pakbyte.pk/products/aula-leobog-hi65-tri-mode-mechanical-keyboard-stardust-purple-jasper-switches",
           "history": [
+            25990,
             25990
           ]
         },
@@ -50,6 +172,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-LEOBOG-AMG65-Cyber-Star-Nights-Mechanical-Gaming-Keyboard-Price-in-Pakistan-Pakbyte.webp?v=1795852283",
           "url": "https://www.pakbyte.pk/products/aula-leobog-amg65-tri-mode-dual-screen-mechanical-gaming-keyboard-cyber-star-nights-jasper-switches",
           "history": [
+            21990,
             21990,
             21990,
             21990,
@@ -77,6 +200,7 @@
             21990,
             21990,
             21990,
+            21990,
             21990
           ]
         },
@@ -98,6 +222,7 @@
             21990,
             21990,
             21990,
+            21990,
             21990
           ]
         },
@@ -113,6 +238,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-24-s30gd-essential-monitor-s3-price-in-pakistan-pakbyte_1_963f80c4-8aeb-4de5-b694-20c83106560b.webp?v=1795795571",
           "url": "https://www.pakbyte.pk/products/samsung-27-s30gd-100hz-essential-monitor",
           "history": [
+            40990,
             40990,
             40990,
             40990,
@@ -144,6 +270,7 @@
             35990,
             35990,
             35990,
+            35990,
             35990
           ]
         },
@@ -159,6 +286,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-full-hd-1080p-ls27hg310eexxy-black-price-in-pakistan-pakbyte_1.webp?v=1795794393",
           "url": "https://www.pakbyte.pk/products/samsung-g3-g31h-ls27hg310euxen-27-fhd-ips-144hz-essential-monitor",
           "history": [
+            39490,
             39490,
             39490,
             39490,
@@ -190,6 +318,7 @@
             34990,
             34990,
             34990,
+            34990,
             34990
           ]
         },
@@ -205,6 +334,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-s70h-hdr-monitor-price-in-pakistan-pakbyte.jpg?v=1795792027",
           "url": "https://www.pakbyte.pk/products/samsung-32-viewfinity-s7-s70h-4k-uhd-monitor",
           "history": [
+            114990,
             114990,
             114990,
             114990,
@@ -236,6 +366,7 @@
             85990,
             85990,
             85990,
+            85990,
             85990
           ]
         },
@@ -251,6 +382,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-viewfinity-s6-price-in-pakistan-pakbyte_1.webp?v=1795790846",
           "url": "https://www.pakbyte.pk/products/samsung-27-viewfinity-s6-s60ud-series-qhd-100hz-monitor",
           "history": [
+            88990,
             88990,
             88990,
             88990,
@@ -282,6 +414,7 @@
             114990,
             114990,
             114990,
+            114990,
             114990
           ]
         },
@@ -297,6 +430,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-odyssey-g5-27-ls27fg502euxen-qhd-monitor-price-in-pakistan-pakbyte_1.webp?v=1795789575",
           "url": "https://www.pakbyte.pk/products/samsung-27-odyssey-g5-g50f-qhd-180hz-gaming-monitor",
           "history": [
+            93990,
             93990,
             93990,
             93990,
@@ -328,6 +462,7 @@
             164999,
             164999,
             164999,
+            164999,
             164999
           ]
         },
@@ -343,6 +478,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/samsung-odyssey-g5-g55c-27-gaming-monitor-price-in-pakistan-pakbyte_1.jpg?v=1795712424",
           "url": "https://www.pakbyte.pk/products/samsung-odyssey-g5-g55c-27-165hz-2k-1440p-qhd-va-curved-gaming-monitor",
           "history": [
+            73990,
             73990,
             73990,
             73990,
@@ -376,6 +512,7 @@
             86990,
             86990,
             86990,
+            86990,
             86990
           ]
         },
@@ -391,6 +528,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-TUF-GAMING-Radeon-RX-6800-OC-Edition_price-in-pakistan-pakbyte_1.webp?v=1795699616",
           "url": "https://www.pakbyte.pk/products/asus-tuf-gaming-radeon-rx-6800-oc-edition-graphics-card",
           "history": [
+            117990,
             117990,
             117990,
             117990,
@@ -426,6 +564,7 @@
             117990,
             117990,
             117990,
+            117990,
             117990
           ]
         },
@@ -441,6 +580,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-rog-strix-rx-6700-xt-price-in-pakistan-pakbyte_1.jpg?v=1795697941",
           "url": "https://www.pakbyte.pk/products/asus-rog-strix-radeon-rx-6700-xt-oc-edition-12gb-graphics-card",
           "history": [
+            99990,
             99990,
             99990,
             99990,
@@ -476,6 +616,7 @@
             104990,
             104990,
             104990,
+            104990,
             104990
           ]
         },
@@ -491,6 +632,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-RTX3060-Aorus-Elite-Master-8gb-Graphics-Card-Price-in-Pakistan-Pakbyte_1.jpg?v=1795696951",
           "url": "https://www.pakbyte.pk/products/gigabyte-aorus-geforce-rtx-3060-ti-master-8gb-graphics-card",
           "history": [
+            104990,
             104990,
             104990,
             104990,
@@ -526,6 +668,7 @@
             99990,
             99990,
             99990,
+            99990,
             99990
           ]
         },
@@ -541,6 +684,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-GeForce-RTX-2070-GAMING-8G-Graphics-Card-Price-in-Pakistan-Pakbyte_1.webp?v=1795677583",
           "url": "https://www.pakbyte.pk/products/gigabyte-geforce-rtx-2070-gaming-8gb-3x-fan-graphics-card",
           "history": [
+            74990,
             74990,
             74990,
             74990,
@@ -576,6 +720,7 @@
             74990,
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -591,6 +736,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-rtx-2060-super-8gb-graphics-card-price-in-pakistan-pakbyte_1.jpg?v=1795676559",
           "url": "https://www.pakbyte.pk/products/asus-geforce-rtx-2060-super-evo-8gb-gddr6-graphic-card",
           "history": [
+            79990,
             79990,
             79990,
             79990,
@@ -626,6 +772,7 @@
             56990,
             56990,
             56990,
+            56990,
             56990
           ]
         },
@@ -641,6 +788,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Nvidia-GTX1660S-Graphics-Card-Price-in-Pakistan-Pakbyte.jpg?v=1795674932",
           "url": "https://www.pakbyte.pk/products/nvidia-geforce-gtx-1660-super-6gb-gddr6-graphics-card",
           "history": [
+            55990,
             55990,
             55990,
             55990,
@@ -7081,8 +7229,8 @@
           "name": "AULA F75 Tri-Mode Mechanical Gaming Keyboard - Black Panel + Black/Dark Gray - Milk White ",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 12990,
-          "oldPrice": null,
+          "price": 11490,
+          "oldPrice": 12990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F75-Tri-Mode-Mechanical-Gaming-Keyboard-Price-in-Pakistan_2.webp?v=1790660770",
@@ -7099,7 +7247,7 @@
             12990,
             12990,
             12990,
-            12990
+            11490
           ]
         },
         {
@@ -8277,8 +8425,8 @@
           "name": "Aula F75 Gasket 75% Wireless Hot Swappable Mechanical Gaming Keyboard - White Contour - St",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12490,
-          "oldPrice": null,
+          "price": 13490,
+          "oldPrice": 12490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-white-contour-price-in-pakistan-Pakbyte.webp?v=1789629072",
@@ -8295,7 +8443,7 @@
             12490,
             12490,
             12490,
-            12490
+            13490
           ]
         },
         {
@@ -9949,7 +10097,7 @@
           "url": "https://www.pakbyte.pk/products/id-cooling-ware-310-argb-atx-pc-case-white",
           "history": [
             12990,
-            12990,
+            13499,
             13499,
             13499,
             13499,
@@ -9975,7 +10123,7 @@
           "url": "https://www.pakbyte.pk/products/id-cooling-ware-310-argb-atx-pc-case-black",
           "history": [
             12490,
-            12490,
+            13499,
             13499,
             13499,
             13499,
@@ -11274,7 +11422,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-CASING-GB-AC601G-WITH-4-ARGB-FANS-Price-in-Pakistan-Pakbyte_3.webp?v=1784745052",
           "url": "https://www.pakbyte.pk/products/gigabyte-aorus-c601-glass-mid-tower-computer-case-black",
           "history": [
-            81790,
+            73990,
             73990,
             73990,
             73990,
@@ -11300,7 +11448,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-aorus-c500-glass-e-atx-pc-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1784744611",
           "url": "https://www.pakbyte.pk/products/gigabyte-aorus-c500-glass-e-atx-mid-tower-pc-gaming-case-pre-installed-4x-argb-fans-black",
           "history": [
-            56790,
+            49990,
             49990,
             49990,
             49990,
@@ -11336,6 +11484,7 @@
             24490,
             24490,
             24490,
+            24490,
             24490
           ]
         },
@@ -11351,7 +11500,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-c500-panoramic-stealth-ice-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1784741519",
           "url": "https://www.pakbyte.pk/products/gigabyte-c500-panoramic-stealth-ice-atx-mid-tower-pc-gaming-case-pre-installed-4x-argb-fans-white",
           "history": [
-            25990,
+            24990,
             24990,
             24990,
             24990,
@@ -11377,7 +11526,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-c301-glass-white-casing-price-in-pakistan-pakbyte_1.jpg?v=1784741203",
           "url": "https://www.pakbyte.pk/products/gigabyte-c301-glass-argb-mid-tower-atx-case-white",
           "history": [
-            26490,
+            21990,
             21990,
             21990,
             21990,
@@ -11403,7 +11552,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-c301-glass-black-pc-casing-price-in-pakistan-pakbyte_1.jpg?v=1784740944",
           "url": "https://www.pakbyte.pk/products/gigabyte-c301-glass-argb-mid-tower-atx-case-black",
           "history": [
-            22990,
+            20990,
             20990,
             20990,
             20990,
@@ -11455,7 +11604,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-c201-panoramic-micro-atx-pc-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1784740244",
           "url": "https://www.pakbyte.pk/products/gigabyte-c201-panoramic-micro-atx-mid-tower-pc-gaming-case-pre-installed-3x-argb-fans-black",
           "history": [
-            17999,
+            16490,
             16490,
             16490,
             16490,
@@ -11481,7 +11630,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-CASING-GB-C200G-WITH-1-FAN-Price-in-Pakistan-Pakbyte_1.jpg?v=1784739851",
           "url": "https://www.pakbyte.pk/products/gigabyte-c200-glass-mid-tower-atx-case-with-1-argb-fan",
           "history": [
-            15490,
+            14490,
             14490,
             14490,
             14490,
@@ -11533,7 +11682,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-c103-glass-price-in-pakistan-pakbyte_1.webp?v=1784738983",
           "url": "https://www.pakbyte.pk/products/gigabyte-c103-glass-mid-tower-gaming-pc-case-with-1-argb-fan",
           "history": [
-            10990,
+            12990,
             12990,
             12990,
             12990,
@@ -18163,7 +18312,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Asus-Dual-RTX-2070-Graphics-Card-Price-in-Pakistan-Pakbyte_1.webp?v=1780500847",
           "url": "https://www.pakbyte.pk/products/asus-dual-geforce-rtx-2070-graphics-card",
           "history": [
-            67990,
+            74990,
             74990,
             74990,
             74990,
@@ -18189,7 +18338,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-RTX2060-graphics-card-price-in-pakistan-pakbyte_1.jpg?v=1780470886",
           "url": "https://www.pakbyte.pk/products/gigabyte-geforce-rtx-2060-oc-6g-graphics-card",
           "history": [
-            56990,
+            64990,
             64990,
             64990,
             64990,
@@ -20080,9 +20229,9 @@
           "name": "Aula F75 Gasket 75% Wireless Gaming Keyboard - Sea Salt Blue Graywood V3 Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13890,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 12490,
+          "oldPrice": 13890,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Gasket--Wireless-Gaming-Keyboard-Sea-Salt-Blue-Price-in-Pakistan-Pakbyte_1.jpg?v=1778400396",
           "url": "https://www.pakbyte.pk/products/aula-f75-gasket-75-wireless-gaming-keyboard-sea-salt-blue-graywood-v3-switch",
@@ -20098,7 +20247,7 @@
             13890,
             13890,
             13890,
-            13890
+            12490
           ]
         },
         {
@@ -20106,8 +20255,8 @@
           "name": "Aula F75  75% Wireless Gasket Mechanical Keyboard - Glacier Blue - Ice Vein Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12990,
-          "oldPrice": null,
+          "price": 12490,
+          "oldPrice": 12990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Glacier-Blue-Ice-vein-switch-price-in-pakistan-pakbyte.webp?v=1778311285",
@@ -20124,7 +20273,7 @@
             12990,
             12990,
             12990,
-            12990
+            12490
           ]
         },
         {
@@ -29137,7 +29286,7 @@
           "history": [
             37490,
             37490,
-            37490,
+            39990,
             39990,
             39990,
             39990,
@@ -34564,7 +34713,7 @@
           "category": "gpu",
           "price": 259999,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/inno3d-rtx-4070-ti-super-oc-x3-price-in-pakistan-pakbyte-2.jpg?v=1769532499",
           "url": "https://www.pakbyte.pk/products/inno3d-rtx-4070-ti-super-x3-oc-16gb-graphic-card",
@@ -39658,8 +39807,8 @@
           "name": "Aula F75 Max Wireless Side Engraved Mechanical Keyboard - Gradient Gray - Reaper Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 14990,
-          "oldPrice": null,
+          "price": 15490,
+          "oldPrice": 14990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Max-Wireless-Mechanical-Keyboard-Price-in-Pakistan-Pakbyte_6.webp?v=1766299277",
@@ -39676,7 +39825,7 @@
             14990,
             14990,
             14990,
-            14990
+            15490
           ]
         },
         {
@@ -39814,8 +39963,8 @@
           "name": "Aula F75 Wireless 75% Gasket Hot Swappable Side Engraved Custom Keyboard - Gradient Gray  ",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13490,
-          "oldPrice": null,
+          "price": 13790,
+          "oldPrice": 13490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-gradient-gray-keyboard-price-in-pakistan-pakbyte_1.jpg?v=1766254202",
@@ -39832,7 +39981,7 @@
             13490,
             13490,
             13490,
-            13490
+            13790
           ]
         },
         {
@@ -50949,7 +51098,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/logitech-g435-gaming-headset-gallery-2-1-blue-price-in-pakistan-pakbyte_5.webp?v=1762466356",
           "url": "https://www.pakbyte.pk/products/logitech-g435-lightspeed-wireless-gaming-headset-blue-and-raspberry",
           "history": [
-            14100,
+            19999,
             19999,
             19999,
             19999,
@@ -58307,7 +58456,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-rtx-3070-gaming-oc-price-in-pakistan-pakbyte_1.jpg?v=1756114967",
           "url": "https://www.pakbyte.pk/products/gigabyte-rtx-3070-gaming-oc-8g-graphic-card",
           "history": [
-            94990,
+            109990,
             109990,
             109990,
             109990,
@@ -58359,7 +58508,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-ventus-rtx-2070-price-in-pakistan-pakbyte_1.jpg?v=1756114339",
           "url": "https://www.pakbyte.pk/products/msi-ventus-rtx-2070-8gb-gdrr6-graphic-card",
           "history": [
-            67990,
+            74990,
             74990,
             74990,
             74990,
@@ -58385,7 +58534,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-gaming-x-2060-price-in-pakistan-pakbyte_1.jpg?v=1756114162",
           "url": "https://www.pakbyte.pk/products/msi-gaming-x-rtx-2060-super-8gb-gdrr6-graphic-card",
           "history": [
-            67999,
+            74990,
             74990,
             74990,
             74990,
@@ -58411,7 +58560,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-2060-graphic-card-price-in-pakistan_2.jpg?v=1756113909",
           "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-2060-ventus-oc-12gb-graphics-card",
           "history": [
-            54999,
+            63990,
             63990,
             63990,
             63990,
@@ -58437,7 +58586,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-gtx-1660-super-gaming-price-in-pakistan-pakbyte_2.jpg?v=1756113465",
           "url": "https://www.pakbyte.pk/products/gigabyte-gtx-1660-super-gaming-oc-6g-graphic-card",
           "history": [
-            50999,
+            56990,
             56990,
             56990,
             56990,
@@ -67870,7 +68019,7 @@
           "category": "gpu",
           "price": 200000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-Prime-GeForce-RTX-4070-Super-OC-Graphics-Card-12GB-GDDR6X-PakByte-Computers-26301339304003.jpg?v=1753670276",
           "url": "https://www.pakbyte.pk/products/asus-prime-geforce-rtx-4070-super-oc-graphics-card-12gb-gddr6x",
@@ -67896,7 +68045,7 @@
           "category": "gpu",
           "price": 235000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-GeForce-RTX-4070-Super-12GB-Gaming-X-Slim-Graphics-Card-PakByte-Computers-26301318561859.png?v=1753670276",
           "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-4070-super-12gb-gaming-x-slim-graphics-card",
@@ -67922,7 +68071,7 @@
           "category": "gpu",
           "price": 209999,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ZOTAC-GAMING-GeForce-RTX-4070-SUPER-TWIN-EDGE-OC-WHITE-Edition-12GB-GDDR6X-PakByte-Computers-26301135224899.jpg?v=1753670277",
           "url": "https://www.pakbyte.pk/products/zotac-gaming-geforce-rtx-4070-super-twin-edge-oc-white-edition-12gb-gddr6x",
@@ -69412,7 +69561,7 @@
             7490,
             7490,
             7490,
-            7490,
+            6990,
             6990,
             6990,
             6990,
@@ -69438,7 +69587,7 @@
             7490,
             7490,
             7490,
-            7490,
+            6990,
             6990,
             6990,
             6990,
@@ -70061,7 +70210,7 @@
           "history": [
             14490,
             14490,
-            14490,
+            15290,
             15290,
             15290,
             15290,
@@ -71900,7 +72049,7 @@
           "category": "gpu",
           "price": 294790,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-Dual-GeForce-RTX-4070-Ti-SUPER-OC-Edition-16GB-GDDR6X-Gaming-Graphics-Card-PakByte-Computers-26068111392835.webp?v=1748004226",
           "url": "https://www.pakbyte.pk/products/asus-dual-geforce-rtx-4070-ti-super-oc-edition-16gb-gddr6x-gaming-graphics-card",
@@ -73049,7 +73198,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G435-Lightspeed-Wireless-Gaming-Headset-Off-White-And-Lilac-PakByte-Computers-26034650349635.jpg?v=1748004392",
           "url": "https://www.pakbyte.pk/products/logitech-g435-lightspeed-wireless-gaming-headset-off-white-and-lilac",
           "history": [
-            14100,
+            19999,
             19999,
             19999,
             19999,
@@ -75591,7 +75740,7 @@
           "brand": "Sapphire",
           "category": "gpu",
           "price": 144999,
-          "oldPrice": 134999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sapphire-Nitro-AMD-Radeon-RX-6900-XT-16GB-Graphics-Card-PakByte-Computers-25915726299203.jpg?v=1768138198",
@@ -75607,7 +75756,7 @@
             134999,
             134999,
             134999,
-            134999,
+            144999,
             144999
           ]
         },
@@ -75675,7 +75824,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sapphire-Nitro-Radeon-RX-6700-XT-12GB-Graphics-Card-PakByte-Computers-25915621408835.jpg?v=1753671602",
           "url": "https://www.pakbyte.pk/products/sapphire-nitro-radeon-rx-6700-xt-12gb-graphics-card",
           "history": [
-            93999,
+            99990,
             99990,
             99990,
             99990,
@@ -84103,7 +84252,7 @@
             13890,
             13890,
             13890,
-            13890,
+            14999,
             14999,
             14999,
             14999,
@@ -86460,7 +86609,7 @@
           "category": "gpu",
           "price": 229750,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-GeForce-RTX-4070-Super-12GB-Ventus-2X-OC-Graphics-Card-PakByte-Computers-25846035349571.png?v=1753674294",
           "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-4070-ventus-2x-oc-12gb-graphics-card",
@@ -88389,7 +88538,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G335-Gaming-Headset-White-PakByte-Computers-25586718212163.jpg?v=1753674702",
           "url": "https://www.pakbyte.pk/products/logitech-g335-gaming-headset-white",
           "history": [
-            13000,
+            14999,
             14999,
             14999,
             14999,
@@ -92700,7 +92849,7 @@
           "category": "gpu",
           "price": 171999,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-RTX-4070-SUPER-VENTUS-2X-12GB-BLACK-PakByte-Computers-25556657602627.jpg?v=1753675464",
           "url": "https://www.pakbyte.pk/products/msi-rtx-4070-super-ventus-2x-12gb-black",
@@ -100837,7 +100986,7 @@
           "brand": "Sapphire",
           "category": "gpu",
           "price": 319999,
-          "oldPrice": 334790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sapphire-Nitro-AMD-Radeon-RX-7900-XTX-Vapor-X-24GB-Graphics-Card-PakByte-Computers-25050526580803.jpg?v=1753677189",
@@ -100853,7 +101002,7 @@
             334790,
             334790,
             334790,
-            334790,
+            319999,
             319999
           ]
         },
@@ -102034,7 +102183,7 @@
           "category": "gpu",
           "price": 319000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-TUF-NVIDIA-GeForce-RTX-4070-Ti-SUPER-OC-16-GB-GDDR6X-Graphics-Card-PakByte-Computers-25012374470723.jpg?v=1753677346",
           "url": "https://www.pakbyte.pk/products/asus-tuf-nvidia-geforce-rtx-4070-ti-super-oc-16-gb-gddr6x-graphics-card",
@@ -102060,7 +102209,7 @@
           "category": "gpu",
           "price": 229790,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-Dual-GeForce-RTX-4070-SUPER-EVO-OC-Edition-12GB-GDDR6X-Graphics-Card-PakByte-Computers-25012323713091.jpg?v=1753677346",
           "url": "https://www.pakbyte.pk/products/asus-dual-geforce-rtx™-4070-super-evo-oc-edition-12gb-gddr6x-graphics-card",
@@ -103906,7 +104055,7 @@
           "category": "gpu",
           "price": 192000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GALAX-GeForce-RTX-4070-Super-1-Click-OC-2X-Gaming-Graphics-Card-PakByte-Computers-24885118238787.jpg?v=1753677745",
           "url": "https://www.pakbyte.pk/products/galax-geforce-rtx™-4070-super-1-click-oc-2x-gaming-graphics-card",
@@ -107078,7 +107227,7 @@
           "category": "gpu",
           "price": 209999,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ZOTAC-GeForce-RTX-4070-Super-12GB-GDDR6-Graphics-Card-PakByte-Computers-24653047660611.jpg?v=1753678234",
           "url": "https://www.pakbyte.pk/products/zotac-geforce-rtx-4070-super-12gb-gddr6-graphics-card",
@@ -111147,6 +111296,7 @@
             74990,
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -112930,7 +113080,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G435-Lightspeed-Wireless-Gaming-Headset-Black-PakByte-Computers-24397808336963.webp?v=1753679232",
           "url": "https://www.pakbyte.pk/products/logitech-g435-lightspeed-wireless-gaming-headset-black",
           "history": [
-            18499,
+            19999,
             19999,
             19999,
             19999,
@@ -112956,7 +113106,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G335-Wired-Gaming-Headset-Black-PakByte-Computers-24397808009283.webp?v=1753679232",
           "url": "https://www.pakbyte.pk/products/logitech-g335-wired-gaming-headset-black",
           "history": [
-            13000,
+            14999,
             14999,
             14999,
             14999,
@@ -120281,8 +120431,8 @@
           "name": "Logitech G502 X Wired Gaming Mouse - Black",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 21999,
-          "oldPrice": null,
+          "price": 16999,
+          "oldPrice": 21999,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G502-X-Wired-Gaming-Mouse-Black-PakByte-Computers-24397665009731.webp?v=1753680378",
@@ -120299,7 +120449,7 @@
             21999,
             21999,
             21999,
-            21999
+            16999
           ]
         },
         {
@@ -123221,7 +123371,7 @@
           "category": "gpu",
           "price": 297000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-TUF-Gaming-GeForce-RTX-4070-Ti-OC-Graphic-Card-PakByte-Computers-24397615398979.webp?v=1753680923",
           "url": "https://www.pakbyte.pk/products/asus-tuf-gaming-rtx-4070-ti-oc-edition-gaming-graphics-card",
@@ -123325,7 +123475,7 @@
           "category": "gpu",
           "price": 347000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-ROG-Strix-GeForce-RTX-4070-Ti-OC-Edition-Gaming-Graphic-Card-PakByte-Computers-24397615431747.webp?v=1753680923",
           "url": "https://www.pakbyte.pk/products/asus-rog-strix-geforce-rtx-4070-ti-graphicscard",
@@ -125951,7 +126101,7 @@
           "category": "gpu",
           "price": 287000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-GeForce-RTX-4070-AERO-OC-12G-Graphics-Card-PakByte-Computers-24397551796291.webp?v=1753681458",
           "url": "https://www.pakbyte.pk/products/gigabyte-geforce-rtx-4070-aero-oc-12g-graphics-card",
@@ -126601,7 +126751,7 @@
           "category": "gpu",
           "price": 254000,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Manli-RTX-4070-Ti-Gallardo-12GB-Graphics-Card-PakByte-Computers-24397539541059.webp?v=1753681539",
           "url": "https://www.pakbyte.pk/products/manli-geforce-rtx-4070-ti-graphics-card",
@@ -136261,6 +136411,7 @@
             114990,
             114990,
             114990,
+            114990,
             114990
           ]
         },
@@ -136848,6 +136999,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/SAMSUNG-49-inch-Odyssey-G9-Gaming-Monitor-QHD-240hz-1000R-Curved-QLED-NVIDIA-G-SYNC-FreeSync-LC49G95TSSNXZA-Model-PakByte-Computers-24397135183939.jpg?v=1753683900",
           "url": "https://www.pakbyte.pk/products/samsung-49-inch-odyssey-g9-gaming-monitor-qhd-240hz-1000r-curved-qled-nvidia-g-sync-freesync-lc49g95tssnxza-model",
           "history": [
+            349990,
             349990,
             349990,
             349990,
@@ -154979,8 +155131,8 @@
       "verified": true,
       "products": [
         {
-          "id": "rbtechgames_894aab71",
-          "name": "Asus Tuf Gaming F16 2024 (FX607VU), Intel Core i5 210H, 16GB RAM, 1TB SSD, RTX 4050, 16&#8",
+          "id": "rbtechgames_e71f286b",
+          "name": "Asus Tuf Gaming F16 2024 (FX607VU), Intel Core 5 210H, 16GB RAM, 1TB SSD, RTX 4050, 16&#82",
           "brand": "ASUS",
           "category": "gpu",
           "price": 292999,
@@ -154990,8 +155142,6 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_asus_tuf_gaming_f16_2024_mecha_grey.webp",
           "url": "https://rbtechngames.com/product/asus-tuf-gaming-f16-2024-fx607vu-intel-core-i5-210h-16gb-ram-1tb-ssd-rtx-4050-16-fhd-144hz-ips-display-mecha-grey-used",
           "history": [
-            292999,
-            292999,
             292999
           ]
         },
@@ -155007,6 +155157,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_dell_alienware_15_da15265_nova_black.webp",
           "url": "https://rbtechngames.com/product/dell-alienware-15-da15265-amd-ryzen-7-260-16gb-ram-1tb-ssd-rtx-5050-15-3-fhd-144hz-ips-display-nova-black-used",
           "history": [
+            347999,
             347999,
             347999,
             347999
@@ -155026,6 +155177,7 @@
           "history": [
             369999,
             369999,
+            369999,
             369999
           ]
         },
@@ -155041,6 +155193,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_gigabyte_gtx_1660_super_6gb_oc.webp",
           "url": "https://rbtechngames.com/product/gigabyte-geforce-gtx-1660-super-oc-6gb-graphics-card-used",
           "history": [
+            57999,
             57999,
             57999,
             57999
@@ -155060,22 +155213,6 @@
           "history": [
             57999,
             57999,
-            57999
-          ]
-        },
-        {
-          "id": "rbtechgames_91115a2b",
-          "name": "Asus Tuf Gaming GeForce GTX 1660 Super 6GB Graphics Card – USED",
-          "brand": "ASUS",
-          "category": "gpu",
-          "price": 57999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_asus_tuf_gtx_1660_super_6gb.png",
-          "url": "https://rbtechngames.com/product/asus-tuf-gaming-geforce-gtx-1660-super-6gb-graphics-card-used",
-          "history": [
-            57999,
             57999,
             57999
           ]
@@ -155094,6 +155231,7 @@
           "history": [
             349999,
             349999,
+            349999,
             349999
           ]
         },
@@ -155109,6 +155247,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_zotac_rtx_3060_dual_fan.png",
           "url": "https://rbtechngames.com/product/zotac-geforce-rtx-3060-dual-fan-12gb-graphics-card-refurb",
           "history": [
+            104999,
             104999,
             104999,
             104999
@@ -155146,7 +155285,7 @@
           "brand": "Apacer",
           "category": "ram",
           "price": 152499,
-          "oldPrice": 154999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_apacer_nox_rgb_ddr5_black-scaled.png",
@@ -155162,7 +155301,7 @@
             154999,
             154999,
             154999,
-            154999,
+            152499,
             152499
           ]
         },
@@ -155692,7 +155831,7 @@
           "brand": "MSI",
           "category": "gpu",
           "price": 74999,
-          "oldPrice": 77999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_msi_rtx_2060_super_ventus.webp",
@@ -155708,7 +155847,7 @@
             77999,
             77999,
             77999,
-            77999,
+            74999,
             74999
           ]
         },
@@ -156758,7 +156897,7 @@
           "brand": "G.Skill",
           "category": "ram",
           "price": 174999,
-          "oldPrice": 179999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/06/rbtech_gskill_trident_z5_rgb_black.webp",
@@ -156774,7 +156913,7 @@
             179999,
             179999,
             179999,
-            179999,
+            174999,
             174999
           ]
         },
@@ -157564,7 +157703,7 @@
           "brand": "Lexar",
           "category": "storage",
           "price": 20499,
-          "oldPrice": 21499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_lexar_nq100.png",
@@ -157580,7 +157719,7 @@
             21499,
             21499,
             21499,
-            21499,
+            20499,
             20499
           ]
         },
@@ -157668,7 +157807,7 @@
           "brand": "Lexar",
           "category": "ram",
           "price": 284999,
-          "oldPrice": 299999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_lexar_ares_rgb_2nd_gen_ddr5.webp",
@@ -157684,7 +157823,7 @@
             299999,
             299999,
             299999,
-            299999,
+            284999,
             284999
           ]
         },
@@ -158110,7 +158249,7 @@
           "brand": "ASUS",
           "category": "gpu",
           "price": 294999,
-          "oldPrice": 299999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_asus_dual_rtx_5070_12gb.webp",
@@ -158126,7 +158265,7 @@
             299999,
             299999,
             299999,
-            299999,
+            294999,
             294999
           ]
         },
@@ -158240,7 +158379,7 @@
           "brand": "ASUS",
           "category": "gpu",
           "price": 69999,
-          "oldPrice": 74999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/11/rbtech_asus_dual_rtx_3050_oc_3.webp",
@@ -158256,7 +158395,7 @@
             74999,
             74999,
             74999,
-            74999,
+            69999,
             69999
           ]
         },
@@ -158266,7 +158405,7 @@
           "brand": "PNY",
           "category": "gpu",
           "price": 259999,
-          "oldPrice": 264999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_pny_rtx_5060_ti_epic-x-rgb-oc.webp",
@@ -158282,7 +158421,7 @@
             264999,
             264999,
             264999,
-            264999,
+            259999,
             259999
           ]
         },
@@ -158759,8 +158898,8 @@
           "name": "Asus TUF Gaming Radeon RX 9070 XT 16GB OC Graphics Card",
           "brand": "ASUS",
           "category": "gpu",
-          "price": 344999,
-          "oldPrice": null,
+          "price": 334999,
+          "oldPrice": 344999,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/07/rbtech_asus_tuf_gaming_rx_9070_xt_oc.webp",
@@ -158777,7 +158916,7 @@
             344999,
             344999,
             344999,
-            344999
+            334999
           ]
         },
         {
@@ -158863,8 +159002,8 @@
           "name": "AMD Ryzen 5 5600XT AM4 Desktop Processor &#8211; Tray",
           "brand": "AMD",
           "category": "cpu",
-          "price": 38499,
-          "oldPrice": null,
+          "price": 37499,
+          "oldPrice": 38499,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2020/11/amd-ryzen-5-5600x-2.jpg",
@@ -158881,7 +159020,7 @@
             38499,
             38499,
             38499,
-            38499
+            37499
           ]
         },
         {
@@ -158968,7 +159107,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 179999,
-          "oldPrice": 188999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/07/rbtech_zotac_rtx_5060_ti_8gb.jpg",
@@ -158984,7 +159123,7 @@
             188999,
             188999,
             188999,
-            188999,
+            179999,
             179999
           ]
         },
@@ -159004,7 +159143,7 @@
             724999,
             724999,
             724999,
-            724999,
+            699999,
             699999,
             699999,
             699999,
@@ -159108,7 +159247,7 @@
             3199999,
             3199999,
             3199999,
-            3199999,
+            2649999,
             2649999,
             2649999,
             2649999,
@@ -159190,7 +159329,7 @@
             284999,
             284999,
             284999,
-            284999,
+            309999,
             309999,
             309999,
             309999
@@ -159202,7 +159341,7 @@
           "brand": "Gigabyte",
           "category": "gpu",
           "price": 304999,
-          "oldPrice": 309999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/07/rbtech_gigabyte_rtx_5070_eagle_oc_ice_sff_12gb.webp",
@@ -159218,7 +159357,7 @@
             309999,
             309999,
             309999,
-            309999,
+            304999,
             304999
           ]
         },
@@ -159566,7 +159705,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 124999,
-          "oldPrice": 132499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/05/rbtech_zotac_rtx_5050_twin_edge.jpg",
@@ -159582,7 +159721,7 @@
             132499,
             132499,
             132499,
-            132499,
+            124999,
             124999
           ]
         },
@@ -160320,7 +160459,7 @@
           "brand": "Crucial",
           "category": "ram",
           "price": 319999,
-          "oldPrice": 324999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_crucial_pro_oc_ddr5_black.png",
@@ -160336,7 +160475,7 @@
             324999,
             324999,
             324999,
-            324999,
+            319999,
             319999
           ]
         },
@@ -160372,7 +160511,7 @@
           "brand": "Crucial",
           "category": "ram",
           "price": 319999,
-          "oldPrice": 324999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_crucial_pro_oc_ddr5_black.png",
@@ -160388,7 +160527,7 @@
             324999,
             324999,
             324999,
-            324999,
+            319999,
             319999
           ]
         },
@@ -160424,14 +160563,13 @@
           "brand": "Crucial",
           "category": "ram",
           "price": 169999,
-          "oldPrice": 179999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_crucial_pro_oc_ddr5_black.png",
           "url": "https://rbtechngames.com/product/crucial-pro-oc-32gb-2x16gb-6400mt-s-cl32-ddr5-desktop-memory-black-white",
           "history": [
             109999,
-            109999,
             179999,
             179999,
             179999,
@@ -160441,6 +160579,7 @@
             179999,
             179999,
             179999,
+            169999,
             169999
           ]
         },
@@ -160528,7 +160667,7 @@
           "brand": "ASUS",
           "category": "gpu",
           "price": 267499,
-          "oldPrice": 274999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_asus_dual_rtx_5060_ti_16gb_oc.webp",
@@ -160544,7 +160683,7 @@
             274999,
             274999,
             274999,
-            274999,
+            267499,
             267499
           ]
         },
@@ -160632,7 +160771,7 @@
           "brand": "Transcend",
           "category": "ram",
           "price": 64999,
-          "oldPrice": 74999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/01/rbtech_transcend_jetram_16gb_cudimm.jpg",
@@ -160648,7 +160787,7 @@
             74999,
             74999,
             74999,
-            74999,
+            64999,
             64999
           ]
         },
@@ -160772,7 +160911,7 @@
             874999,
             874999,
             874999,
-            874999,
+            749999,
             749999,
             749999,
             749999,
@@ -160944,7 +161083,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 259999,
-          "oldPrice": 269999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/11/rbtech_zotac_rtx_5060_ti_16gb_twin_Edge_oc_white.jpg",
@@ -160960,7 +161099,7 @@
             269999,
             269999,
             269999,
-            269999,
+            259999,
             259999
           ]
         },
@@ -161022,14 +161161,13 @@
           "brand": "MSI",
           "category": "ram",
           "price": 54999,
-          "oldPrice": 56999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/10/rbtech_msi_pro_b850-s_wifi6e.png",
           "url": "https://rbtechngames.com/product/msi-pro-b850-s-wifi6e-atx-am5-ddr5-gaming-motherboard",
           "history": [
             55999,
-            55999,
             56999,
             56999,
             56999,
@@ -161039,6 +161177,7 @@
             56999,
             56999,
             56999,
+            54999,
             54999
           ]
         },
@@ -161100,7 +161239,7 @@
           "brand": "XPG",
           "category": "ram",
           "price": 177499,
-          "oldPrice": 184999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/01/rbtech_xpg_lancer_32GB_6000mhz.jpg",
@@ -161116,7 +161255,7 @@
             184999,
             184999,
             184999,
-            184999,
+            177499,
             177499
           ]
         },
@@ -161204,7 +161343,7 @@
           "brand": "Adata",
           "category": "storage",
           "price": 39499,
-          "oldPrice": 40499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/09/rbtech_adata_legend_860.png",
@@ -161220,7 +161359,7 @@
             40499,
             40499,
             40499,
-            40499,
+            39499,
             39499
           ]
         },
@@ -161308,7 +161447,7 @@
           "brand": "Lexar",
           "category": "storage",
           "price": 23499,
-          "oldPrice": 24999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/08/rbtech_lexar_nm610_pro.webp",
@@ -161324,7 +161463,7 @@
             24999,
             24999,
             24999,
-            24999,
+            23499,
             23499
           ]
         },
@@ -161334,7 +161473,7 @@
           "brand": "Lexar",
           "category": "storage",
           "price": 24999,
-          "oldPrice": 26499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/08/rbtech_lexar_nq780.webp",
@@ -161350,7 +161489,7 @@
             26499,
             26499,
             26499,
-            26499,
+            24999,
             24999
           ]
         },
@@ -161708,7 +161847,7 @@
             2999999,
             2999999,
             2999999,
-            2999999,
+            2499999,
             2499999,
             2499999,
             2499999,
@@ -161776,7 +161915,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 264999,
-          "oldPrice": 274999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/06/rbtech_zotac_rtx_5060_ti_amp_16gb.jpg",
@@ -161792,7 +161931,7 @@
             274999,
             274999,
             274999,
-            274999,
+            264999,
             264999
           ]
         },
@@ -161932,7 +162071,7 @@
           "brand": "WD",
           "category": "storage",
           "price": 37499,
-          "oldPrice": 38999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_wd_green_sn3000.webp",
@@ -161948,7 +162087,7 @@
             38999,
             38999,
             38999,
-            38999,
+            37499,
             37499
           ]
         },
@@ -161958,7 +162097,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 284999,
-          "oldPrice": 294999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_zotac_rtx_5070_twin_edge_oc_12gb.jpg",
@@ -161974,7 +162113,7 @@
             294999,
             294999,
             294999,
-            294999,
+            284999,
             284999
           ]
         },
@@ -161984,7 +162123,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 259999,
-          "oldPrice": 269999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_zotac_rtx_5060_ti_twin_edge_oc_16gb.jpg",
@@ -162000,7 +162139,7 @@
             269999,
             269999,
             269999,
-            269999,
+            259999,
             259999
           ]
         },
@@ -162114,7 +162253,7 @@
           "brand": "Lexar",
           "category": "ram",
           "price": 67499,
-          "oldPrice": 69999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_lexar_ddr5_desktop.webp",
@@ -162130,7 +162269,7 @@
             69999,
             69999,
             69999,
-            69999,
+            67499,
             67499
           ]
         },
@@ -162176,7 +162315,7 @@
             699999,
             699999,
             699999,
-            699999,
+            649999,
             649999,
             649999,
             649999,
@@ -162192,7 +162331,7 @@
           "brand": "Gigabyte",
           "category": "gpu",
           "price": 299999,
-          "oldPrice": 309999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/04/rbtech_gigabyte_rtx_5070_windforce_oc_sff_12gb.webp",
@@ -162208,7 +162347,7 @@
             309999,
             309999,
             309999,
-            309999,
+            299999,
             299999
           ]
         },
@@ -162322,7 +162461,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 299999,
-          "oldPrice": 309999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_zotac_rtx_5070_solid_oc_12gb.jpg",
@@ -162338,7 +162477,7 @@
             309999,
             309999,
             309999,
-            309999,
+            299999,
             299999
           ]
         },
@@ -162348,7 +162487,7 @@
           "brand": "Lexar",
           "category": "ram",
           "price": 31999,
-          "oldPrice": 34499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_lexar_16gb.webp",
@@ -162364,7 +162503,7 @@
             34499,
             34499,
             34499,
-            34499,
+            31999,
             31999
           ]
         },
@@ -162660,14 +162799,13 @@
           "brand": "MSI",
           "category": "ram",
           "price": 52499,
-          "oldPrice": 54999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/01/rbtech_msi_b650-s_wifi.png",
           "url": "https://rbtechngames.com/product/msi-pro-b650-s-wifi-atx-am5-ddr5-gaming-motherboard",
           "history": [
             53499,
-            53499,
             54999,
             54999,
             54999,
@@ -162677,6 +162815,7 @@
             54999,
             54999,
             54999,
+            52499,
             52499
           ]
         },
@@ -163050,7 +163189,7 @@
           "brand": "Lexar",
           "category": "storage",
           "price": 14499,
-          "oldPrice": 15499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_lexar_ns100.png",
@@ -163066,7 +163205,7 @@
             15499,
             15499,
             15499,
-            15499,
+            14499,
             14499
           ]
         },
@@ -163466,7 +163605,7 @@
           "brand": "XPG",
           "category": "ram",
           "price": 394999,
-          "oldPrice": 409999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/06/rbtech_xpg_lancer_blade_rgb_black.png",
@@ -163482,34 +163621,8 @@
             409999,
             409999,
             409999,
-            409999,
+            394999,
             394999
-          ]
-        },
-        {
-          "id": "rbtechgames_89607a77",
-          "name": "Lexar NM620 1TB M.2 2280 NVMe SSD",
-          "brand": "Lexar",
-          "category": "storage",
-          "price": 37499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2024/05/rbtech_lexar_nm620.png",
-          "url": "https://rbtechngames.com/product/lexar-nm620-1tb-m-2-2280-nvme-ssd",
-          "history": [
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499,
-            37499
           ]
         },
         {
@@ -163518,7 +163631,7 @@
           "brand": "Lexar",
           "category": "storage",
           "price": 14999,
-          "oldPrice": 16499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/05/rbtech_lexar_nm620.png",
@@ -163534,7 +163647,7 @@
             16499,
             16499,
             16499,
-            16499,
+            14999,
             14999
           ]
         },
@@ -163908,7 +164021,7 @@
           "brand": "Adata",
           "category": "ram",
           "price": 67499,
-          "oldPrice": 69999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/01/rbtech_adata_ddr5_16gb_5600mhz_2.jpg",
@@ -163924,7 +164037,7 @@
             69999,
             69999,
             69999,
-            69999,
+            67499,
             67499
           ]
         },
@@ -164012,7 +164125,7 @@
           "brand": "Transcend",
           "category": "ram",
           "price": 67499,
-          "oldPrice": 69999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_transcend_jetram_8GB_ddr5_4800mhz.jpg",
@@ -164028,7 +164141,7 @@
             69999,
             69999,
             69999,
-            69999,
+            67499,
             67499
           ]
         },
@@ -164246,7 +164359,7 @@
           "brand": "ADATA",
           "category": "storage",
           "price": 34499,
-          "oldPrice": 39999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/10/rbtech_adata_su650_1TB.png",
@@ -164262,7 +164375,7 @@
             39999,
             39999,
             39999,
-            39999,
+            34499,
             34499
           ]
         },
@@ -164818,7 +164931,7 @@
           "brand": "LEXAR",
           "category": "ram",
           "price": 17499,
-          "oldPrice": 17999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2021/07/lexar.png",
@@ -164834,7 +164947,7 @@
             17999,
             17999,
             17999,
-            17999,
+            17499,
             17499
           ]
         },
@@ -164922,7 +165035,7 @@
           "brand": "ADATA",
           "category": "ram",
           "price": 31999,
-          "oldPrice": 34499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2021/02/adata_2666.jpg",
@@ -164938,7 +165051,7 @@
             34499,
             34499,
             34499,
-            34499,
+            31999,
             31999
           ]
         },
@@ -165301,12 +165414,13 @@
           "img": "https://www.paklap.pk/media/catalog/product/cache/aa00bc85d0f554bb56f3e16e55e21cbc/g/i/gigabyte-radeon-rx-9050-graphics-card-pakistan_4_.png",
           "url": "https://www.paklap.pk/gigabyte-radeon-rx-9050-graphics-card-pakistan.html",
           "history": [
+            116000,
             116000
           ]
         },
         {
-          "id": "paklap_7d4649cf",
-          "name": "Gigabyte Radeon RX 9060 XT 8GB GDDR6 20Gbps 128 Bit Boost Up To 3130MHz Gaming 8G Video Gr",
+          "id": "paklap_cd2383ca",
+          "name": "Gigabyte Radeon RX 9060 XT 8GB GDDR6 20Gbps 128 Bit Boost Up To 3130MHz Gaming Video Graph",
           "brand": "Gigabyte",
           "category": "gpu",
           "price": 161000,
@@ -165346,8 +165460,8 @@
           ]
         },
         {
-          "id": "paklap_fd04b1bc",
-          "name": "Gigabyte Radeon RX 9060 XT 16GB GDDR6 20Gbps 128 Bit Boost Up To 3130MHz Gaming 8G Video G",
+          "id": "paklap_6c9cb552",
+          "name": "Gigabyte Radeon RX 9060 XT 16GB GDDR6 20Gbps 128 Bit Boost Up To 3130MHz Gaming Video Grap",
           "brand": "Gigabyte",
           "category": "gpu",
           "price": 231000,
