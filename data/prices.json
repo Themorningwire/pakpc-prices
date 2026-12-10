@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:00:50.734013+00:00",
+  "lastUpdated": "2026-12-10T13:11:53.350122+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,291 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_ec62063f",
+          "name": "Aula X9 Ultra PAW3950 Sensor Wireless Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 12490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-x9-ultra-wireless-gaming-mouse-black-price-in-pakistan-pakbyte.webp?v=1796903016",
+          "url": "https://www.pakbyte.pk/products/aula-x9-ultra-paw3950-sensor-wireless-gaming-mouse-black",
+          "history": [
+            12490
+          ]
+        },
+        {
+          "id": "pakbyte_0a62e79f",
+          "name": "Aula V9 Ultra Lightweight Tri-Mode Wireless Gaming Mouse - White",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 11990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-wh-price-in-pakistan-pakbyte.webp?v=1796902623",
+          "url": "https://www.pakbyte.pk/products/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-white",
+          "history": [
+            11990
+          ]
+        },
+        {
+          "id": "pakbyte_0902c71b",
+          "name": "Aula V9 Ultra Lightweight Tri-Mode Wireless Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 11990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796902044",
+          "url": "https://www.pakbyte.pk/products/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-black",
+          "history": [
+            11990
+          ]
+        },
+        {
+          "id": "pakbyte_f759289c",
+          "name": "AULA V9+ Tri-Mode Wireless Gaming Mouse - White",
+          "brand": "AULA",
+          "category": "mouse",
+          "price": 10490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-V9-Tri-Mode-Wireless-Gaming-Mouse-price-in-pakistan-pakbyte.webp?v=1796901855",
+          "url": "https://www.pakbyte.pk/products/aula-v9-tri-mode-wireless-gaming-mouse-white",
+          "history": [
+            10490
+          ]
+        },
+        {
+          "id": "pakbyte_a4d38df6",
+          "name": "Aula SC900 Pro Wireless Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 11990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc900-price-in-pakistan-pakbyte.webp?v=1796901605",
+          "url": "https://www.pakbyte.pk/products/aula-sc900-pro-wireless-gaming-mouse-black",
+          "history": [
+            11990
+          ]
+        },
+        {
+          "id": "pakbyte_a9c55b0c",
+          "name": "AULA SC380 Pro Tri-mode Lightweight Gaming Mouse – Black",
+          "brand": "AULA",
+          "category": "mouse",
+          "price": 5790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc380pro-black-price-in-pakistan-pakbyte_1.webp?v=1796900572",
+          "url": "https://www.pakbyte.pk/products/aula-sc380-pro-tri-mode-lightweight-gaming-mouse-black",
+          "history": [
+            5790
+          ]
+        },
+        {
+          "id": "pakbyte_68d72ffc",
+          "name": "Aula SC580MAX Tri Mode Wireless Gaming Mouse - White",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 6990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-Wind-SC580MAX-Wireless-Gaming-Mouse-Price-in-Pakistan-White-Price-in-Pakistan-Pakbyte.jpg?v=1796900079",
+          "url": "https://www.pakbyte.pk/products/aula-sc580max-tri-mode-wireless-gaming-mouse-white",
+          "history": [
+            6990
+          ]
+        },
+        {
+          "id": "pakbyte_d9102f26",
+          "name": "Aula SC580MAX Tri Mode Wireless Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 6990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc580max-tri-mode-wireless-gaming-mouse-black-price-in-pakistan-pakbyte.webp?v=1796899776",
+          "url": "https://www.pakbyte.pk/products/aula-sc580max-tri-mode-wireless-gaming-mouse-black",
+          "history": [
+            6990
+          ]
+        },
+        {
+          "id": "pakbyte_58679238",
+          "name": "Aula SC620 2.4G/USB-C/BT Wireless Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 4990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc620-price-in-pakistan-pakbyte_1.webp?v=1796899392",
+          "url": "https://www.pakbyte.pk/products/aula-sc620-2-4g-usb-c-bt-wireless-gaming-mouse-black",
+          "history": [
+            4990
+          ]
+        },
+        {
+          "id": "pakbyte_a36557d0",
+          "name": "AULA F2088 Air Wireless Tri-Mode Mechanical Gaming Keyboard - Grey Panel/Black Keycaps – B",
+          "brand": "AULA",
+          "category": "keyboard",
+          "price": 7390,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f2088-air-wireless-gaming-keyboard-price-in-pakistan-pakbyte.jpg?v=1796898831",
+          "url": "https://www.pakbyte.pk/products/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-grey-panel-black-keycaps-brown-switch",
+          "history": [
+            7390
+          ]
+        },
+        {
+          "id": "pakbyte_858d3bc7",
+          "name": "Aula F2088 Air Wireless Tri-Mode Mechanical Gaming Keyboard - Gradient Grey",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 7990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1796898438",
+          "url": "https://www.pakbyte.pk/products/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-gradient-grey",
+          "history": [
+            7990
+          ]
+        },
+        {
+          "id": "pakbyte_0c7f61cd",
+          "name": "AULA S100 Full-Size Mechanical Gaming Keyboard - Light Grey/Black/Orange - Red Switch",
+          "brand": "AULA",
+          "category": "keyboard",
+          "price": 8490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-S100-Pro-Wireless-Keyboard-Price-in-Pakistan-Pakbyte.webp?v=1796897258",
+          "url": "https://www.pakbyte.pk/products/aula-s100-full-size-mechanical-gaming-keyboard-light-grey-black-orange-red-switch",
+          "history": [
+            8490
+          ]
+        },
+        {
+          "id": "pakbyte_62dc1338",
+          "name": "AULA S100 Full-Size Mechanical Gaming Keyboard - Blue - Blue Switches",
+          "brand": "AULA",
+          "category": "keyboard",
+          "price": 8490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-S100-PRO-Wireless-English-Keyboard-LIGHT-BLUE-Price-in-Pakistan-Pakbyte.webp?v=1796896854",
+          "url": "https://www.pakbyte.pk/products/aula-s100-full-size-mechanical-gaming-keyboard-blue-blue-switches",
+          "history": [
+            8490
+          ]
+        },
+        {
+          "id": "pakbyte_b845c956",
+          "name": "Aula G7 Pro Wireless Gaming Headset with 7.1 Surround Sound - Ice Blue",
+          "brand": "Aula",
+          "category": "headset",
+          "price": 8390,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-G7-Pro-Tri-Mode-Wireless-Gaming-Headset-price-in-pakistan-pakbyte.webp?v=1796888187",
+          "url": "https://www.pakbyte.pk/products/aula-g7-pro-wireless-gaming-headset-with-7-1-surround-sound-ice-blue",
+          "history": [
+            8390
+          ]
+        },
+        {
+          "id": "pakbyte_298b747c",
+          "name": "AULA A700 MAX 7.1 Virtual Surround Sound Wireless Gaming Headset - White/Blue",
+          "brand": "AULA",
+          "category": "headset",
+          "price": 12990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-A700-MAX-Wireless-Gaming-Headset-price-in-pakistan-pakbyte.webp?v=1796887861",
+          "url": "https://www.pakbyte.pk/products/aula-a700-max-7-1-virtual-surround-sound-wireless-gaming-headset-white-blue",
+          "history": [
+            12990
+          ]
+        },
+        {
+          "id": "pakbyte_08c60a09",
+          "name": "Aula A600 Wireless Gaming Headset - White",
+          "brand": "Aula",
+          "category": "headset",
+          "price": 9190,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a600-wireless-gaming-headset-white-price-in-pakistan-pakbyte.webp?v=1796887342",
+          "url": "https://www.pakbyte.pk/products/aula-a600-wireless-gaming-headset-white",
+          "history": [
+            9190
+          ]
+        },
+        {
+          "id": "pakbyte_5a75e217",
+          "name": "Aula A500 Wireless Gaming Tri-Mode Headset with ANC - Gold",
+          "brand": "Aula",
+          "category": "headset",
+          "price": 11990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a500-price-in-pakistan-pakbyte.webp?v=1796887139",
+          "url": "https://www.pakbyte.pk/products/aula-a500-wireless-gaming-tri-mode-headset-with-anc-gold",
+          "history": [
+            11990
+          ]
+        },
+        {
+          "id": "pakbyte_58d481d4",
+          "name": "Aula Wind F805 Gaming Mouse with Cable - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 1990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F805-RGB-Programmable-Buttons-Ergonomic-Price-in-Pakistan-Pakbyte_1.jpg?v=1796882542",
+          "url": "https://www.pakbyte.pk/products/aula-wind-f805-gaming-mouse-with-cable-black",
+          "history": [
+            1990
+          ]
+        },
+        {
+          "id": "pakbyte_ae4dbdbf",
+          "name": "Aula S12 Optical Rainbow Backlit 4800DPI Wired Gaming Mouse - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 1790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s12-usb-wired-gaming-mouse-price-in-pakistan-pakbyte_1.webp?v=1796882131",
+          "url": "https://www.pakbyte.pk/products/aula-s12-optical-rainbow-backlit-4800dpi-wired-gaming-mouse-black",
+          "history": [
+            1790
+          ]
+        },
         {
           "id": "pakbyte_496a9fee",
           "name": "ASUS TUF Gaming Radeon RX 6700 XT OC Edition 12GB GDDR6 Graphic Card",
@@ -20,6 +305,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-tuf-rx-6700-xt-price-in-pakistan-pakbyte-3.jpg?v=1796815805",
           "url": "https://www.pakbyte.pk/products/asus-tuf-gaming-radeon-rx-6700-xt-oc-edition-12gb-gddr6-graphic-card",
           "history": [
+            99990,
             99990
           ]
         },
@@ -35,6 +321,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mini60-he-max-8khz-hall-effect-wireless-gaming-keyboard--price-in-pakistan-pakbyte_1.webp?v=1796813718",
           "url": "https://www.pakbyte.pk/products/aula-mini60-he-max-8khz-hall-effect-wireless-gaming-keyboard-black-contour-mistcloud-magnetic-switch",
           "history": [
+            10490,
             10490
           ]
         },
@@ -50,6 +337,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mini60-he-pro-price-in-pakistan-pakbyte_1_c8f5f818-4248-42eb-b7b7-87a9d56977ec.webp?v=1796813139",
           "url": "https://www.pakbyte.pk/products/aula-mini60-he-pro-wireless-gaming-keyboard-white-stormrise-magnetic-switch",
           "history": [
+            8990,
             8990
           ]
         },
@@ -65,6 +353,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mini60-he-pro-wireless-hall-effect-keyboard-pice-in-pakistan-pakbyte_1.webp?v=1796812701",
           "url": "https://www.pakbyte.pk/products/aula-mini60-he-pro-side-engraved-wireless-gaming-keyboard-black-stormrise-magnetic-switch",
           "history": [
+            8990,
             8990
           ]
         },
@@ -80,6 +369,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-WIN68-HE-Max-Hall-Effect-Gaming-Keyboard-Price-in-Pakistan-Pakbyte_4.avif?v=1796802007",
           "url": "https://www.pakbyte.pk/products/aula-win68-he-max-hall-effect-gaming-keyboard-wing-chun-magnetic-switch-light-dark-grey-yellow",
           "history": [
+            10990,
             10990
           ]
         },
@@ -95,6 +385,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-win68-he-max-price-in-pakistan-pakbyte_1.webp?v=1796801702",
           "url": "https://www.pakbyte.pk/products/aula-win68-he-max-hall-effect-gaming-keyboard-black-red-wing-chun-magnetic-switch",
           "history": [
+            11990,
             11990
           ]
         },
@@ -110,6 +401,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-WIN60-HE-Wired-Magnetic-Gaming-Keyboard-price-in-pakistan-pakbyte.webp?v=1796801428",
           "url": "https://www.pakbyte.pk/products/aula-win60-he-wired-magnetic-gaming-keyboard-black-contour-wing-chun-magnetic-switch",
           "history": [
+            9990,
             9990
           ]
         },
@@ -125,6 +417,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-HERO-68-HE-Wired-Mechanical-Keyboard-Black-Lighthouse-Price-in-Pakistan-Pakbyte.jpg?v=1796800488",
           "url": "https://www.pakbyte.pk/products/aula-hero-68-he-wired-mechanical-keyboard-black-lighthouse-jade-king-switch",
           "history": [
+            12990,
             12990
           ]
         },
@@ -140,6 +433,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-L99-Smart-Screen-Mechanical-Gaming-Keyboard-Blackstorm-price-in-pakistan-pakbyte_1.jpg?v=1796799285",
           "url": "https://www.pakbyte.pk/products/aula-l99-smart-screen-mechanical-gaming-keyboard-blackstorm-raindrop-switch",
           "history": [
+            21990,
             21990
           ]
         },
@@ -155,6 +449,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula_l99_arctic_pulse-keyboard-price-in-pakistan-pakbyte.webp?v=1796798968",
           "url": "https://www.pakbyte.pk/products/aula-l99-smart-custom-wireless-mechanical-gaming-keyboard-with-touch-screen-arctic-pulse-raindrop-switches",
           "history": [
+            21990,
             21990
           ]
         },
@@ -170,6 +465,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-max-keyboard-gradient-grey-price-in-pakistan-pakbyte_1.webp?v=1796796689",
           "url": "https://www.pakbyte.pk/products/aula-f99-max-side-engraved-wireless-mechanical-keyboard-gradient-gray-reaper-switches",
           "history": [
+            16490,
             16490
           ]
         },
@@ -185,6 +481,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F99-PRO-Gasket-Mounted-Triple-Mode-Mechanical-Keyboard-Star-Vector-Switch-Black-Green-Price-in-Pakistan-Pakbyte.jpg?v=1796796248",
           "url": "https://www.pakbyte.pk/products/aula-f99-pro-gasket-mounted-triple-mode-mechanical-keyboard-black-gray-green-star-vector-switch",
           "history": [
+            14990,
             14990
           ]
         },
@@ -200,6 +497,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-pro-price-in-pakistan-pakbyte_1_2bb76b39-a044-400b-9b48-0ea832256eab.webp?v=1796795897",
           "url": "https://www.pakbyte.pk/products/aula-f99-pro-wireless-gaming-keyboard-glacier-blue-star-vector-switches",
           "history": [
+            14990,
             14990
           ]
         },
@@ -215,6 +513,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F99-Pro-Wireless-Mechanical-Gaming-Keyboard-Light-Blue-White-Dark-Purple-price-in-pakistan-pakbyte.webp?v=1796795525",
           "url": "https://www.pakbyte.pk/products/aula-f99-pro-wireless-gaming-hot-swappable-keyboard-light-blue-white-dark-purple-greywood-switches",
           "history": [
+            14490,
             14490
           ]
         },
@@ -230,6 +529,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-ch530-wireless-headphones-price-in-pakistan-pakbyte.jpg?v=1796731870",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-pink",
           "history": [
+            16990,
             16990,
             16990,
             16990
@@ -249,6 +549,7 @@
           "history": [
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -264,6 +565,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-ch-530n-wireless-headphoness-price-in-pakistan-pakbyte.jpg?v=1796731411",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-coral",
           "history": [
+            16990,
             16990,
             16990,
             16990
@@ -283,6 +585,7 @@
           "history": [
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -298,6 +601,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-ch530-wireless_headphones_with_microphone-price-in-pakistan-pakbyte.jpg?v=1796730803",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-white",
           "history": [
+            16990,
             16990,
             16990,
             16990
@@ -317,6 +621,7 @@
           "history": [
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -332,6 +637,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-MDR-15XC-Blue-Headphones-Price-in-Pakistan-Pakbyte_10.jpg?v=1796729841",
           "url": "https://www.pakbyte.pk/products/sony-ier-ex15c-usb-c-plug-wired-in-ear-headphones-with-mic-blue",
           "history": [
+            4990,
             4990,
             4990,
             4990
@@ -351,6 +657,7 @@
           "history": [
             4990,
             4990,
+            4990,
             4990
           ]
         },
@@ -366,6 +673,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-MDR-15XC-Pink-Headphones-Price-in-Pakistan-Pakbyte_3.jpg?v=1796728158",
           "url": "https://www.pakbyte.pk/products/sony-ier-ex15c-usb-c-plug-wired-in-ear-headphones-with-mic-pink",
           "history": [
+            4990,
             4990,
             4990,
             4990
@@ -385,6 +693,7 @@
           "history": [
             4990,
             4990,
+            4990,
             4990
           ]
         },
@@ -400,6 +709,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-ch730n-wireless-headphones-price-in-pakistan-akbyte_1.jpg?v=1796713317",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-oat",
           "history": [
+            36990,
             36990,
             36990,
             36990
@@ -419,6 +729,7 @@
           "history": [
             36990,
             36990,
+            36990,
             36990
           ]
         },
@@ -434,6 +745,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-ch730n-wireless-noise-cancelling-headphones-price-in-pakistan-pakbyte_1.jpg?v=1796709211",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-pink",
           "history": [
+            36990,
             36990,
             36990,
             36990
@@ -453,6 +765,7 @@
           "history": [
             36990,
             36990,
+            36990,
             36990
           ]
         },
@@ -468,6 +781,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-ch730n_wireless_noise_cancelling_headphones-price-in-pakistan-pakbyte_3.jpg?v=1796708458",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-white",
           "history": [
+            36990,
             36990,
             36990,
             36990
@@ -487,6 +801,7 @@
           "history": [
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -502,6 +817,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-1000xm4c_wireless_noise_cancelling_headphones_m4_2nd_gen_price-in-pakistan-pakbyte_1.jpg?v=1796707490",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm4c-wireless-noise-cancelling-headphones-m4-2nd-gen-black",
           "history": [
+            74990,
             74990,
             74990,
             74990
@@ -521,6 +837,7 @@
           "history": [
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -536,6 +853,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-1000x-the-collexion-price-in-pakistan-pakbyte_5.webp?v=1796640444",
           "url": "https://www.pakbyte.pk/products/sony-1000x-the-collexion-wireless-noise-cancelling-headphones-platinum",
           "history": [
+            189990,
             189990,
             189990,
             189990,
@@ -557,6 +875,7 @@
             189990,
             189990,
             189990,
+            189990,
             189990
           ]
         },
@@ -575,6 +894,7 @@
             113990,
             113990,
             113990,
+            113990,
             113990
           ]
         },
@@ -590,6 +910,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-1000xm6-price-in-pakistan-pakbyte_1.webp?v=1796628168",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm6-the-best-wireless-noise-canceling-headphones-sand-pink",
           "history": [
+            113990,
             113990,
             113990,
             113990,
@@ -2175,7 +2496,7 @@
             127990,
             127990,
             127990,
-            127990,
+            120490,
             120490,
             120490,
             120490,
@@ -8226,6 +8547,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-68-he-price-in-pakistan-pakbyte_1_71304e19-9d77-49eb-a745-de578895c8e4.webp?v=1790608992",
           "url": "https://www.pakbyte.pk/products/aula-hero-68-he-wired-side-engraved-gaming-keyboard-gradient-black-red",
           "history": [
+            13490,
             13490
           ]
         },
@@ -8286,8 +8608,8 @@
           "name": "Aula S500 Mechanical Wired Keyboard - Light Blue/Light Grey/Dark Blue - Blue Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 4790,
-          "oldPrice": null,
+          "price": 4740,
+          "oldPrice": 4790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1790606866",
@@ -8304,7 +8626,7 @@
             4790,
             4790,
             4790,
-            4790
+            4740
           ]
         },
         {
@@ -8313,7 +8635,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 24990,
-          "oldPrice": 28490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-ag60-pro-price-in-pakistan-priceinpakistan-pakbyte.webp?v=1790594603",
@@ -8329,7 +8651,7 @@
             28490,
             28490,
             28490,
-            28490,
+            24990,
             24990
           ]
         },
@@ -8338,8 +8660,8 @@
           "name": "Aula Wind F815 Gaming Mouse - Black",
           "brand": "Aula",
           "category": "mouse",
-          "price": 2190,
-          "oldPrice": null,
+          "price": 1990,
+          "oldPrice": 2190,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-wind-f815-mouse-price-in-pakistan-pakbyte.webp?v=1790594242",
@@ -8356,7 +8678,7 @@
             2190,
             2190,
             2190,
-            2190
+            1990
           ]
         },
         {
@@ -8364,8 +8686,8 @@
           "name": "Aula SC680 Wireless Gaming Mouse - White",
           "brand": "Aula",
           "category": "mouse",
-          "price": 9490,
-          "oldPrice": null,
+          "price": 8990,
+          "oldPrice": 9490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc680-price-in-pakistan-pakbyte_4.webp?v=1790593830",
@@ -8382,7 +8704,7 @@
             9490,
             9490,
             9490,
-            9490
+            8990
           ]
         },
         {
@@ -8416,9 +8738,9 @@
           "name": "Aula A600 Wireless Gaming Headset - Black",
           "brand": "Aula",
           "category": "headset",
-          "price": 9490,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 9190,
+          "oldPrice": 9490,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a600-price-in-pakistan-pakbyte.webp?v=1790592894",
           "url": "https://www.pakbyte.pk/products/aula-a600-wireless-gaming-headset-black",
@@ -8434,7 +8756,7 @@
             9490,
             9490,
             9490,
-            9490
+            9190
           ]
         },
         {
@@ -8858,8 +9180,8 @@
           "name": "Aula A700 Wireless Gaming Headset with 7.1 Surround Sound - Black/Red",
           "brand": "Aula",
           "category": "headset",
-          "price": 12990,
-          "oldPrice": null,
+          "price": 11490,
+          "oldPrice": 12990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-A700-Wireless-Gaming-Mouse-Price-in-Pakistan-Pakbyte_1.jpg?v=1789672302",
@@ -8876,7 +9198,7 @@
             12990,
             12990,
             12990,
-            12990
+            11490
           ]
         },
         {
@@ -8884,8 +9206,8 @@
           "name": "AULA A700 Wireless Gaming Headset with 7.1 Surround Sound - Black/Grey",
           "brand": "AULA",
           "category": "headset",
-          "price": 12990,
-          "oldPrice": null,
+          "price": 11490,
+          "oldPrice": 12990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-A700-wireless-gaming-headset-prce-in-pakistan-pakbyte_1.jpg?v=1789672056",
@@ -8902,7 +9224,7 @@
             12990,
             12990,
             12990,
-            12990
+            11490
           ]
         },
         {
@@ -8936,8 +9258,8 @@
           "name": "AULA G7 Wireless Gaming Headset - White",
           "brand": "AULA",
           "category": "headset",
-          "price": 6790,
-          "oldPrice": null,
+          "price": 6240,
+          "oldPrice": 6790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-G7-Wireless-Gaming-Headset-White-Price-in-Pakistan-Pakbyte_1.webp?v=1789671333",
@@ -8954,7 +9276,7 @@
             6790,
             6790,
             6790,
-            6790
+            6240
           ]
         },
         {
@@ -8988,8 +9310,8 @@
           "name": "Aula G7 Pro Wireless Gaming Headset with 7.1 Surround Sound - Black",
           "brand": "Aula",
           "category": "headset",
-          "price": 8490,
-          "oldPrice": null,
+          "price": 8390,
+          "oldPrice": 8490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-G7Pro-Gaming-Headset-Price-in-Pakistan-Pakbyte.jpg?v=1789670124",
@@ -9006,7 +9328,7 @@
             8490,
             8490,
             8490,
-            8490
+            8390
           ]
         },
         {
@@ -12687,7 +13009,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-GeForce-RTX-5060-EAGLE-OC-8G-Graphics-Card-Price-in-Pakistan-Pakbyte_1.webp?v=1784733977",
           "url": "https://www.pakbyte.pk/products/gigabyte-geforce-rtx-5060-eagle-oc-8g-graphics-card",
           "history": [
-            124990,
+            164990,
             164990,
             164990,
             164990,
@@ -12889,7 +13211,7 @@
           "brand": "Patriot",
           "category": "ram",
           "price": 189990,
-          "oldPrice": 132999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/patriot-viper-venom-32gb-16gbx2-rgb-memory-kit-cl30-price-in-pakistan-pakbyte1.jpg?v=1784637713",
@@ -12905,7 +13227,7 @@
             132999,
             132999,
             132999,
-            132999,
+            189990,
             189990
           ]
         },
@@ -20637,7 +20959,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 12490,
-          "oldPrice": 11490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-68-he-price-in-pakistan-pakbyte_1.webp?v=1778415041",
@@ -20653,7 +20975,7 @@
             11490,
             11490,
             11490,
-            11490,
+            12490,
             12490
           ]
         },
@@ -20663,7 +20985,7 @@
           "brand": "AULA",
           "category": "keyboard",
           "price": 7790,
-          "oldPrice": 7490,
+          "oldPrice": null,
           "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-WIN68HE-Black-Price-in-pakistan-pakbyte.jpg?v=1778414397",
@@ -20679,7 +21001,7 @@
             7490,
             7490,
             7490,
-            7490,
+            7790,
             7790
           ]
         },
@@ -20767,7 +21089,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 16490,
-          "oldPrice": 18990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-pro-price-in-pakistan-pakbyte_1.webp?v=1778411259",
@@ -20783,7 +21105,7 @@
             18990,
             18990,
             18990,
-            18990,
+            16490,
             16490
           ]
         },
@@ -21104,8 +21426,8 @@
           "name": "Aula S500 Wired 100% Full Size Mechanical Keyboard with Number Pad - Black/White/Red - Blu",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 4990,
-          "oldPrice": null,
+          "price": 4740,
+          "oldPrice": 4990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-price-in-pakistan-pakbyte_5.webp?v=1778305437",
@@ -21122,7 +21444,7 @@
             4990,
             4990,
             4990,
-            4990
+            4740
           ]
         },
         {
@@ -21130,8 +21452,8 @@
           "name": "Aula S500 Wired 100% Full Size Mechanical Keyboard with Number Pad - Black/Gray/Yellow - B",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 4990,
-          "oldPrice": null,
+          "price": 4740,
+          "oldPrice": 4990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-price-in-pakistan-pakbyte_1.webp?v=1778304489",
@@ -21148,7 +21470,7 @@
             4990,
             4990,
             4990,
-            4990
+            4740
           ]
         },
         {
@@ -24446,7 +24768,7 @@
             14990,
             14990,
             14990,
-            14990,
+            16490,
             16490,
             16490,
             16490,
@@ -39337,6 +39659,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F99-PRO-Gasket-Mounted-Triple-Mode-Mechanical-Keyboard-Star-Vector-Switch-Light-Blue-White-Purple.jpg?v=1766487508",
           "url": "https://www.pakbyte.pk/products/aula-f99-pro-wireless-gaming-hot-swappable-keyboard-light-blue-white-dark-purple",
           "history": [
+            18490,
             18490
           ]
         },
@@ -40801,8 +41124,8 @@
           "name": "AULA SC380 Pro Tri-mode Lightweight Gaming Mouse – White",
           "brand": "AULA",
           "category": "mouse",
-          "price": 5990,
-          "oldPrice": null,
+          "price": 5790,
+          "oldPrice": 5990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc380pro-tri-mode-lightweight-gaming-mouse-wh-price-in-pakistan-pakbyte.webp?v=1766253254",
@@ -40819,7 +41142,7 @@
             5990,
             5990,
             5990,
-            5990
+            5790
           ]
         },
         {
@@ -45080,7 +45403,7 @@
             34990,
             34990,
             34990,
-            34990,
+            28990,
             28990,
             28990,
             28990
@@ -65646,7 +65969,7 @@
             3990,
             3990,
             3990,
-            3990,
+            5990,
             5990,
             5990,
             5990
@@ -65672,7 +65995,7 @@
             3990,
             3990,
             3990,
-            3990,
+            5990,
             5990,
             5990,
             5990
@@ -65698,7 +66021,7 @@
             7990,
             7990,
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990
@@ -65724,7 +66047,7 @@
             7990,
             7990,
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990
@@ -65750,7 +66073,7 @@
             7990,
             7990,
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990
@@ -65776,7 +66099,7 @@
             7990,
             7990,
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990
@@ -65802,7 +66125,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -65828,7 +66151,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -65854,7 +66177,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -65880,7 +66203,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -65906,7 +66229,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -65932,7 +66255,7 @@
             14990,
             14990,
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990
@@ -66036,7 +66359,7 @@
             51990,
             51990,
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990
@@ -66062,7 +66385,7 @@
             51990,
             51990,
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990
@@ -66088,7 +66411,7 @@
             51990,
             51990,
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990
@@ -66191,7 +66514,7 @@
             78990,
             78990,
             78990,
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -66217,7 +66540,7 @@
             78990,
             78990,
             78990,
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -66243,7 +66566,7 @@
             78990,
             78990,
             78990,
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -66269,7 +66592,7 @@
             78990,
             78990,
             78990,
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -66294,7 +66617,7 @@
             109990,
             109990,
             109990,
-            109990,
+            113990,
             113990,
             113990,
             113990,
@@ -66320,7 +66643,7 @@
             109990,
             109990,
             109990,
-            109990,
+            113990,
             113990,
             113990,
             113990,
@@ -66346,7 +66669,7 @@
             109990,
             109990,
             109990,
-            109990,
+            113990,
             113990,
             113990,
             113990,
@@ -69044,7 +69367,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sapphire-Nitro-AMD-Radeon-RX-9070-XT-Gaming-OC-Graphics-Card-with-16GB-GDDR6-PakByte-Computers-26298183024707.jpg?v=1753670365",
           "url": "https://www.pakbyte.pk/products/sapphire-nitro-amd-radeon™-rx-9070-xt-gaming-oc-graphics-card-with-16gb-gddr6",
           "history": [
-            279990,
+            309990,
             309990,
             309990,
             309990,
@@ -70702,7 +71025,7 @@
           "brand": "G.Skill",
           "category": "ram",
           "price": 379990,
-          "oldPrice": 119900,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/G-SKILL-Trident-Z5-RGB-Series-DDR5-RAM-64GB-2x32GB-6000MHz-30-40-40-96-1-35V-Intel-XMP-3-0-Desktop-Computer-Memory-Matte-White-PakByte-Computers-26167513022531.jpg?v=1753670613",
@@ -70718,7 +71041,7 @@
             119900,
             119900,
             119900,
-            119900,
+            379990,
             379990
           ]
         },
@@ -76688,7 +77011,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sapphire-Nitro-Radeon-RX-6700-XT-12GB-Graphics-Card-PakByte-Computers-25915621408835.jpg?v=1753671602",
           "url": "https://www.pakbyte.pk/products/sapphire-nitro-radeon-rx-6700-xt-12gb-graphics-card",
           "history": [
-            99990,
+            102990,
             102990,
             102990,
             102990,
@@ -78014,6 +78337,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/SteelSeries-Arctis-Nova-1P-Playstation-Gaming-Headset-Black-PakByte-Computers-25896397275203.jpg?v=1753671998",
           "url": "https://www.pakbyte.pk/products/steelseries-arctis-nova-1p-playstation-gaming-headset-black",
           "history": [
+            19990,
             19990,
             19990,
             19990,
@@ -89460,7 +89784,7 @@
             18990,
             18990,
             18990,
-            18990,
+            20390,
             20390,
             20390,
             20390,
@@ -89680,8 +90004,8 @@
           "name": "Logitech MK240 NANO Wireless Keyboard and Mouse Combo (Black/Chartreuse Yellow)",
           "brand": "Logitech",
           "category": "keyboard",
-          "price": 5249,
-          "oldPrice": null,
+          "price": 5990,
+          "oldPrice": 5249,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK240-NANO-Wireless-Keyboard-and-Mouse-Combo-Black-Chartreuse-Yellow-PakByte-Computers-25581107347523.jpg?v=1753674768",
@@ -89698,7 +90022,7 @@
             5249,
             5249,
             5249,
-            5249
+            5990
           ]
         },
         {
@@ -89706,8 +90030,8 @@
           "name": "Logitech MK240 NANO Wireless Keyboard and Mouse Combo - White/Vivid Red",
           "brand": "Logitech",
           "category": "keyboard",
-          "price": 4840,
-          "oldPrice": null,
+          "price": 5990,
+          "oldPrice": 4840,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK240-NANO-Wireless-Keyboard-and-Mouse-Combo-White-Vivid-Red-920-008201-PakByte-Computers-25581107118147.jpg?v=1753674768",
@@ -89724,7 +90048,7 @@
             4840,
             4840,
             4840,
-            4840
+            5990
           ]
         },
         {
@@ -95773,7 +96097,7 @@
           "history": [
             6490,
             6490,
-            6490,
+            6999,
             6999,
             6999,
             6999,
@@ -115377,7 +115701,7 @@
           "history": [
             6490,
             6490,
-            6490,
+            6999,
             6999,
             6999,
             6999,
@@ -125262,7 +125586,7 @@
             38400,
             38400,
             38400,
-            38400,
+            43990,
             43990,
             43990,
             43990,
@@ -130644,7 +130968,7 @@
             44900,
             44900,
             44900,
-            44900,
+            47990,
             47990,
             47990,
             47990,
@@ -156024,6 +156348,96 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_defd88a7",
+          "name": "HP OmniBook X Flip (14-KC0013DX), AMD Ryzen AI 5, 16GB RAM, 512GB SSD, 14.0″ FHD+, OLED To",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 242999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_hp_omnibook_x_flip_deep_espresso.webp",
+          "url": "https://rbtechngames.com/product/hp-omnibook-x-flip-14-kc0013dx-amd-ryzen-ai-5-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-oled-touch-display-deep-espresso-open-box",
+          "history": [
+            242999
+          ]
+        },
+        {
+          "id": "rbtechgames_50e44279",
+          "name": "HP EliteBook 8 G1A 14, AMD Ryzen 7 Pro, 16GB RAM, 512GB SSD, 14.0″ FHD+, IPS Touch Display",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 199999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_hp_elitebook_8_g1a_4_glacier_silver.png",
+          "url": "https://rbtechngames.com/product/hp-elitebook-8-g1a-14-amd-ryzen-7-pro-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-ips-touch-display-glacier-silver-used",
+          "history": [
+            199999
+          ]
+        },
+        {
+          "id": "rbtechgames_a9389f60",
+          "name": "HP EliteBook 865 G11, AMD Ryzen 7 Pro, 16GB RAM, 512GB SSD, 16.0″ FHD+, IPS Display, Pike ",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 199999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_hp_elitebook_840_g11.webp",
+          "url": "https://rbtechngames.com/product/hp-elitebook-865-g11-amd-ryzen-7-pro-16gb-ram-512gb-ssd-16-0%e2%80%b3-fhd-ips-display-pike-silver-used",
+          "history": [
+            199999
+          ]
+        },
+        {
+          "id": "rbtechgames_11c66ab5",
+          "name": "HP EliteBook 845 G11, AMD Ryzen 7 Pro, 16GB RAM, 512GB SSD, 14.0″ FHD+, IPS Display, Pike ",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 184999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_hp_elitebook_840_g11.webp",
+          "url": "https://rbtechngames.com/product/hp-elitebook-845-g11-amd-ryzen-7-pro-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-ips-display-pike-silver-used",
+          "history": [
+            184999
+          ]
+        },
+        {
+          "id": "rbtechgames_932a1c2a",
+          "name": "Lenovo Legion 5i Gen 11 (15IAX11), Intel Core 7 245HX, 16GB RAM, 512GB SSD, RTX 5060, 15.3",
+          "brand": "Intel",
+          "category": "gpu",
+          "price": 474999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_lenovo_legion_5_gen_11_15iax_11_glacier_white_2.avif",
+          "url": "https://rbtechngames.com/product/lenovo-legion-5i-gen-11-15iax11-intel-core-ultra-7-245hx-16gb-ram-512gb-ssd-rtx-5060-15-3-qhd-165hz-oled-display-glacier-white-new",
+          "history": [
+            474999
+          ]
+        },
+        {
+          "id": "rbtechgames_12d66682",
+          "name": "Asus Ascent QN10 80 TOPS NPU AI Mini PC &#8211; Snapdragon X2 Elite (32GB RAM/512GB SSD)",
+          "brand": "ASUS",
+          "category": "ram",
+          "price": 399999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_ascent_qn10_3.webp",
+          "url": "https://rbtechngames.com/product/asus-ascent-qn10-80-tops-npu-ai-mini-pc-snapdragon-x2-elite-32gb-ram-512gb-ssd",
+          "history": [
+            399999
+          ]
+        },
+        {
           "id": "rbtechgames_4aa59913",
           "name": "MSI Thin 15 B12V (B12VE-2023US), Intel Core i7 12th Gen, 16GB RAM, 512GB SSD, RTX 4050, 15",
           "brand": "MSI",
@@ -156035,6 +156449,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_msi_thin_15_b12v_cosmos_gray.webp",
           "url": "https://rbtechngames.com/product/msi-thin-15-b12v-b12ve-2023us-intel-core-i7-12th-gen-16gb-ram-512gb-ssd-rtx-4050-15-6-fhd-144hz-ips-display-cosmos-gray-used",
           "history": [
+            242999,
             242999,
             242999,
             242999,
@@ -156058,6 +156473,7 @@
             349999,
             349999,
             349999,
+            349999,
             349999
           ]
         },
@@ -156077,6 +156493,7 @@
             316999,
             316999,
             316999,
+            304999,
             304999
           ]
         },
@@ -156096,6 +156513,7 @@
             324999,
             324999,
             324999,
+            309999,
             309999
           ]
         },
@@ -156111,6 +156529,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_asus_rog_strix_g16_2025_eclipse_gray.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2025-g614fm-ws94-amd-ryzen-9-9955hx-16gb-ram-1tb-ssd-rtx-5060-16-fhd-165hz-ips-display-eclipse-gray-used",
           "history": [
+            449999,
             449999,
             449999,
             449999,
@@ -156134,6 +156553,7 @@
             284999,
             284999,
             284999,
+            284999,
             284999
           ]
         },
@@ -156149,6 +156569,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/01/LOQ_15IRX9_CT1_02.avif",
           "url": "https://rbtechngames.com/product/lenovo-loq-15-15irx9-intel-core-i5-13th-gen-12gb-ram-512gb-ssd-rtx-4050-15-6-fhd-144hz-ips-display-luna-grey-used",
           "history": [
+            239999,
             239999,
             239999,
             239999,
@@ -156172,6 +156593,7 @@
             439999,
             439999,
             439999,
+            439999,
             439999
           ]
         },
@@ -156187,6 +156609,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_gravastar_mercury_v75_pro_cyberflux.webp",
           "url": "https://rbtechngames.com/product/gravastar-mercury-v75-pro-hall-effect-wired-tkl-magnetic-gaming-keyboard-with-rapid-trigger-cyberflux",
           "history": [
+            64999,
             64999,
             64999,
             64999,
@@ -156210,6 +156633,7 @@
             21999,
             21999,
             21999,
+            21999,
             21999
           ]
         },
@@ -156225,6 +156649,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_leobog_amg65_cyber_star_nights.webp",
           "url": "https://rbtechngames.com/product/aula-leobog-amg65-gasket-65-wireless-mechanical-gaming-keyboard-with-dot-matrix-led-screen-and-smart-screen-cyber-star-nights-linear-jasper-switches",
           "history": [
+            21999,
             21999,
             21999,
             21999,
@@ -156248,6 +156673,7 @@
             21999,
             21999,
             21999,
+            21999,
             21999
           ]
         },
@@ -156263,6 +156689,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_l99_crimson_shadow.webp",
           "url": "https://rbtechngames.com/product/aula-l99-smart-custom-wireless-mechanical-gaming-keyboard-with-touch-screen-crimson-shadow-caramel-latte-switches",
           "history": [
+            23999,
             23999,
             23999,
             23999,
@@ -156286,6 +156713,7 @@
             21999,
             21999,
             21999,
+            21999,
             21999
           ]
         },
@@ -156305,6 +156733,7 @@
             21999,
             21999,
             21999,
+            21999,
             21999
           ]
         },
@@ -156314,7 +156743,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 12999,
-          "oldPrice": 13999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_f75_he_baclk_contour.avif",
@@ -156324,6 +156753,7 @@
             13999,
             13999,
             13999,
+            12999,
             12999
           ]
         },
@@ -156333,7 +156763,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 13499,
-          "oldPrice": 13999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_f75_he_white_contour.avif",
@@ -156343,6 +156773,7 @@
             13999,
             13999,
             13999,
+            13499,
             13499
           ]
         },
@@ -156352,7 +156783,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 12999,
-          "oldPrice": 13999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_f75_he_gradient_grey.avif",
@@ -156362,6 +156793,7 @@
             13999,
             13999,
             13999,
+            12999,
             12999
           ]
         },
@@ -156381,6 +156813,7 @@
             16499,
             16499,
             16499,
+            16499,
             16499
           ]
         },
@@ -156390,7 +156823,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 19999,
-          "oldPrice": 21999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_attack_shark_r86_he_moonlight.webp",
@@ -156400,6 +156833,7 @@
             21999,
             21999,
             21999,
+            19999,
             19999
           ]
         },
@@ -156415,6 +156849,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_rawm_leviathan_v4_gt_gunmetal_black.webp",
           "url": "https://rbtechngames.com/product/rawm-leviathan-v4-gt-dual-8k-wireless-gaming-mouse-abyss-blue-matte-black-gunmetal-black",
           "history": [
+            27499,
             27499
           ]
         },
@@ -156430,6 +156865,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_attack_shark_v2_air_black_white.webp",
           "url": "https://rbtechngames.com/product/attack-shark-v2-air-ergonomic-wireless-gaming-mouse-black-white-black-white",
           "history": [
+            19499,
             19499
           ]
         },
@@ -156445,6 +156881,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_attack_shark_f1_air_black_white.webp",
           "url": "https://rbtechngames.com/product/attack-shark-f1-air-ultra-lightweight-wireless-gaming-mouse-black-white-black-white",
           "history": [
+            19499,
             19499
           ]
         },
@@ -156460,6 +156897,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_atk_dragonfly_a9_leviatan_edition.webp",
           "url": "https://rbtechngames.com/product/atk-dragonfly-a9-air-lightwight-wireless-gaming-mouse-black-white-leviatan-edition",
           "history": [
+            21499,
             21499,
             21499,
             21499,
@@ -156485,6 +156923,7 @@
             19999,
             19999,
             19999,
+            19999,
             19999
           ]
         },
@@ -156500,6 +156939,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/01/rbtech_atk_blazing_sky_x1_v2_series_metallic_red.webp",
           "url": "https://rbtechngames.com/product/atk-blazing-sky-x1-v2-ultimate-2-0-esports-wireless-gaming-mouse-black-white-metallic-red-metallic-silver-2",
           "history": [
+            18999,
             18999,
             18999,
             18999,
@@ -156525,6 +156965,7 @@
             22999,
             22999,
             22999,
+            22999,
             22999
           ]
         },
@@ -156545,6 +156986,7 @@
             299999,
             299999,
             299999,
+            299999,
             299999
           ]
         },
@@ -156560,6 +157002,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_gigabyte_rtx_5060_ti_windforce_max_oc_6gb.webp",
           "url": "https://rbtechngames.com/product/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-graphics-card-used",
           "history": [
+            234999,
             234999,
             234999,
             234999,
@@ -156595,6 +157038,7 @@
             174999,
             169999,
             169999,
+            169999,
             169999
           ]
         },
@@ -156604,7 +157048,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 3499,
-          "oldPrice": 3999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_attack_shark_cm02pro_black.webp",
@@ -156620,6 +157064,7 @@
             3999,
             3999,
             3999,
+            3499,
             3499
           ]
         },
@@ -156635,6 +157080,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/06/rbtech_aula_f87_pro_v2_white_contours.webp",
           "url": "https://rbtechngames.com/product/aula-f87-pro-v2-tkl-wireless-rgb-gaming-keyboard-white-contours-star-vector-switch",
           "history": [
+            14499,
             14499,
             14499,
             14499,
@@ -156670,7 +157116,7 @@
             292999,
             292999,
             292999,
-            292999,
+            286999,
             286999
           ]
         },
@@ -156686,6 +157132,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_dell_alienware_15_da15265_nova_black.webp",
           "url": "https://rbtechngames.com/product/dell-alienware-15-da15265-amd-ryzen-7-260-16gb-ram-1tb-ssd-rtx-5050-15-3-fhd-144hz-ips-display-nova-black-used",
           "history": [
+            347999,
             347999
           ]
         },
@@ -157231,7 +157678,7 @@
             257999,
             257999,
             257999,
-            257999,
+            244999,
             244999
           ]
         },
@@ -157283,7 +157730,7 @@
             257999,
             257999,
             257999,
-            257999,
+            252999,
             252999
           ]
         },
@@ -157309,7 +157756,7 @@
             382999,
             382999,
             382999,
-            382999,
+            364999,
             364999
           ]
         },
@@ -157361,7 +157808,7 @@
             389999,
             389999,
             389999,
-            389999,
+            364999,
             364999
           ]
         },
@@ -157387,7 +157834,7 @@
             384999,
             384999,
             384999,
-            384999,
+            359999,
             359999
           ]
         },
@@ -157959,7 +158406,7 @@
             394999,
             394999,
             394999,
-            394999,
+            384999,
             384999
           ]
         },
@@ -158905,7 +159352,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 11999,
-          "oldPrice": 12999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_aula_f75_wind_retro_white.webp",
@@ -158921,7 +159368,7 @@
             12999,
             12999,
             12999,
-            12999,
+            11999,
             11999
           ]
         },
@@ -158931,7 +159378,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 11499,
-          "oldPrice": 12999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_aula_f75_wind_black_dark_grey.webp",
@@ -158947,7 +159394,7 @@
             12999,
             12999,
             12999,
-            12999,
+            11499,
             11499
           ]
         },
@@ -159415,7 +159862,7 @@
             394999,
             394999,
             394999,
-            394999,
+            374999,
             374999
           ]
         },
@@ -159848,7 +160295,7 @@
           "url": "https://rbtechngames.com/product/gigabyte-geforce-rtx-5060-windforce-max-oc-8gb-graphics-card-used",
           "history": [
             124999,
-            124999,
+            128499,
             128499,
             128499,
             128499,
@@ -160065,7 +160512,7 @@
             434999,
             434999,
             434999,
-            434999,
+            399999,
             399999
           ]
         },
@@ -160377,7 +160824,7 @@
             389999,
             389999,
             389999,
-            389999,
+            377999,
             377999
           ]
         },
@@ -160630,7 +161077,7 @@
             14999,
             14999,
             14999,
-            14999,
+            12499,
             12499,
             12499,
             12499,
@@ -160783,7 +161230,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/07/rbtech_asus_rog_astral_rtx_5090_oc_white.png",
           "url": "https://rbtechngames.com/product/asus-rog-astral-geforce-rtx-5090-32gb-white-oc-edition-graphics-card",
           "history": [
-            2649999,
+            2549999,
             2549999,
             2549999,
             2549999,
@@ -160871,7 +161318,7 @@
             309999,
             309999,
             309999,
-            309999,
+            299999,
             299999
           ]
         },
@@ -160907,7 +161354,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 17499,
-          "oldPrice": 19999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/06/rbtech_attack_shark_x87_ultra_forged_Carbon.webp",
@@ -160923,7 +161370,7 @@
             19999,
             19999,
             19999,
-            19999,
+            17499,
             17499
           ]
         },
@@ -161095,7 +161542,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/06/rbtech_aula_f87_pro_v2_gradient_grey.webp",
           "url": "https://rbtechngames.com/product/aula-f87-pro-v2-tkl-wireless-rgb-gaming-keyboard-gradient-grey-greywood-v4-switch",
           "history": [
-            12499,
+            14499,
             14499,
             14499,
             14499,
@@ -161167,7 +161614,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 19499,
-          "oldPrice": 19999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/06/rbtech_attack_shark_x11_ultra_black.webp",
@@ -161183,7 +161630,7 @@
             19999,
             19999,
             19999,
-            19999,
+            19499,
             19499
           ]
         },
@@ -161277,6 +161724,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/05/rbtech_aula_nova75_gray_white.jpg",
           "url": "https://rbtechngames.com/product/aula-nova75-wireless-custom-mechanical-rgb-lcd-gaming-keyboard-white-grey-star-vector-switch",
           "history": [
+            14999,
             14999
           ]
         },
@@ -161578,6 +162026,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_9350s.webp",
           "url": "https://rbtechngames.com/product/rapoo-9350s-multi-mode-wireless-keyboard-mouse-combo-black",
           "history": [
+            9595,
             9595
           ]
         },
@@ -161593,6 +162042,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_9510m.webp",
           "url": "https://rbtechngames.com/product/rapoo-9510m-ultra-slim-multi-mode-wireless-keyboard-mouse-combo-black",
           "history": [
+            8995,
             8995
           ]
         },
@@ -161634,6 +162084,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_9560m.png",
           "url": "https://rbtechngames.com/product/rapoo-9560m-multi-mode-wireless-keyboard-mouse-combo-black",
           "history": [
+            24999,
             24999
           ]
         },
@@ -161649,6 +162100,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_x130pro.png",
           "url": "https://rbtechngames.com/product/rapoo-x130pro-wired-keyboard-mouse-combo-black",
           "history": [
+            2545,
             2545
           ]
         },
@@ -161976,7 +162428,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_asus_tuf_gaming_rtx_5070_ti_16gb_oc.webp",
           "url": "https://rbtechngames.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition-graphics-card",
           "history": [
-            479999,
+            464999,
             464999,
             464999,
             464999,
@@ -162043,12 +162495,38 @@
           ]
         },
         {
+          "id": "rbtechgames_026b2d01",
+          "name": "Lenovo Legion 5 (15AHP10), AMD Ryzen 7 260, 16GB RAM, 512GB SSD, RTX 5060, 15.1&#8243; QHD",
+          "brand": "AMD",
+          "category": "gpu",
+          "price": 479999,
+          "oldPrice": 464999,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_lenovo_legion_5_15ahp10.webp",
+          "url": "https://rbtechngames.com/product/lenovo-legion-5-15ahp10-amd-ryzen-7-260-16gb-ram-512gb-ssd-rtx-5060-15-1-qhd-165hz-oled-display-eclipse-black-used",
+          "history": [
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            464999,
+            479999
+          ]
+        },
+        {
           "id": "rbtechgames_3946f100",
           "name": "Attack Shark R11 Ultra Carbon Fiber Wireless 8K Mouse &#8211; Forged Black/Weave Black",
           "brand": "Attack",
           "category": "mouse",
           "price": 19999,
-          "oldPrice": 21999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_attack_shark_r11_ultra_forged_black.webp",
@@ -162064,7 +162542,7 @@
             21999,
             21999,
             21999,
-            21999,
+            19999,
             19999
           ]
         },
@@ -162074,7 +162552,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 14499,
-          "oldPrice": 14999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/02/rbtech_attack_shark_k86_moonlit_night.webp",
@@ -162090,7 +162568,7 @@
             14999,
             14999,
             14999,
-            14999,
+            14499,
             14499
           ]
         },
@@ -162230,13 +162708,12 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 12499,
-          "oldPrice": 13999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_attack_shark_x820ultra_star_white.webp",
           "url": "https://rbtechngames.com/product/attack-shark-x820ultra-75-wireless-rgb-mechanical-gaming-keyboard-star-white-star-black-moonlit-night-white-contours-gift-switch-shark-switch",
           "history": [
-            16499,
             13999,
             13999,
             13999,
@@ -162247,6 +162724,7 @@
             13999,
             13999,
             13999,
+            12499,
             12499
           ]
         },
@@ -162438,7 +162916,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 53499,
-          "oldPrice": 57999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_amd_ryzen_5_9600x.avif",
@@ -162454,7 +162932,7 @@
             57999,
             57999,
             57999,
-            57999,
+            53499,
             53499
           ]
         },
@@ -162745,6 +163223,32 @@
           ]
         },
         {
+          "id": "rbtechgames_fffca4d4",
+          "name": "UGREEN 70503 M.2 NVME to PCI Express 3.0 x4 Adapter Card",
+          "brand": "UGREEN",
+          "category": "storage",
+          "price": 2399,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2025/11/rbtech_ugreen_70503.jpg",
+          "url": "https://rbtechngames.com/product/ugreen-70503-m-2-nvme-to-pci-express-3-0-x4-adapter-card",
+          "history": [
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399
+          ]
+        },
+        {
           "id": "rbtechgames_1ef59850",
           "name": "MSI Pro B850-S WIFI6E ATX AM5 DDR5 Gaming Motherboard",
           "brand": "MSI",
@@ -162802,7 +163306,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 13999,
-          "oldPrice": 14999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/10/rbtech_aula_f75_max_light_blue_white_purple.webp",
@@ -162818,6 +163322,7 @@
             14999,
             14999,
             14999,
+            13999,
             13999
           ]
         },
@@ -162963,6 +163468,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/09/rbtech_silverstone_triton_750rx.jpg",
           "url": "https://rbtechngames.com/product/silverstone-triton-750rx-750w-80-plus-gold-power-supply",
           "history": [
+            22999,
             22999
           ]
         },
@@ -163076,7 +163582,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 12499,
-          "oldPrice": 14499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/08/rbtech_attack_shark_r82_he_black.webp",
@@ -163092,7 +163598,7 @@
             14499,
             14499,
             14499,
-            14499,
+            12499,
             12499
           ]
         },
@@ -163135,7 +163641,7 @@
           "url": "https://rbtechngames.com/product/lexar-nq780-m-2-2280-pcie-gen-4-nvme-ssd-1tb-2tb-4tb",
           "history": [
             39999,
-            39999,
+            24999,
             24999,
             24999,
             24999,
@@ -163232,7 +163738,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 13499,
-          "oldPrice": 16999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/08/rbtech_attack_shark_k98_yacht_blue.png",
@@ -163248,7 +163754,7 @@
             16999,
             16999,
             16999,
-            16999,
+            13499,
             13499
           ]
         },
@@ -163264,7 +163770,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/07/rbtech_aula_f99_pro_blue_white_black.webp",
           "url": "https://rbtechngames.com/product/aula-f99-pro-wireless-rgb-magnetic-gaming-keyboard-blue-white-black-white-black-grey-black-green-blue-side-printed-black-side-printed",
           "history": [
-            15499,
+            15999,
             15999,
             15999,
             15999,
@@ -163524,7 +164030,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/07/rbtech_zotac_rtx_5090_amp_extreme_infinity_32gb.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-5090-amp-extreme-infinity-32gb-graphics-card",
           "history": [
-            2499999,
+            2399999,
             2399999,
             2399999,
             2399999,
@@ -163726,7 +164232,7 @@
           "brand": "Samsung",
           "category": "storage",
           "price": 74999,
-          "oldPrice": 79499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/06/rbtech_samsung_9100_pro.jpg",
@@ -163742,7 +164248,7 @@
             79499,
             79499,
             79499,
-            79499,
+            74999,
             74999
           ]
         },
@@ -163830,7 +164336,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 2749,
-          "oldPrice": 2999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_attack_shark_c01pro_coiled_cable_black.webp",
@@ -163846,7 +164352,7 @@
             2999,
             2999,
             2999,
-            2999,
+            2749,
             2749
           ]
         },
@@ -163882,7 +164388,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 13499,
-          "oldPrice": 15499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_attack_shark_m87_black_green.webp",
@@ -163898,7 +164404,7 @@
             15499,
             15499,
             15499,
-            15499,
+            13499,
             13499
           ]
         },
@@ -163908,7 +164414,7 @@
           "brand": "Attack",
           "category": "keyboard",
           "price": 13499,
-          "oldPrice": 14999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_attack_shark_x87_star_black.webp",
@@ -163924,7 +164430,7 @@
             14999,
             14999,
             14999,
-            14999,
+            13499,
             13499
           ]
         },
@@ -163992,7 +164498,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_msi_rtx_5070_ti_ventus_3x_oc_16gb.png",
           "url": "https://rbtechngames.com/product/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-graphics-card",
           "history": [
-            469999,
+            444999,
             444999,
             444999,
             444999,
@@ -164012,7 +164518,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 12499,
-          "oldPrice": 12999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/04/rbtech_aula_f75_black.webp",
@@ -164028,6 +164534,7 @@
             12999,
             12999,
             12999,
+            12499,
             12499
           ]
         },
@@ -164193,7 +164700,7 @@
           "brand": "Lexar",
           "category": "ram",
           "price": 31499,
-          "oldPrice": 31999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_lexar_16gb.webp",
@@ -164209,7 +164716,7 @@
             31999,
             31999,
             31999,
-            31999,
+            31499,
             31499
           ]
         },
@@ -164219,7 +164726,7 @@
           "brand": "ATTACK",
           "category": "keyboard",
           "price": 11499,
-          "oldPrice": 12499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_attack_shark_x66_white_cheese.webp",
@@ -164235,7 +164742,7 @@
             12499,
             12499,
             12499,
-            12499,
+            11499,
             11499
           ]
         },
@@ -164245,7 +164752,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 48499,
-          "oldPrice": 50499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_amd_ryzen_5_9600x.avif",
@@ -164261,7 +164768,7 @@
             50499,
             50499,
             50499,
-            50499,
+            48499,
             48499
           ]
         },
@@ -164427,7 +164934,7 @@
           "brand": "ATTACK",
           "category": "keyboard",
           "price": 14499,
-          "oldPrice": 14999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/02/rbtech_attack_shark_k86_lavender_blue.webp",
@@ -164443,7 +164950,7 @@
             14999,
             14999,
             14999,
-            14999,
+            14499,
             14499
           ]
         },
@@ -164453,7 +164960,7 @@
           "brand": "ATTACK",
           "category": "keyboard",
           "price": 14999,
-          "oldPrice": 15500,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/01/rbtech_attack_shark_x98pro_cheese_white.webp",
@@ -164469,7 +164976,7 @@
             15500,
             15500,
             15500,
-            15500,
+            14999,
             14999
           ]
         },
@@ -164875,6 +165382,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_logitech_mk540_advanced.jpg",
           "url": "https://rbtechngames.com/product/logitech-mk540-advanced-wireless-keyboard-mouse-combo",
           "history": [
+            11999,
             11999
           ]
         },
@@ -164936,7 +165444,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 11999,
-          "oldPrice": 12499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_attack_shark_x3pro_white_1.webp",
@@ -164952,7 +165460,7 @@
             12499,
             12499,
             12499,
-            12499,
+            11999,
             11999
           ]
         },
@@ -164962,7 +165470,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 54999,
-          "oldPrice": 59999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/02/amd_ryzen7_7700x.jpg",
@@ -164978,7 +165486,7 @@
             59999,
             59999,
             59999,
-            59999,
+            54999,
             54999
           ]
         },
@@ -165014,7 +165522,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 49999,
-          "oldPrice": 53499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/07/rbtech_amd_ryzen_7_7700_tray.jpg",
@@ -165030,7 +165538,7 @@
             53499,
             53499,
             53499,
-            53499,
+            49999,
             49999
           ]
         },
@@ -165092,7 +165600,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 6499,
-          "oldPrice": 7299,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/07/rbtech_attack_shark_x11_white_3.webp",
@@ -165108,7 +165616,7 @@
             7299,
             7299,
             7299,
-            7299,
+            6499,
             6499
           ]
         },
@@ -165118,7 +165626,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 5499,
-          "oldPrice": 5999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/07/rbtech_attack_shark_r1_white_4.webp",
@@ -165134,7 +165642,7 @@
             5999,
             5999,
             5999,
-            5999,
+            5499,
             5499
           ]
         },
@@ -165144,7 +165652,7 @@
           "brand": "Attack",
           "category": "mouse",
           "price": 5499,
-          "oldPrice": 5999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/07/rbtech_attack_shark_r1_black_1.webp",
@@ -165160,7 +165668,7 @@
             5999,
             5999,
             5999,
-            5999,
+            5499,
             5499
           ]
         },
@@ -165430,7 +165938,7 @@
           "brand": "ATTACK",
           "category": "keyboard",
           "price": 14499,
-          "oldPrice": 14999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/05/rbtech_attack_shark_k86_retro_grey.webp",
@@ -165445,6 +165953,7 @@
             14999,
             14999,
             14999,
+            14499,
             14499
           ]
         },
@@ -165480,7 +165989,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 29499,
-          "oldPrice": 30999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2024/04/AMD_RYZEN_5_7500F.jpg",
@@ -165496,7 +166005,7 @@
             30999,
             30999,
             30999,
-            30999,
+            29499,
             29499
           ]
         },
@@ -165964,6 +166473,7 @@
             42999,
             42999,
             42999,
+            42999,
             42999
           ]
         },
@@ -166155,7 +166665,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 36499,
-          "oldPrice": 37499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/08/rbtech_ryzen_7600.jpeg",
@@ -166171,7 +166681,7 @@
             37499,
             37499,
             37499,
-            37499,
+            36499,
             36499
           ]
         },
@@ -166181,7 +166691,7 @@
           "brand": "Samsung",
           "category": "storage",
           "price": 69999,
-          "oldPrice": 73999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/08/rbtech_samsung_990pro_1tb_1.jpg",
@@ -166197,7 +166707,7 @@
             73999,
             73999,
             73999,
-            73999,
+            69999,
             69999
           ]
         },
@@ -166311,7 +166821,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 39999,
-          "oldPrice": 44999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/02/amd_ryzen5_7600x.jpg",
@@ -166327,7 +166837,7 @@
             44999,
             44999,
             44999,
-            44999,
+            39999,
             39999
           ]
         },
@@ -166337,7 +166847,7 @@
           "brand": "AMD",
           "category": "cpu",
           "price": 33499,
-          "oldPrice": 34499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/02/amd_ryzen5_5600.jpg",
@@ -166353,7 +166863,7 @@
             34499,
             34499,
             34499,
-            34499,
+            33499,
             33499
           ]
         },
@@ -166579,6 +167089,7 @@
           "history": [
             109999,
             109999,
+            109999,
             109999
           ]
         },
@@ -166588,7 +167099,7 @@
           "brand": "LEXAR",
           "category": "ram",
           "price": 15499,
-          "oldPrice": 17499,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2021/07/lexar.png",
@@ -166604,7 +167115,7 @@
             17499,
             17499,
             17499,
-            17499,
+            15499,
             15499
           ]
         },
@@ -166692,7 +167203,7 @@
           "brand": "ADATA",
           "category": "ram",
           "price": 31499,
-          "oldPrice": 31999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2021/02/adata_2666.jpg",
@@ -166708,7 +167219,7 @@
             31999,
             31999,
             31999,
-            31999,
+            31499,
             31499
           ]
         },
