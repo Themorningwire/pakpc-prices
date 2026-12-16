@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:40:18.506903+00:00",
+  "lastUpdated": "2026-12-16T01:56:28.094090+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,171 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_17f9cde0",
+          "name": "Antec GSK ATX 1000W 80 Plus Gold Fully Modular Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 39990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797354101",
+          "url": "https://www.pakbyte.pk/products/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply",
+          "history": [
+            39990
+          ]
+        },
+        {
+          "id": "pakbyte_fbd96d7d",
+          "name": "Antec GSK V2 850W 80 Plus Gold Fully Modular Power Supply - White",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 31990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-GSK850W-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797352880",
+          "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-white",
+          "history": [
+            31990
+          ]
+        },
+        {
+          "id": "pakbyte_2204b32d",
+          "name": "Antec GSK V2 850W 80 Plus Gold Fully Modular Power Supply - Black",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 30990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk850-v2-850w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797352400",
+          "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-black",
+          "history": [
+            30990
+          ]
+        },
+        {
+          "id": "pakbyte_ee05b6df",
+          "name": "Antec GSK750 V2 ATX 3.1 750W Full Modular Power Supply - Black",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 26990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-GSK750-V2-Price-in-Pakistan-Pakbyte_1.jpg?v=1797348784",
+          "url": "https://www.pakbyte.pk/products/antec-gsk750-v2-atx-3-1-750w-full-modular-power-supply-black",
+          "history": [
+            26990
+          ]
+        },
+        {
+          "id": "pakbyte_309a9b0f",
+          "name": "Antec Mega1000W Fully Modular Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 39990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ANtec-Mega1000-fully-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797346009",
+          "url": "https://www.pakbyte.pk/products/antec-mega1000w-fully-modular-power-supply",
+          "history": [
+            39990
+          ]
+        },
+        {
+          "id": "pakbyte_9062d06d",
+          "name": "Antec MEGA 850W Gold 80 Plus Gold Fully Modular Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 31990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-mega-850w-gold-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797344831",
+          "url": "https://www.pakbyte.pk/products/antec-mega-850w-gold-80-plus-gold-fully-modular-power-supply",
+          "history": [
+            31990
+          ]
+        },
+        {
+          "id": "pakbyte_57c480d5",
+          "name": "Antec CSK1000 PRO 1000W ATX3.1 Bronze 80 Plus Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 29990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk1000-pro-1000w-80-plus-bronze-semi-modular-power-supply_1.webp?v=1797344340",
+          "url": "https://www.pakbyte.pk/products/antec-csk1000-pro-1000w-atx3-1-bronze-80-plus-power-supply",
+          "history": [
+            29990
+          ]
+        },
+        {
+          "id": "pakbyte_6200cdcf",
+          "name": "Antec CSK850 PRO ATX3.1 Bronze 80 Plus Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 22990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSK850-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797344042",
+          "url": "https://www.pakbyte.pk/products/antec-csk850-pro-atx3-1-bronze-80-plus-power-supply",
+          "history": [
+            22990
+          ]
+        },
+        {
+          "id": "pakbyte_ae62894d",
+          "name": "Antec CSK DC 750W 80 Plus Bronze Non-Modular Power Supply - Black",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 18490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSKDC750w-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797343186",
+          "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-black",
+          "history": [
+            18490
+          ]
+        },
+        {
+          "id": "pakbyte_e74382bf",
+          "name": "Antec CSK DC 750W 80 Plus Bronze Non-Modular Power Supply - White",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 19490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-price-in-_pakistan-pakbyte_1.webp?v=1797342583",
+          "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-white",
+          "history": [
+            19490
+          ]
+        },
+        {
+          "id": "pakbyte_1a9998e4",
+          "name": "Antec CSK DC 650W 80 Plus Bronze Non-Modular Power Supply",
+          "brand": "Antec",
+          "category": "psu",
+          "price": 15490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk650dc-650w-80-plus-bronze-non-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797341767",
+          "url": "https://www.pakbyte.pk/products/antec-csk-dc-650w-80-plus-bronze-non-modular-power-supply",
+          "history": [
+            15490
+          ]
+        },
         {
           "id": "pakbyte_c57f9809",
           "name": "Antec Flux Wood Mid-Tower E-ATX PC Case - Black",
@@ -20,6 +185,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-Flux-Wood-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797260355",
           "url": "https://www.pakbyte.pk/products/antec-flux-wood-mid-tower-e-atx-pc-case-black",
           "history": [
+            32490,
             32490
           ]
         },
@@ -35,6 +201,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Curve-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797258166",
           "url": "https://www.pakbyte.pk/products/antec-c5-curve-argb-mid-tower-atx-pc-case-black",
           "history": [
+            33990,
             33990
           ]
         },
@@ -50,6 +217,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midtoer-rgb-Pc-CAse-Price-in-Pakistan-Pakbye_1.jpg?v=1797257523",
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-white",
           "history": [
+            32990,
             32990
           ]
         },
@@ -65,6 +233,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midower-RGB-Pc-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797256895",
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-black",
           "history": [
+            31990,
             31990
           ]
         },
@@ -80,6 +249,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Argb-Midtower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093628",
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-atx-pc-case-white",
           "history": [
+            27990,
             27990,
             27990,
             27990,
@@ -101,6 +271,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -116,6 +287,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1797092540",
           "url": "https://www.pakbyte.pk/products/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-black",
           "history": [
+            10490,
             10490,
             10490,
             10490,
@@ -137,6 +309,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -152,6 +325,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX10M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091089",
           "url": "https://www.pakbyte.pk/products/antec-vcx10m-rgb-matx-mini-tower-pc-case-black",
           "history": [
+            9490,
             9490,
             9490,
             9490,
@@ -173,6 +347,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -191,6 +366,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -206,6 +382,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DXLIGHT-PC-SYNC-Monitor-Light-Bar-price-in-pakistan-pakbyte_1.webp?v=1796969062",
           "url": "https://www.pakbyte.pk/products/dx-light-pc-sync-monitor-light-bar-with-rgbic-backlight",
           "history": [
+            8490,
             8490,
             8490,
             8490,
@@ -231,6 +408,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -246,6 +424,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1_56e98779-df1d-48a7-a320-efa2b81dc58b.avif?v=1796967906",
           "url": "https://www.pakbyte.pk/products/dx-light-32-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            7990,
             7990,
             7990,
             7990,
@@ -271,6 +450,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -286,6 +466,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1.avif?v=1796967505",
           "url": "https://www.pakbyte.pk/products/dx-light-24-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            6990,
             6990,
             6990,
             6990,
@@ -311,6 +492,7 @@
             5990,
             5990,
             5990,
+            5990,
             5990
           ]
         },
@@ -326,6 +508,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Moondrop-ChuIII-wired-Earbuds-Price-in-Pakistan-Pakbyte_1.jpg?v=1796965334",
           "url": "https://www.pakbyte.pk/products/moondrop-chu-iii-iem-wired-earbuds-with-in-ear-monitors-silver",
           "history": [
+            8990,
             8990,
             8990,
             8990,
@@ -351,6 +534,7 @@
             20990,
             20990,
             20990,
+            20990,
             20990
           ]
         },
@@ -366,6 +550,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/atk-z1-ultimate-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796914755",
           "url": "https://www.pakbyte.pk/products/atk-blazing-sky-z1-ultimate-2-0-wireless-gaming-mouse-orange",
           "history": [
+            19990,
             19990,
             19990,
             19990,
@@ -391,6 +576,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -411,6 +597,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -426,6 +613,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-x9-ultra-wireless-gaming-mouse-black-price-in-pakistan-pakbyte.webp?v=1796903016",
           "url": "https://www.pakbyte.pk/products/aula-x9-ultra-paw3950-sensor-wireless-gaming-mouse-black",
           "history": [
+            12490,
             12490,
             12490,
             12490,
@@ -453,6 +641,7 @@
             11990,
             11990,
             11990,
+            11990,
             11990
           ]
         },
@@ -468,6 +657,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796902044",
           "url": "https://www.pakbyte.pk/products/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-black",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -495,6 +685,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -510,6 +701,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc900-price-in-pakistan-pakbyte.webp?v=1796901605",
           "url": "https://www.pakbyte.pk/products/aula-sc900-pro-wireless-gaming-mouse-black",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -537,6 +729,7 @@
             5790,
             5790,
             5790,
+            5790,
             5790
           ]
         },
@@ -552,6 +745,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-Wind-SC580MAX-Wireless-Gaming-Mouse-Price-in-Pakistan-White-Price-in-Pakistan-Pakbyte.jpg?v=1796900079",
           "url": "https://www.pakbyte.pk/products/aula-sc580max-tri-mode-wireless-gaming-mouse-white",
           "history": [
+            6990,
             6990,
             6990,
             6990,
@@ -579,6 +773,7 @@
             6990,
             6990,
             6990,
+            6990,
             6990
           ]
         },
@@ -594,6 +789,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc620-price-in-pakistan-pakbyte_1.webp?v=1796899392",
           "url": "https://www.pakbyte.pk/products/aula-sc620-2-4g-usb-c-bt-wireless-gaming-mouse-black",
           "history": [
+            4990,
             4990,
             4990,
             4990,
@@ -621,6 +817,7 @@
             7390,
             7390,
             7390,
+            7390,
             7390
           ]
         },
@@ -636,6 +833,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1796898438",
           "url": "https://www.pakbyte.pk/products/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-gradient-grey",
           "history": [
+            7990,
             7990,
             7990,
             7990,
@@ -663,6 +861,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -678,6 +877,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-S100-PRO-Wireless-English-Keyboard-LIGHT-BLUE-Price-in-Pakistan-Pakbyte.webp?v=1796896854",
           "url": "https://www.pakbyte.pk/products/aula-s100-full-size-mechanical-gaming-keyboard-blue-blue-switches",
           "history": [
+            8490,
             8490,
             8490,
             8490,
@@ -705,6 +905,7 @@
             8390,
             8390,
             8390,
+            8390,
             8390
           ]
         },
@@ -720,6 +921,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-A700-MAX-Wireless-Gaming-Headset-price-in-pakistan-pakbyte.webp?v=1796887861",
           "url": "https://www.pakbyte.pk/products/aula-a700-max-7-1-virtual-surround-sound-wireless-gaming-headset-white-blue",
           "history": [
+            12990,
             12990,
             12990,
             12990,
@@ -747,6 +949,7 @@
             9190,
             9190,
             9190,
+            9190,
             9190
           ]
         },
@@ -762,6 +965,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a500-price-in-pakistan-pakbyte.webp?v=1796887139",
           "url": "https://www.pakbyte.pk/products/aula-a500-wireless-gaming-tri-mode-headset-with-anc-gold",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -789,6 +993,7 @@
             1990,
             1990,
             1990,
+            1990,
             1990
           ]
         },
@@ -810,6 +1015,7 @@
             1790,
             1790,
             1790,
+            1790,
             1790
           ]
         },
@@ -825,6 +1031,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-tuf-rx-6700-xt-price-in-pakistan-pakbyte-3.jpg?v=1796815805",
           "url": "https://www.pakbyte.pk/products/asus-tuf-gaming-radeon-rx-6700-xt-oc-edition-12gb-gddr6-graphic-card",
           "history": [
+            99990,
             99990,
             99990,
             99990,
@@ -854,6 +1061,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -869,6 +1077,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mini60-he-pro-price-in-pakistan-pakbyte_1_c8f5f818-4248-42eb-b7b7-87a9d56977ec.webp?v=1796813139",
           "url": "https://www.pakbyte.pk/products/aula-mini60-he-pro-wireless-gaming-keyboard-white-stormrise-magnetic-switch",
           "history": [
+            8990,
             8990,
             8990,
             8990,
@@ -898,6 +1107,7 @@
             8990,
             8990,
             8990,
+            8990,
             8990
           ]
         },
@@ -913,6 +1123,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-WIN68-HE-Max-Hall-Effect-Gaming-Keyboard-Price-in-Pakistan-Pakbyte_4.avif?v=1796802007",
           "url": "https://www.pakbyte.pk/products/aula-win68-he-max-hall-effect-gaming-keyboard-wing-chun-magnetic-switch-light-dark-grey-yellow",
           "history": [
+            10990,
             10990,
             10990,
             10990,
@@ -942,6 +1153,7 @@
             11990,
             11990,
             11990,
+            11990,
             11990
           ]
         },
@@ -957,6 +1169,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-WIN60-HE-Wired-Magnetic-Gaming-Keyboard-price-in-pakistan-pakbyte.webp?v=1796801428",
           "url": "https://www.pakbyte.pk/products/aula-win60-he-wired-magnetic-gaming-keyboard-black-contour-wing-chun-magnetic-switch",
           "history": [
+            9990,
             9990,
             9990,
             9990,
@@ -986,6 +1199,7 @@
             12990,
             12990,
             12990,
+            12990,
             12990
           ]
         },
@@ -1001,6 +1215,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-L99-Smart-Screen-Mechanical-Gaming-Keyboard-Blackstorm-price-in-pakistan-pakbyte_1.jpg?v=1796799285",
           "url": "https://www.pakbyte.pk/products/aula-l99-smart-screen-mechanical-gaming-keyboard-blackstorm-raindrop-switch",
           "history": [
+            21990,
             21990,
             21990,
             21990,
@@ -1030,6 +1245,7 @@
             21990,
             21990,
             21990,
+            21990,
             21990
           ]
         },
@@ -1045,6 +1261,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-max-keyboard-gradient-grey-price-in-pakistan-pakbyte_1.webp?v=1796796689",
           "url": "https://www.pakbyte.pk/products/aula-f99-max-side-engraved-wireless-mechanical-keyboard-gradient-gray-reaper-switches",
           "history": [
+            16490,
             16490,
             16490,
             16490,
@@ -1074,6 +1291,7 @@
             14990,
             14990,
             14990,
+            14990,
             14990
           ]
         },
@@ -1089,6 +1307,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-pro-price-in-pakistan-pakbyte_1_2bb76b39-a044-400b-9b48-0ea832256eab.webp?v=1796795897",
           "url": "https://www.pakbyte.pk/products/aula-f99-pro-wireless-gaming-keyboard-glacier-blue-star-vector-switches",
           "history": [
+            14990,
             14990,
             14990,
             14990,
@@ -1118,6 +1337,7 @@
             14490,
             14490,
             14490,
+            14490,
             14490
           ]
         },
@@ -1133,6 +1353,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-ch530-wireless-headphones-price-in-pakistan-pakbyte.jpg?v=1796731870",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-pink",
           "history": [
+            16990,
             16990,
             16990,
             16990,
@@ -1166,6 +1387,7 @@
             16990,
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -1181,6 +1403,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-ch-530n-wireless-headphoness-price-in-pakistan-pakbyte.jpg?v=1796731411",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-coral",
           "history": [
+            16990,
             16990,
             16990,
             16990,
@@ -1214,6 +1437,7 @@
             16990,
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -1229,6 +1453,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-ch530-wireless_headphones_with_microphone-price-in-pakistan-pakbyte.jpg?v=1796730803",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch530-on-ear-wireless-headphones-with-microphone-white",
           "history": [
+            16990,
             16990,
             16990,
             16990,
@@ -1262,6 +1487,7 @@
             16990,
             16990,
             16990,
+            16990,
             16990
           ]
         },
@@ -1277,6 +1503,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-MDR-15XC-Blue-Headphones-Price-in-Pakistan-Pakbyte_10.jpg?v=1796729841",
           "url": "https://www.pakbyte.pk/products/sony-ier-ex15c-usb-c-plug-wired-in-ear-headphones-with-mic-blue",
           "history": [
+            4990,
             4990,
             4990,
             4990,
@@ -1310,6 +1537,7 @@
             4990,
             4990,
             4990,
+            4990,
             4990
           ]
         },
@@ -1325,6 +1553,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-MDR-15XC-Pink-Headphones-Price-in-Pakistan-Pakbyte_3.jpg?v=1796728158",
           "url": "https://www.pakbyte.pk/products/sony-ier-ex15c-usb-c-plug-wired-in-ear-headphones-with-mic-pink",
           "history": [
+            4990,
             4990,
             4990,
             4990,
@@ -1358,6 +1587,7 @@
             4990,
             4990,
             4990,
+            4990,
             4990
           ]
         },
@@ -1373,6 +1603,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-ch730n-wireless-headphones-price-in-pakistan-akbyte_1.jpg?v=1796713317",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-oat",
           "history": [
+            36990,
             36990,
             36990,
             36990,
@@ -1406,6 +1637,7 @@
             36990,
             36990,
             36990,
+            36990,
             36990
           ]
         },
@@ -1421,6 +1653,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-ch730n-wireless-noise-cancelling-headphones-price-in-pakistan-pakbyte_1.jpg?v=1796709211",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-pink",
           "history": [
+            36990,
             36990,
             36990,
             36990,
@@ -1454,6 +1687,7 @@
             36990,
             36990,
             36990,
+            36990,
             36990
           ]
         },
@@ -1469,6 +1703,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-ch730n_wireless_noise_cancelling_headphones-price-in-pakistan-pakbyte_3.jpg?v=1796708458",
           "url": "https://www.pakbyte.pk/products/sony-wh-ch730n-wireless-noise-cancelling-headphones-white",
           "history": [
+            36990,
             36990,
             36990,
             36990,
@@ -1502,6 +1737,7 @@
             74990,
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -1517,6 +1753,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony_wh-1000xm4c_wireless_noise_cancelling_headphones_m4_2nd_gen_price-in-pakistan-pakbyte_1.jpg?v=1796707490",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm4c-wireless-noise-cancelling-headphones-m4-2nd-gen-black",
           "history": [
+            74990,
             74990,
             74990,
             74990,
@@ -1550,6 +1787,7 @@
             74990,
             74990,
             74990,
+            74990,
             74990
           ]
         },
@@ -1565,6 +1803,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-1000x-the-collexion-price-in-pakistan-pakbyte_5.webp?v=1796640444",
           "url": "https://www.pakbyte.pk/products/sony-1000x-the-collexion-wireless-noise-cancelling-headphones-platinum",
           "history": [
+            189990,
             189990,
             189990,
             189990,
@@ -1600,6 +1839,7 @@
             189990,
             189990,
             189990,
+            189990,
             189990
           ]
         },
@@ -1625,6 +1865,7 @@
             113990,
             113990,
             113990,
+            113990,
             113990
           ]
         },
@@ -1640,6 +1881,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/sony-wh-1000xm6-price-in-pakistan-pakbyte_1.webp?v=1796628168",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm6-the-best-wireless-noise-canceling-headphones-sand-pink",
           "history": [
+            113990,
             113990,
             113990,
             113990,
@@ -3225,7 +3467,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-z890-tomahawk-wifi-ii-price-in-pakistan-pakbyte_1.webp?v=1795069125",
           "url": "https://www.pakbyte.pk/products/msi-mag-z890-tomahawk-wifi-ii-motherboard",
           "history": [
-            127990,
+            120490,
             120490,
             120490,
             120490,
@@ -9290,6 +9532,7 @@
             13490,
             13490,
             13490,
+            13490,
             13490
           ]
         },
@@ -9361,7 +9604,7 @@
             4790,
             4790,
             4790,
-            4790,
+            4740,
             4740,
             4740,
             4740,
@@ -9386,7 +9629,7 @@
             28490,
             28490,
             28490,
-            28490,
+            24990,
             24990,
             24990,
             24990,
@@ -9413,7 +9656,7 @@
             2190,
             2190,
             2190,
-            2190,
+            1990,
             1990,
             1990,
             1990,
@@ -9439,7 +9682,7 @@
             9490,
             9490,
             9490,
-            9490,
+            8990,
             8990,
             8990,
             8990,
@@ -9491,7 +9734,7 @@
             9490,
             9490,
             9490,
-            9490,
+            9190,
             9190,
             9190,
             9190,
@@ -9933,7 +10176,7 @@
             12990,
             12990,
             12990,
-            12990,
+            11490,
             11490,
             11490,
             11490,
@@ -9959,7 +10202,7 @@
             12990,
             12990,
             12990,
-            12990,
+            11490,
             11490,
             11490,
             11490,
@@ -10011,7 +10254,7 @@
             6790,
             6790,
             6790,
-            6790,
+            6240,
             6240,
             6240,
             6240,
@@ -10063,7 +10306,7 @@
             8490,
             8490,
             8490,
-            8490,
+            8390,
             8390,
             8390,
             8390,
@@ -13962,7 +14205,7 @@
             132999,
             132999,
             132999,
-            132999,
+            189990,
             189990,
             189990,
             189990,
@@ -15732,7 +15975,7 @@
             14990,
             14990,
             14990,
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -19892,7 +20135,7 @@
             14990,
             14990,
             14990,
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -21710,7 +21953,7 @@
             11490,
             11490,
             11490,
-            11490,
+            12490,
             12490,
             12490,
             12490,
@@ -21736,7 +21979,7 @@
             7490,
             7490,
             7490,
-            7490,
+            7790,
             7790,
             7790,
             7790,
@@ -21840,7 +22083,7 @@
             18990,
             18990,
             18990,
-            18990,
+            16490,
             16490,
             16490,
             16490,
@@ -22179,7 +22422,7 @@
             4990,
             4990,
             4990,
-            4990,
+            4740,
             4740,
             4740,
             4740,
@@ -22205,7 +22448,7 @@
             4990,
             4990,
             4990,
-            4990,
+            4740,
             4740,
             4740,
             4740,
@@ -25503,7 +25746,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/attack-shark-r68-he-price-in-pakistan-pakbyte_1.webp?v=1774859724",
           "url": "https://www.pakbyte.pk/products/attack-shark-r68-he-carbon-fiber-8000hz-rapid-trigger-keyboard-carbon-ink-blade",
           "history": [
-            14990,
+            16490,
             16490,
             16490,
             16490,
@@ -38249,7 +38492,7 @@
             1790,
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -38275,7 +38518,7 @@
             1790,
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -40408,6 +40651,7 @@
             18490,
             18490,
             18490,
+            18490,
             18490
           ]
         },
@@ -41883,7 +42127,7 @@
             5990,
             5990,
             5990,
-            5990,
+            5790,
             5790,
             5790,
             5790,
@@ -46144,7 +46388,7 @@
           "url": "https://www.pakbyte.pk/products/adata-premier-16gb-3200mhz-ddr4-desktop-memory",
           "history": [
             34990,
-            34990,
+            28990,
             28990,
             28990,
             28990,
@@ -60256,7 +60500,7 @@
           "category": "gpu",
           "price": 99990,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-rtx-3070-aorus-master-price-in-pakistan-pakbyte_1.jpg?v=1756116294",
           "url": "https://www.pakbyte.pk/products/gigabyte-aorus-rtx-3070-master-8g-graphic-card",
@@ -60282,7 +60526,7 @@
           "category": "gpu",
           "price": 104999,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-gaming-x-trio-rtx-3070-price-in-pakistan-pakbyte_2.jpg?v=1756115984",
           "url": "https://www.pakbyte.pk/products/msi-rtx-3070-gaming-x-trio-8gb-graphic-card",
@@ -66710,7 +66954,7 @@
           "url": "https://www.pakbyte.pk/products/sony-zx-series-mdr-zx110ap-wired-on-ear-headphones-with-mic-white",
           "history": [
             3990,
-            3990,
+            5990,
             5990,
             5990,
             5990,
@@ -66736,7 +66980,7 @@
           "url": "https://www.pakbyte.pk/products/sony-zx-series-mdr-zx110ap-wired-on-ear-headphones-with-mic-black",
           "history": [
             3990,
-            3990,
+            5990,
             5990,
             5990,
             5990,
@@ -66762,7 +67006,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wi-c100-wireless-in-ear-bluetooth-headphones-blue",
           "history": [
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990,
@@ -66788,7 +67032,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wi-c100-wireless-in-ear-bluetooth-headphones-white",
           "history": [
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990,
@@ -66814,7 +67058,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wi-c100-wireless-in-ear-bluetooth-headphones-black",
           "history": [
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990,
@@ -66840,7 +67084,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wi-c100-wireless-in-ear-bluetooth-headphones-taupe",
           "history": [
             7990,
-            7990,
+            8990,
             8990,
             8990,
             8990,
@@ -66866,7 +67110,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-yellow",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -66892,7 +67136,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-pink",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -66918,7 +67162,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-cappuccino",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -66944,7 +67188,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-blue",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -66970,7 +67214,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-black",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -66996,7 +67240,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ch520-wireless-bluetooth-headphones-white",
           "history": [
             14990,
-            14990,
+            13990,
             13990,
             13990,
             13990,
@@ -67100,7 +67344,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ult900n-ult-wear-over-ear-headphones-forest-gray",
           "history": [
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990,
@@ -67126,7 +67370,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ult900n-ult-wear-over-ear-headphones-off-white",
           "history": [
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990,
@@ -67152,7 +67396,7 @@
           "url": "https://www.pakbyte.pk/products/sony-wh-ult900n-ult-wear-over-ear-headphones-black",
           "history": [
             51990,
-            51990,
+            52990,
             52990,
             52990,
             52990,
@@ -67255,7 +67499,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-WH-1000XM5-Wireless-Headphones-Smoky-Pink-PakByte-Computers-26342397313091.jpg?v=1753669584",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm5-wireless-headphones-smoky-pink",
           "history": [
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -67281,7 +67525,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-WH-1000XM5-Wireless-Headphones-Silver-PakByte-Computers-26342394593347.jpg?v=1753669584",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm5-wireless-headphones-silver",
           "history": [
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -67307,7 +67551,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-WH-1000XM5-Wireless-Headphones-Midnight-Blue-PakByte-Computers-26342357532739.jpg?v=1753669596",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm5-wireless-headphones-midnight-blue",
           "history": [
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -67333,7 +67577,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-WH-1000XM5-Wireless-Headphones-Black-PakByte-Computers-26342354288707.jpg?v=1753669596",
           "url": "https://www.pakbyte.pk/products/sony-wh-1000xm5-wireless-headphones-black",
           "history": [
-            78990,
+            83990,
             83990,
             83990,
             83990,
@@ -71782,7 +72026,7 @@
             119900,
             119900,
             119900,
-            119900,
+            379990,
             379990,
             379990,
             379990,
@@ -82914,7 +83158,7 @@
             14890,
             14890,
             14890,
-            14890,
+            15990,
             15990,
             15990,
             15990,
@@ -90525,7 +90769,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-ZONE-300-Wireless-Headset-Midnight-Black-PakByte-Computers-25586701467715.webp?v=1753674702",
           "url": "https://www.pakbyte.pk/products/logitech-zone-300-bluetooth-wireless-black",
           "history": [
-            18990,
+            20390,
             20390,
             20390,
             20390,
@@ -90763,7 +91007,7 @@
             5249,
             5249,
             5249,
-            5249,
+            5990,
             5990,
             5990,
             5990,
@@ -90789,7 +91033,7 @@
             4840,
             4840,
             4840,
-            4840,
+            5990,
             5990,
             5990,
             5990,
@@ -95809,7 +96053,7 @@
             1790,
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -119068,7 +119312,7 @@
           "category": "mouse",
           "price": 3690,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Redragon-P032-FLICK-XL-Mousepad-PakByte-Computers-24397724844099.webp?v=1753679901",
           "url": "https://www.pakbyte.pk/products/redragon-flick-xl-p032-waterproof-mouse-pad",
@@ -126327,7 +126571,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AMD-Ryzen-5-5600G-6-Core-12-Thread-Unlocked-Processor-Tray-With-Radeon-Graphics-PakByte-Computers-24397595410499.webp?v=1753681086",
           "url": "https://www.pakbyte.pk/products/amd-ryzen-5-5600g-6-core-12-thread-unlocked-processor-tray-with-radeon-graphics",
           "history": [
-            38400,
+            43990,
             43990,
             43990,
             43990,
@@ -131709,7 +131953,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AMD-Ryzen-5-5600G-6-Core-12-Thread-Unlocked-Desktop-Processor-with-Radeon-Graphics-PakByte-Computers-24397459849283.webp?v=1753682151",
           "url": "https://www.pakbyte.pk/products/amd-ryzen-5-5600g-desktop-processor",
           "history": [
-            44900,
+            47990,
             47990,
             47990,
             47990,
@@ -146790,7 +147034,7 @@
           "brand": "Logitech",
           "category": "mouse",
           "price": 7299,
-          "oldPrice": 7149,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0910/1806/8251/files/Logitech-Signature-M650-L-Wireless-Mouse-Price-in-Pakistan.jpg?v=1741677413",
@@ -146806,7 +147050,7 @@
             7149,
             7149,
             7149,
-            7149,
+            7299,
             7299
           ]
         },
@@ -157113,6 +157357,7 @@
             242999,
             242999,
             242999,
+            242999,
             242999
           ]
         },
@@ -157128,6 +157373,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_hp_elitebook_8_g1a_4_glacier_silver.png",
           "url": "https://rbtechngames.com/product/hp-elitebook-8-g1a-14-amd-ryzen-7-pro-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-ips-touch-display-glacier-silver-used",
           "history": [
+            199999,
             199999,
             199999,
             199999,
@@ -157155,6 +157401,7 @@
             199999,
             199999,
             199999,
+            199999,
             199999
           ]
         },
@@ -157170,6 +157417,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_hp_elitebook_840_g11.webp",
           "url": "https://rbtechngames.com/product/hp-elitebook-845-g11-amd-ryzen-7-pro-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-ips-display-pike-silver-used",
           "history": [
+            184999,
             184999,
             184999,
             184999,
@@ -157197,6 +157445,7 @@
             474999,
             474999,
             474999,
+            474999,
             474999
           ]
         },
@@ -157212,6 +157461,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_ascent_qn10_3.webp",
           "url": "https://rbtechngames.com/product/asus-ascent-qn10-80-tops-npu-ai-mini-pc-snapdragon-x2-elite-32gb-ram-512gb-ssd",
           "history": [
+            399999,
             399999,
             399999,
             399999,
@@ -157262,7 +157512,7 @@
             316999,
             316999,
             316999,
-            316999,
+            304999,
             304999,
             304999,
             304999,
@@ -157574,7 +157824,7 @@
             13999,
             13999,
             13999,
-            13999,
+            12999,
             12999,
             12999,
             12999,
@@ -157600,7 +157850,7 @@
             13999,
             13999,
             13999,
-            13999,
+            13499,
             13499,
             13499,
             13499,
@@ -157626,7 +157876,7 @@
             13999,
             13999,
             13999,
-            13999,
+            12999,
             12999,
             12999,
             12999,
@@ -157678,7 +157928,7 @@
             21999,
             21999,
             21999,
-            21999,
+            19999,
             19999,
             19999,
             19999,
@@ -157708,6 +157958,7 @@
             27499,
             27499,
             27499,
+            27499,
             27499
           ]
         },
@@ -157730,6 +157981,7 @@
             19499,
             19499,
             19499,
+            19499,
             19499
           ]
         },
@@ -157745,6 +157997,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_attack_shark_f1_air_black_white.webp",
           "url": "https://rbtechngames.com/product/attack-shark-f1-air-ultra-lightweight-wireless-gaming-mouse-black-white-black-white",
           "history": [
+            19499,
             19499,
             19499,
             19499,
@@ -157886,32 +158139,6 @@
           ]
         },
         {
-          "id": "rbtechgames_da819cd5",
-          "name": "Gigabyte GeForce RTX 5060 Ti Windforce Max OC 16GB Graphics Card &#8211; USED",
-          "brand": "Gigabyte",
-          "category": "gpu",
-          "price": 234999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_gigabyte_rtx_5060_ti_windforce_max_oc_6gb.webp",
-          "url": "https://rbtechngames.com/product/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-graphics-card-used",
-          "history": [
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999,
-            234999
-          ]
-        },
-        {
           "id": "rbtechgames_9fe18636",
           "name": "Asus Dual GeForce RTX 5060 8GB OC Graphics Card",
           "brand": "ASUS",
@@ -157924,7 +158151,7 @@
           "url": "https://rbtechngames.com/product/asus-dual-geforce-rtx-5060-8gb-oc-graphics-card",
           "history": [
             174999,
-            174999,
+            169999,
             169999,
             169999,
             169999,
@@ -157952,7 +158179,7 @@
             3999,
             3999,
             3999,
-            3999,
+            3499,
             3499,
             3499,
             3499,
@@ -158001,6 +158228,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_dell_alienware_15_da15265_nova_black.webp",
           "url": "https://rbtechngames.com/product/dell-alienware-15-da15265-amd-ryzen-7-260-16gb-ram-1tb-ssd-rtx-5050-15-3-fhd-144hz-ips-display-nova-black-used",
           "history": [
+            347999,
             347999,
             347999,
             347999,
@@ -158546,7 +158774,7 @@
             257999,
             257999,
             257999,
-            257999,
+            244999,
             244999,
             244999,
             244999,
@@ -158598,7 +158826,7 @@
             257999,
             257999,
             257999,
-            257999,
+            252999,
             252999,
             252999,
             252999,
@@ -158624,7 +158852,7 @@
             382999,
             382999,
             382999,
-            382999,
+            364999,
             364999,
             364999,
             364999,
@@ -158676,7 +158904,7 @@
             389999,
             389999,
             389999,
-            389999,
+            364999,
             364999,
             364999,
             364999,
@@ -158702,7 +158930,7 @@
             384999,
             384999,
             384999,
-            384999,
+            359999,
             359999,
             359999,
             359999,
@@ -158815,32 +159043,6 @@
             10999,
             10999,
             10999
-          ]
-        },
-        {
-          "id": "rbtechgames_0eda5702",
-          "name": "ATK Tempered Glass Gaming Mousepad &#8211; Crimson Limited Edition",
-          "brand": "ATK",
-          "category": "mouse",
-          "price": 15499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/11/rbtech_atk_crimson.webp",
-          "url": "https://rbtechngames.com/product/atk-tempered-glass-gaming-mousepad-crimson-limited-edition",
-          "history": [
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499
           ]
         },
         {
@@ -159212,8 +159414,8 @@
           "name": "Acer Nitro V16S AI (ANV16S-41-R2AJ), AMD Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060, 16&#824",
           "brand": "AMD",
           "category": "gpu",
-          "price": 434999,
-          "oldPrice": null,
+          "price": 409999,
+          "oldPrice": 435000,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_acer_nitro_v_16_ai.webp",
@@ -159230,7 +159432,7 @@
             434999,
             434999,
             434999,
-            434999
+            409999
           ]
         },
         {
@@ -159248,7 +159450,7 @@
             394999,
             394999,
             394999,
-            394999,
+            384999,
             384999,
             384999,
             384999,
@@ -159680,8 +159882,8 @@
           "name": "Asus TUF Gaming A16 (FA608UH-RV018), AMD Ryzen 7 260, 16GB RAM, 512GB SSD, RTX 5050, 16&#8",
           "brand": "ASUS",
           "category": "gpu",
-          "price": 439999,
-          "oldPrice": null,
+          "price": 404999,
+          "oldPrice": 440000,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/09/ASUS-TUF-A16-2.png",
@@ -159698,7 +159900,7 @@
             439999,
             439999,
             439999,
-            439999
+            404999
           ]
         },
         {
@@ -160132,7 +160334,7 @@
             12999,
             12999,
             12999,
-            12999,
+            11999,
             11999,
             11999,
             11999,
@@ -160158,7 +160360,7 @@
             12999,
             12999,
             12999,
-            12999,
+            11499,
             11499,
             11499,
             11499,
@@ -160600,7 +160802,7 @@
             394999,
             394999,
             394999,
-            394999,
+            374999,
             374999,
             374999,
             374999,
@@ -161224,7 +161426,7 @@
             434999,
             434999,
             434999,
-            434999,
+            399999,
             399999,
             399999,
             399999,
@@ -161510,7 +161712,7 @@
             389999,
             389999,
             389999,
-            389999,
+            377999,
             377999,
             377999,
             377999,
@@ -162004,7 +162206,7 @@
             309999,
             309999,
             309999,
-            309999,
+            299999,
             299999,
             299999,
             299999,
@@ -162030,7 +162232,7 @@
             19999,
             19999,
             19999,
-            19999,
+            17499,
             17499,
             17499,
             17499,
@@ -162264,7 +162466,7 @@
             19999,
             19999,
             19999,
-            19999,
+            19499,
             19499,
             19499,
             19499,
@@ -162365,6 +162567,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/05/rbtech_aula_nova75_gray_white.jpg",
           "url": "https://rbtechngames.com/product/aula-nova75-wireless-custom-mechanical-rgb-lcd-gaming-keyboard-white-grey-star-vector-switch",
           "history": [
+            14999,
             14999,
             14999,
             14999,
@@ -162680,29 +162883,8 @@
             9595,
             9595,
             9595,
+            9595,
             9595
-          ]
-        },
-        {
-          "id": "rbtechgames_d6958a0d",
-          "name": "Rapoo 9510M Ultra-Slim Multi-Mode Wireless Keyboard &#38; Mouse Combo &#8211; Black",
-          "brand": "Rapoo",
-          "category": "keyboard",
-          "price": 8995,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_9510m.webp",
-          "url": "https://rbtechngames.com/product/rapoo-9510m-ultra-slim-multi-mode-wireless-keyboard-mouse-combo-black",
-          "history": [
-            8995,
-            8995,
-            8995,
-            8995,
-            8995,
-            8995,
-            8995,
-            8995
           ]
         },
         {
@@ -162732,28 +162914,6 @@
           ]
         },
         {
-          "id": "rbtechgames_1d30dd42",
-          "name": "Rapoo 9560M Multi-Mode Wireless Keyboard &#38; Mouse Combo &#8211; Black",
-          "brand": "Rapoo",
-          "category": "keyboard",
-          "price": 24999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_9560m.png",
-          "url": "https://rbtechngames.com/product/rapoo-9560m-multi-mode-wireless-keyboard-mouse-combo-black",
-          "history": [
-            24999,
-            24999,
-            24999,
-            24999,
-            24999,
-            24999,
-            24999,
-            24999
-          ]
-        },
-        {
           "id": "rbtechgames_e267e77f",
           "name": "Rapoo X130Pro Wired Keyboard &#38; Mouse Combo &#8211; Black",
           "brand": "Rapoo",
@@ -162765,6 +162925,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_x130pro.png",
           "url": "https://rbtechngames.com/product/rapoo-x130pro-wired-keyboard-mouse-combo-black",
           "history": [
+            2545,
             2545,
             2545,
             2545,
@@ -163088,32 +163249,6 @@
           ]
         },
         {
-          "id": "rbtechgames_984e8628",
-          "name": "Asus TUF Gaming GeForce RTX 5070 Ti 16GB OC Edition Graphics Card",
-          "brand": "ASUS",
-          "category": "gpu",
-          "price": 464999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_asus_tuf_gaming_rtx_5070_ti_16gb_oc.webp",
-          "url": "https://rbtechngames.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition-graphics-card",
-          "history": [
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999,
-            464999
-          ]
-        },
-        {
           "id": "rbtechgames_80ab82d2",
           "name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB Graphics Card",
           "brand": "Gigabyte",
@@ -163181,7 +163316,7 @@
             464999,
             464999,
             464999,
-            464999,
+            479999,
             479999,
             479999,
             479999,
@@ -163206,7 +163341,7 @@
             21999,
             21999,
             21999,
-            21999,
+            19999,
             19999,
             19999,
             19999,
@@ -163232,7 +163367,7 @@
             14999,
             14999,
             14999,
-            14999,
+            14499,
             14499,
             14499,
             14499,
@@ -163388,7 +163523,7 @@
             13999,
             13999,
             13999,
-            13999,
+            12499,
             12499,
             12499,
             12499,
@@ -163596,7 +163731,7 @@
             57999,
             57999,
             57999,
-            57999,
+            53499,
             53499,
             53499,
             53499,
@@ -163960,7 +164095,7 @@
             14999,
             14999,
             14999,
-            14999,
+            13999,
             13999,
             13999,
             13999,
@@ -164120,6 +164255,7 @@
             20499,
             20499,
             20499,
+            20499,
             20499
           ]
         },
@@ -164242,7 +164378,7 @@
             14499,
             14499,
             14499,
-            14499,
+            12499,
             12499,
             12499,
             12499,
@@ -164398,7 +164534,7 @@
             16999,
             16999,
             16999,
-            16999,
+            13499,
             13499,
             13499,
             13499,
@@ -164892,7 +165028,7 @@
             79499,
             79499,
             79499,
-            79499,
+            74999,
             74999,
             74999,
             74999,
@@ -164996,7 +165132,7 @@
             2999,
             2999,
             2999,
-            2999,
+            2749,
             2749,
             2749,
             2749,
@@ -165048,7 +165184,7 @@
             15499,
             15499,
             15499,
-            15499,
+            13499,
             13499,
             13499,
             13499,
@@ -165074,7 +165210,7 @@
             14999,
             14999,
             14999,
-            14999,
+            13499,
             13499,
             13499,
             13499,
@@ -165178,7 +165314,7 @@
             12999,
             12999,
             12999,
-            12999,
+            12499,
             12499,
             12499,
             12499,
@@ -165360,7 +165496,7 @@
             31999,
             31999,
             31999,
-            31999,
+            31499,
             31499,
             31499,
             31499,
@@ -165386,7 +165522,7 @@
             12499,
             12499,
             12499,
-            12499,
+            11499,
             11499,
             11499,
             11499,
@@ -165412,7 +165548,7 @@
             50499,
             50499,
             50499,
-            50499,
+            48499,
             48499,
             48499,
             48499,
@@ -165594,7 +165730,7 @@
             14999,
             14999,
             14999,
-            14999,
+            14499,
             14499,
             14499,
             14499,
@@ -165620,7 +165756,7 @@
             15500,
             15500,
             15500,
-            15500,
+            14999,
             14999,
             14999,
             14999,
@@ -166040,6 +166176,7 @@
             11999,
             11999,
             11999,
+            11999,
             11999
           ]
         },
@@ -166110,7 +166247,7 @@
             12499,
             12499,
             12499,
-            12499,
+            11999,
             11999,
             11999,
             11999,
@@ -166136,7 +166273,7 @@
             59999,
             59999,
             59999,
-            59999,
+            54999,
             54999,
             54999,
             54999,
@@ -166188,7 +166325,7 @@
             53499,
             53499,
             53499,
-            53499,
+            49999,
             49999,
             49999,
             49999,
@@ -166266,7 +166403,7 @@
             7299,
             7299,
             7299,
-            7299,
+            6499,
             6499,
             6499,
             6499,
@@ -166292,7 +166429,7 @@
             5999,
             5999,
             5999,
-            5999,
+            5499,
             5499,
             5499,
             5499,
@@ -166318,7 +166455,7 @@
             5999,
             5999,
             5999,
-            5999,
+            5499,
             5499,
             5499,
             5499,
@@ -166604,7 +166741,7 @@
             14999,
             14999,
             14999,
-            14999,
+            14499,
             14499,
             14499,
             14499,
@@ -166656,7 +166793,7 @@
             30999,
             30999,
             30999,
-            30999,
+            29499,
             29499,
             29499,
             29499,
@@ -166665,6 +166802,32 @@
             29499,
             29499,
             29499
+          ]
+        },
+        {
+          "id": "rbtechgames_841f9872",
+          "name": "GIGABYTE GAMING OC GeForce RTX 3070 8GB &#8211; USED",
+          "brand": "Gigabyte",
+          "category": "gpu",
+          "price": 97999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/02/rbtech_gigabyte_gaming_OC_3070.png",
+          "url": "https://rbtechngames.com/product/gigabyte-gaming-oc-geforce-rtx-3070-8gb-used",
+          "history": [
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999,
+            97999
           ]
         },
         {
@@ -167306,7 +167469,7 @@
             37499,
             37499,
             37499,
-            37499,
+            36499,
             36499,
             36499,
             36499,
@@ -167332,7 +167495,7 @@
             73999,
             73999,
             73999,
-            73999,
+            69999,
             69999,
             69999,
             69999,
@@ -167462,7 +167625,7 @@
             44999,
             44999,
             44999,
-            44999,
+            39999,
             39999,
             39999,
             39999,
@@ -167488,7 +167651,7 @@
             34499,
             34499,
             34499,
-            34499,
+            33499,
             33499,
             33499,
             33499,
@@ -167702,33 +167865,8 @@
             109999,
             109999,
             109999,
+            109999,
             109999
-          ]
-        },
-        {
-          "id": "rbtechgames_1d3a580b",
-          "name": "LEXAR 8GB (1X8) DDR4 3200MHz Desktop Memory Kit",
-          "brand": "LEXAR",
-          "category": "ram",
-          "price": 15499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2021/07/lexar.png",
-          "url": "https://rbtechngames.com/product/lexar-8gb-1x8-ddr4-3200mhz-desktop-memory-kit",
-          "history": [
-            17499,
-            17499,
-            17499,
-            17499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499,
-            15499
           ]
         },
         {
@@ -167824,7 +167962,7 @@
             31999,
             31999,
             31999,
-            31999,
+            31499,
             31499,
             31499,
             31499,
