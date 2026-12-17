@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:47:23.560577+00:00",
+  "lastUpdated": "2026-12-17T12:27:11.184160+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,96 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_ebed32ac",
+          "name": "Thermaltake Smart BX3 Pro SE 750W Non Modular Power Supply",
+          "brand": "Thermaltake",
+          "category": "psu",
+          "price": 18790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-BX3-Pro-SE-Power-Supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797505336",
+          "url": "https://www.pakbyte.pk/products/thermaltake-smart-bx3-pro-se-750w-non-modular-power-supply",
+          "history": [
+            18790
+          ]
+        },
+        {
+          "id": "pakbyte_aa9c708b",
+          "name": "Thermaltake Smart BM3 650W 80 Plus Bronze ATX 3.1 & PCIE 5 Ready Semi-Modular Power Supply",
+          "brand": "Thermaltake",
+          "category": "psu",
+          "price": 16290,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-smart-bm3-650w-price-in-pakistan-pakbyte_1.webp?v=1797504991",
+          "url": "https://www.pakbyte.pk/products/thermaltake-smart-bm3-650w-80-plus-bronze-atx-3-1-pcie-5-ready-semi-modular-power-supply",
+          "history": [
+            16290
+          ]
+        },
+        {
+          "id": "pakbyte_7726f2b0",
+          "name": "Thermaltake LB360-S ARGB Sync 360mm AIO Liquid Cooler with Pump LCD - White",
+          "brand": "Thermaltake",
+          "category": "cooler",
+          "price": 20790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cpu-cooler-Price-in-pakistan-pakbyte_1.webp?v=1797504048",
+          "url": "https://www.pakbyte.pk/products/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cooler-with-pump-lcd-white",
+          "history": [
+            20790
+          ]
+        },
+        {
+          "id": "pakbyte_c4c9a49d",
+          "name": "Thermaltake LB360-S ARGB Sync 360mm AIO Liquid Cooler with Pump LCD - Black",
+          "brand": "Thermaltake",
+          "category": "cooler",
+          "price": 20790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-360mm-aio-liquid-cooler-price-in-pakistan-pakbyte_1.webp?v=1797503608",
+          "url": "https://www.pakbyte.pk/products/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cooler-with-pump-lcd-black",
+          "history": [
+            20790
+          ]
+        },
+        {
+          "id": "pakbyte_4b028ddc",
+          "name": "Thermaltake Vision 330 CR ARGB Mid Tower Case - Black",
+          "brand": "Thermaltake",
+          "category": "case",
+          "price": 21290,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-mid-tower-case-black-price-in-pakbyte-pakbyte_1.webp?v=1797501826",
+          "url": "https://www.pakbyte.pk/products/thermaltake-vision-330-cr-argb-mid-tower-case-black",
+          "history": [
+            21290
+          ]
+        },
+        {
+          "id": "pakbyte_b1dc1bbb",
+          "name": "Thermaltake Vision 330 CR ARGB Mid Tower Case - Snow",
+          "brand": "Thermaltake",
+          "category": "case",
+          "price": 21290,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-case-price-in-pakistan-pakbyte_1.webp?v=1797501662",
+          "url": "https://www.pakbyte.pk/products/thermaltake-vision-330-cr-argb-mid-tower-case-snow",
+          "history": [
+            21290
+          ]
+        },
         {
           "id": "pakbyte_fa4d63b7",
           "name": "MXG GMA-12RW RGB Gas Spring Monitor Arm",
@@ -20,6 +110,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-gma-12rw-rgb-gas-spring-monitor-arm-price-in-pakistan-pakbyte_1.webp?v=1797428874",
           "url": "https://www.pakbyte.pk/products/mxg-gma-12rw-rgb-gas-spring-monitor-arm",
           "history": [
+            15990,
             15990,
             15990,
             15990
@@ -39,6 +130,7 @@
           "history": [
             9990,
             9990,
+            9990,
             9990
           ]
         },
@@ -54,6 +146,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-360-argb-cooler-price-in-pakistan-pakbyte_1.jpg?v=1797417463",
           "url": "https://www.pakbyte.pk/products/antec-vortex-360-argb-360mm-aio-liquid-cpu-cooler",
           "history": [
+            39990,
             39990,
             39990,
             39990
@@ -73,6 +166,7 @@
           "history": [
             18990,
             18990,
+            18990,
             18990
           ]
         },
@@ -88,6 +182,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-luna-360-argb-white-aio-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797415652",
           "url": "https://www.pakbyte.pk/products/antec-luna-360-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            19490,
             19490,
             19490,
             19490
@@ -107,6 +202,7 @@
           "history": [
             12990,
             12990,
+            12990,
             12990
           ]
         },
@@ -122,6 +218,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f620-digital-pro-high-performance-cpu-air-cooler-price-in-Pakistan-Pakbyte_1.webp?v=1797414273",
           "url": "https://www.pakbyte.pk/products/antec-f620-digital-pro-high-performance-cpu-air-cooler-with-temperature-display-black",
           "history": [
+            12490,
             12490,
             12490,
             12490
@@ -141,6 +238,7 @@
           "history": [
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -156,6 +254,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f400-argb-cpu-air-cooler-white-price-in-pakistan-pakbyte1_1.webp?v=1797413049",
           "url": "https://www.pakbyte.pk/products/antec-f400-argb-cpu-air-cooler-white",
           "history": [
+            5990,
             5990,
             5990,
             5990
@@ -175,6 +274,7 @@
           "history": [
             5490,
             5490,
+            5490,
             5490
           ]
         },
@@ -190,6 +290,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-a450-frgb-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797411944",
           "url": "https://www.pakbyte.pk/products/antec-a450-frgb-cpu-air-cooler",
           "history": [
+            3690,
             3690,
             3690,
             3690
@@ -209,6 +310,7 @@
           "history": [
             2490,
             2490,
+            2490,
             2490
           ]
         },
@@ -224,6 +326,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne1200-1200w-80-plus-platinum-atx-3_2.webp?v=1797404307",
           "url": "https://www.pakbyte.pk/products/antec-ne1200-1200w-80-plus-platinum-atx-3-1-fully-modular-power-supply",
           "history": [
+            44990,
             44990,
             44990,
             44990
@@ -243,6 +346,7 @@
           "history": [
             39990,
             39990,
+            39990,
             39990
           ]
         },
@@ -258,6 +362,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797402119",
           "url": "https://www.pakbyte.pk/products/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply",
           "history": [
+            34990,
             34990,
             34990,
             34990
@@ -277,6 +382,7 @@
           "history": [
             44990,
             44990,
+            44990,
             44990
           ]
         },
@@ -292,6 +398,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797354101",
           "url": "https://www.pakbyte.pk/products/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -313,6 +420,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -328,6 +436,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk850-v2-850w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797352400",
           "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-black",
           "history": [
+            30990,
             30990,
             30990,
             30990,
@@ -349,6 +458,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -364,6 +474,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ANtec-Mega1000-fully-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797346009",
           "url": "https://www.pakbyte.pk/products/antec-mega1000w-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -385,6 +496,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -400,6 +512,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk1000-pro-1000w-80-plus-bronze-semi-modular-power-supply_1.webp?v=1797344340",
           "url": "https://www.pakbyte.pk/products/antec-csk1000-pro-1000w-atx3-1-bronze-80-plus-power-supply",
           "history": [
+            29990,
             29990,
             29990,
             29990,
@@ -421,6 +534,7 @@
             22990,
             22990,
             22990,
+            22990,
             22990
           ]
         },
@@ -436,6 +550,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSKDC750w-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797343186",
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-black",
           "history": [
+            18490,
             18490,
             18490,
             18490,
@@ -457,6 +572,7 @@
             19490,
             19490,
             19490,
+            19490,
             19490
           ]
         },
@@ -475,6 +591,7 @@
             15490,
             15490,
             15490,
+            15490,
             15490
           ]
         },
@@ -490,6 +607,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-Flux-Wood-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797260355",
           "url": "https://www.pakbyte.pk/products/antec-flux-wood-mid-tower-e-atx-pc-case-black",
           "history": [
+            32490,
             32490,
             32490,
             32490,
@@ -513,6 +631,7 @@
             33990,
             33990,
             33990,
+            33990,
             33990
           ]
         },
@@ -528,6 +647,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midtoer-rgb-Pc-CAse-Price-in-Pakistan-Pakbye_1.jpg?v=1797257523",
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-white",
           "history": [
+            32990,
             32990,
             32990,
             32990,
@@ -551,6 +671,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -566,6 +687,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Argb-Midtower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093628",
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-atx-pc-case-white",
           "history": [
+            27990,
             27990,
             27990,
             27990,
@@ -595,6 +717,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -610,6 +733,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1797092540",
           "url": "https://www.pakbyte.pk/products/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-black",
           "history": [
+            10490,
             10490,
             10490,
             10490,
@@ -639,6 +763,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -654,6 +779,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX10M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091089",
           "url": "https://www.pakbyte.pk/products/antec-vcx10m-rgb-matx-mini-tower-pc-case-black",
           "history": [
+            9490,
             9490,
             9490,
             9490,
@@ -683,6 +809,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -705,6 +832,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -720,6 +848,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DXLIGHT-PC-SYNC-Monitor-Light-Bar-price-in-pakistan-pakbyte_1.webp?v=1796969062",
           "url": "https://www.pakbyte.pk/products/dx-light-pc-sync-monitor-light-bar-with-rgbic-backlight",
           "history": [
+            8490,
             8490,
             8490,
             8490,
@@ -753,6 +882,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -768,6 +898,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1_56e98779-df1d-48a7-a320-efa2b81dc58b.avif?v=1796967906",
           "url": "https://www.pakbyte.pk/products/dx-light-32-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            7990,
             7990,
             7990,
             7990,
@@ -801,6 +932,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -816,6 +948,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1.avif?v=1796967505",
           "url": "https://www.pakbyte.pk/products/dx-light-24-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            6990,
             6990,
             6990,
             6990,
@@ -849,6 +982,7 @@
             5990,
             5990,
             5990,
+            5990,
             5990
           ]
         },
@@ -864,6 +998,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Moondrop-ChuIII-wired-Earbuds-Price-in-Pakistan-Pakbyte_1.jpg?v=1796965334",
           "url": "https://www.pakbyte.pk/products/moondrop-chu-iii-iem-wired-earbuds-with-in-ear-monitors-silver",
           "history": [
+            8990,
             8990,
             8990,
             8990,
@@ -897,6 +1032,7 @@
             20990,
             20990,
             20990,
+            20990,
             20990
           ]
         },
@@ -912,6 +1048,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/atk-z1-ultimate-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796914755",
           "url": "https://www.pakbyte.pk/products/atk-blazing-sky-z1-ultimate-2-0-wireless-gaming-mouse-orange",
           "history": [
+            19990,
             19990,
             19990,
             19990,
@@ -945,6 +1082,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -969,6 +1107,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -984,6 +1123,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-x9-ultra-wireless-gaming-mouse-black-price-in-pakistan-pakbyte.webp?v=1796903016",
           "url": "https://www.pakbyte.pk/products/aula-x9-ultra-paw3950-sensor-wireless-gaming-mouse-black",
           "history": [
+            12490,
             12490,
             12490,
             12490,
@@ -1019,6 +1159,7 @@
             11990,
             11990,
             11990,
+            11990,
             11990
           ]
         },
@@ -1034,6 +1175,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796902044",
           "url": "https://www.pakbyte.pk/products/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-black",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -1069,6 +1211,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -1084,6 +1227,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc900-price-in-pakistan-pakbyte.webp?v=1796901605",
           "url": "https://www.pakbyte.pk/products/aula-sc900-pro-wireless-gaming-mouse-black",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -1119,6 +1263,7 @@
             5790,
             5790,
             5790,
+            5790,
             5790
           ]
         },
@@ -1134,6 +1279,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-Wind-SC580MAX-Wireless-Gaming-Mouse-Price-in-Pakistan-White-Price-in-Pakistan-Pakbyte.jpg?v=1796900079",
           "url": "https://www.pakbyte.pk/products/aula-sc580max-tri-mode-wireless-gaming-mouse-white",
           "history": [
+            6990,
             6990,
             6990,
             6990,
@@ -1169,6 +1315,7 @@
             6990,
             6990,
             6990,
+            6990,
             6990
           ]
         },
@@ -1184,6 +1331,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc620-price-in-pakistan-pakbyte_1.webp?v=1796899392",
           "url": "https://www.pakbyte.pk/products/aula-sc620-2-4g-usb-c-bt-wireless-gaming-mouse-black",
           "history": [
+            4990,
             4990,
             4990,
             4990,
@@ -1219,6 +1367,7 @@
             7390,
             7390,
             7390,
+            7390,
             7390
           ]
         },
@@ -1234,6 +1383,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1796898438",
           "url": "https://www.pakbyte.pk/products/aula-f2088-air-wireless-tri-mode-mechanical-gaming-keyboard-gradient-grey",
           "history": [
+            7990,
             7990,
             7990,
             7990,
@@ -1269,6 +1419,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -1284,6 +1435,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-S100-PRO-Wireless-English-Keyboard-LIGHT-BLUE-Price-in-Pakistan-Pakbyte.webp?v=1796896854",
           "url": "https://www.pakbyte.pk/products/aula-s100-full-size-mechanical-gaming-keyboard-blue-blue-switches",
           "history": [
+            8490,
             8490,
             8490,
             8490,
@@ -1319,6 +1471,7 @@
             8390,
             8390,
             8390,
+            8390,
             8390
           ]
         },
@@ -1334,6 +1487,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-A700-MAX-Wireless-Gaming-Headset-price-in-pakistan-pakbyte.webp?v=1796887861",
           "url": "https://www.pakbyte.pk/products/aula-a700-max-7-1-virtual-surround-sound-wireless-gaming-headset-white-blue",
           "history": [
+            12990,
             12990,
             12990,
             12990,
@@ -1369,6 +1523,7 @@
             9190,
             9190,
             9190,
+            9190,
             9190
           ]
         },
@@ -1384,6 +1539,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a500-price-in-pakistan-pakbyte.webp?v=1796887139",
           "url": "https://www.pakbyte.pk/products/aula-a500-wireless-gaming-tri-mode-headset-with-anc-gold",
           "history": [
+            11990,
             11990,
             11990,
             11990,
@@ -1419,6 +1575,7 @@
             1990,
             1990,
             1990,
+            1990,
             1990
           ]
         },
@@ -1434,6 +1591,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s12-usb-wired-gaming-mouse-price-in-pakistan-pakbyte_1.webp?v=1796882131",
           "url": "https://www.pakbyte.pk/products/aula-s12-optical-rainbow-backlit-4800dpi-wired-gaming-mouse-black",
           "history": [
+            1790,
             1790,
             1790,
             1790,
@@ -2026,7 +2184,7 @@
           "category": "headset",
           "price": 4990,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Sony-MDR-15XC-Pink-Headphones-Price-in-Pakistan-Pakbyte_3.jpg?v=1796728158",
           "url": "https://www.pakbyte.pk/products/sony-ier-ex15c-usb-c-plug-wired-in-ear-headphones-with-mic-pink",
@@ -10091,7 +10249,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1790606866",
           "url": "https://www.pakbyte.pk/products/aula-s500-mechanical-wired-keyboard-light-blue-light-grey-dark-blue-blue-switches",
           "history": [
-            4790,
+            4740,
             4740,
             4740,
             4740,
@@ -10143,7 +10301,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-wind-f815-mouse-price-in-pakistan-pakbyte.webp?v=1790594242",
           "url": "https://www.pakbyte.pk/products/aula-wind-f815-gaming-mouse-black",
           "history": [
-            2190,
+            1990,
             1990,
             1990,
             1990,
@@ -10169,7 +10327,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc680-price-in-pakistan-pakbyte_4.webp?v=1790593830",
           "url": "https://www.pakbyte.pk/products/aula-sc680-wireless-gaming-mouse-white",
           "history": [
-            9490,
+            8990,
             8990,
             8990,
             8990,
@@ -10221,7 +10379,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a600-price-in-pakistan-pakbyte.webp?v=1790592894",
           "url": "https://www.pakbyte.pk/products/aula-a600-wireless-gaming-headset-black",
           "history": [
-            9490,
+            9190,
             9190,
             9190,
             9190,
@@ -10663,7 +10821,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-A700-Wireless-Gaming-Mouse-Price-in-Pakistan-Pakbyte_1.jpg?v=1789672302",
           "url": "https://www.pakbyte.pk/products/aula-a700-wireless-gaming-headset-with-7-1-surround-sound-black-red",
           "history": [
-            12990,
+            11490,
             11490,
             11490,
             11490,
@@ -10689,7 +10847,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-A700-wireless-gaming-headset-prce-in-pakistan-pakbyte_1.jpg?v=1789672056",
           "url": "https://www.pakbyte.pk/products/aula-a700-wireless-gaming-headset-with-7-1-surround-sound-black-grey",
           "history": [
-            12990,
+            11490,
             11490,
             11490,
             11490,
@@ -10741,7 +10899,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-G7-Wireless-Gaming-Headset-White-Price-in-Pakistan-Pakbyte_1.webp?v=1789671333",
           "url": "https://www.pakbyte.pk/products/aula-g7-wireless-gaming-headset-white",
           "history": [
-            6790,
+            6240,
             6240,
             6240,
             6240,
@@ -10793,7 +10951,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-G7Pro-Gaming-Headset-Price-in-Pakistan-Pakbyte.jpg?v=1789670124",
           "url": "https://www.pakbyte.pk/products/aula-g7-g7-pro-wireless-gaming-headset-black",
           "history": [
-            8490,
+            8390,
             8390,
             8390,
             8390,
@@ -16462,7 +16620,7 @@
           "url": "https://www.pakbyte.pk/products/atk-dragonfly-a9-pro-max-2-0-gaming-mouse-white",
           "history": [
             14990,
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -20622,7 +20780,7 @@
           "url": "https://www.pakbyte.pk/products/atk-dragonfly-a9-pro-max-2-0-gaming-mouse-black",
           "history": [
             14990,
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -22909,7 +23067,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-price-in-pakistan-pakbyte_5.webp?v=1778305437",
           "url": "https://www.pakbyte.pk/products/aula-s500-wired-100-full-size-mechanical-keyboard-with-number-pad-black-red",
           "history": [
-            4990,
+            4740,
             4740,
             4740,
             4740,
@@ -22935,7 +23093,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-price-in-pakistan-pakbyte_1.webp?v=1778304489",
           "url": "https://www.pakbyte.pk/products/aula-s500-wired-100-full-size-mechanical-keyboard-with-number-pad",
           "history": [
-            4990,
+            4740,
             4740,
             4740,
             4740,
@@ -37789,7 +37947,7 @@
             87799,
             87799,
             87799,
-            87799,
+            124990,
             124990,
             124990,
             124990
@@ -38979,7 +39137,7 @@
           "history": [
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -39005,7 +39163,7 @@
           "history": [
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -42617,7 +42775,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc380pro-tri-mode-lightweight-gaming-mouse-wh-price-in-pakistan-pakbyte.webp?v=1766253254",
           "url": "https://www.pakbyte.pk/products/aula-sc380pro-tri-mode-lightweight-gaming-mouse-white",
           "history": [
-            5990,
+            5790,
             5790,
             5790,
             5790,
@@ -45782,8 +45940,8 @@
           "name": "Thermaltake Toughpower GT 850W 80 Plus Gold Power Supply - Snow",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 27790,
-          "oldPrice": null,
+          "price": 24790,
+          "oldPrice": 27790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-850W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan-Pakbyte_3.jpg?v=1765558811",
@@ -45800,7 +45958,7 @@
             27790,
             27790,
             27790,
-            27790
+            24790
           ]
         },
         {
@@ -45808,8 +45966,8 @@
           "name": "Thermaltake Toughpower GT 750W 80 Plus Gold Power Supply - Snow",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 25790,
-          "oldPrice": null,
+          "price": 20790,
+          "oldPrice": 25790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-750W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan_1.jpg?v=1765558487",
@@ -45826,7 +45984,7 @@
             25790,
             25790,
             25790,
-            25790
+            20790
           ]
         },
         {
@@ -45834,8 +45992,8 @@
           "name": "Thermaltake ToughPower GT 850W 80 Plus Gold Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 27790,
-          "oldPrice": null,
+          "price": 24790,
+          "oldPrice": 27790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-toughpower-gt-850w-price-in-pakistan-pakbyte_1.webp?v=1765557798",
@@ -45852,7 +46010,7 @@
             27790,
             27790,
             27790,
-            27790
+            24790
           ]
         },
         {
@@ -45860,8 +46018,8 @@
           "name": "Thermaltake Toughpower GT 750W 80 Plus Gold Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 25790,
-          "oldPrice": null,
+          "price": 20790,
+          "oldPrice": 25790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-TOUGHPOWER-GT-750W-80-Plus-Gold-Power-Supply-Price-in-Pakistan-Pakbyte_2.webp?v=1765557458",
@@ -45878,7 +46036,7 @@
             25790,
             25790,
             25790,
-            25790
+            20790
           ]
         },
         {
@@ -45990,8 +46148,8 @@
           "name": "Thermaltake Tower 600 Mid-Tower ATX Case - Black",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 39790,
-          "oldPrice": null,
+          "price": 36990,
+          "oldPrice": 39790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Tower-600-Black-Mid-Tower-ATX-Case-Black-Price-in-Pakistan-Pakbyte_4.jpg?v=1765555868",
@@ -46008,7 +46166,7 @@
             39790,
             39790,
             39790,
-            39790
+            36990
           ]
         },
         {
@@ -46094,8 +46252,8 @@
           "name": "Thermaltake View 380 TG ARGB ARGB Mid Tower ATX Case - Black",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 22790,
-          "oldPrice": null,
+          "price": 20290,
+          "oldPrice": 22790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-View-380-TG-ARGB-MT-Case-Price-in-Pakistan-Pakbyte_4.jpg?v=1765553736",
@@ -46112,7 +46270,7 @@
             22790,
             22790,
             22790,
-            22790
+            20290
           ]
         },
         {
@@ -56535,7 +56693,7 @@
             209999,
             209999,
             209999,
-            209999,
+            272990,
             272990,
             272990,
             272990
@@ -62411,7 +62569,7 @@
             59790,
             59790,
             59790,
-            59790,
+            53990,
             53990,
             53990,
             53990
@@ -83648,7 +83806,7 @@
             14890,
             14890,
             14890,
-            14890,
+            15990,
             15990,
             15990,
             15990,
@@ -91497,7 +91655,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK240-NANO-Wireless-Keyboard-and-Mouse-Combo-Black-Chartreuse-Yellow-PakByte-Computers-25581107347523.jpg?v=1753674768",
           "url": "https://www.pakbyte.pk/products/logitech-mk240-nano-wireless-keyboard-and-mouse-combo-black",
           "history": [
-            5249,
+            5990,
             5990,
             5990,
             5990,
@@ -91523,7 +91681,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK240-NANO-Wireless-Keyboard-and-Mouse-Combo-White-Vivid-Red-920-008201-PakByte-Computers-25581107118147.jpg?v=1753674768",
           "url": "https://www.pakbyte.pk/products/logitech-mk240-nano-wireless-keyboard-and-mouse-combo-white",
           "history": [
-            4840,
+            5990,
             5990,
             5990,
             5990,
@@ -96543,7 +96701,7 @@
           "history": [
             1790,
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -99030,8 +99188,8 @@
           "name": "Super Flower Leadex III Gold 850W Fully Modular PCIe 5.0 Power Supply",
           "brand": "Super",
           "category": "psu",
-          "price": 29990,
-          "oldPrice": null,
+          "price": 31999,
+          "oldPrice": 29990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Super-Flower-Leadex-III-Gold-850W-Fully-Modular-PCIe-5-0-Power-Supply-PakByte-Computers-25271315497027.jpg?v=1754512926",
@@ -99048,7 +99206,7 @@
             29990,
             29990,
             29990,
-            29990
+            31999
           ]
         },
         {
@@ -100709,7 +100867,7 @@
             17500,
             17500,
             17500,
-            17500,
+            17990,
             17990,
             17990,
             17990
@@ -106143,7 +106301,7 @@
             4990,
             4990,
             4990,
-            4990,
+            4490,
             4490,
             4490,
             4490
@@ -147540,7 +147698,7 @@
             7149,
             7149,
             7149,
-            7149,
+            7299,
             7299,
             7299,
             7299,
@@ -157834,6 +157992,21 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_48bcfb01",
+          "name": "Apacer NOX RGB 32GB (2x16GB) 6000Mhz CL38 DDR5 Ram – Black/White",
+          "brand": "Apacer",
+          "category": "ram",
+          "price": 152499,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_apacer_nox_rgb_ddr5_black-scaled.png",
+          "url": "https://rbtechngames.com/product/apacer-nox-rgb-32gb-2x16gb-6000mhz-cl38-ddr5-ram-black-white",
+          "history": [
+            152499
+          ]
+        },
+        {
           "id": "rbtechgames_defd88a7",
           "name": "HP OmniBook X Flip (14-KC0013DX), AMD Ryzen AI 5, 16GB RAM, 512GB SSD, 14.0″ FHD+, OLED To",
           "brand": "AMD",
@@ -157845,6 +158018,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_hp_omnibook_x_flip_deep_espresso.webp",
           "url": "https://rbtechngames.com/product/hp-omnibook-x-flip-14-kc0013dx-amd-ryzen-ai-5-16gb-ram-512gb-ssd-14-0%e2%80%b3-fhd-oled-touch-display-deep-espresso-open-box",
           "history": [
+            242999,
             242999,
             242999,
             242999,
@@ -157880,6 +158054,7 @@
             199999,
             199999,
             199999,
+            199999,
             199999
           ]
         },
@@ -157895,6 +158070,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_hp_elitebook_840_g11.webp",
           "url": "https://rbtechngames.com/product/hp-elitebook-865-g11-amd-ryzen-7-pro-16gb-ram-512gb-ssd-16-0%e2%80%b3-fhd-ips-display-pike-silver-used",
           "history": [
+            199999,
             199999,
             199999,
             199999,
@@ -157930,6 +158106,7 @@
             184999,
             184999,
             184999,
+            184999,
             184999
           ]
         },
@@ -157955,6 +158132,7 @@
             474999,
             474999,
             474999,
+            474999,
             474999
           ]
         },
@@ -157970,6 +158148,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_ascent_qn10_3.webp",
           "url": "https://rbtechngames.com/product/asus-ascent-qn10-80-tops-npu-ai-mini-pc-snapdragon-x2-elite-32gb-ram-512gb-ssd",
           "history": [
+            399999,
             399999,
             399999,
             399999,
@@ -158627,7 +158806,7 @@
             299999,
             299999,
             299999,
-            299999,
+            264999,
             264999,
             264999,
             264999
@@ -158865,32 +159044,6 @@
             249999,
             249999,
             249999
-          ]
-        },
-        {
-          "id": "rbtechgames_3a1c7fbd",
-          "name": "Apacer NOX RGB 32GB (32GBx1) 6000Mhz CL38 DDR5 Ram – Black/White",
-          "brand": "Apacer",
-          "category": "ram",
-          "price": 152499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_apacer_nox_rgb_ddr5_black-scaled.png",
-          "url": "https://rbtechngames.com/product/apacer-nox-rgb-32gb-32gbx1-6000mhz-cl38-ddr5-ram-black-white",
-          "history": [
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499,
-            152499
           ]
         },
         {
@@ -159952,7 +160105,7 @@
             434999,
             434999,
             434999,
-            434999,
+            409999,
             409999,
             409999,
             409999,
@@ -160194,32 +160347,6 @@
           ]
         },
         {
-          "id": "rbtechgames_fb430cc1",
-          "name": "Lenovo Legion 7 (16AGP11), AMD Ryzen AI 7, 32GB RAM, 1TB SSD, RTX 5060, 16&#8243; 2K 240Hz",
-          "brand": "AMD",
-          "category": "gpu",
-          "price": 644999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/10/rbtech_lenovo_legion_7_16agp11_glacier_white.jpeg",
-          "url": "https://rbtechngames.com/product/lenovo-legion-7-16agp11-amd-ryzen-ai-7-32gb-ram-1tb-ssd-rtx-5060-16-2k-240hz-oled-display-glacier-white-open-box",
-          "history": [
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999,
-            644999
-          ]
-        },
-        {
           "id": "rbtechgames_ee1f2750",
           "name": "HP Omen 16 Slim (AN0119NR), Intel Core 9 285H, 16GB RAM, 1TB SSD, RTX 5070, 16&#8243; QHD+",
           "brand": "Intel",
@@ -160420,7 +160547,7 @@
             439999,
             439999,
             439999,
-            439999,
+            404999,
             404999,
             404999,
             404999,
@@ -163845,7 +163972,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_lenovo_legion_5_15ahp10.webp",
           "url": "https://rbtechngames.com/product/lenovo-legion-5-15ahp10-amd-ryzen-7-260-16gb-ram-512gb-ssd-rtx-5060-15-1-qhd-165hz-oled-display-eclipse-black-used",
           "history": [
-            464999,
+            479999,
             479999,
             479999,
             479999,
@@ -164280,14 +164407,13 @@
           "name": "ZOTAC GAMING GeForce RTX 4070 Twin Edge 12GB &#8211; USED",
           "brand": "Zotac",
           "category": "gpu",
-          "price": 139999,
-          "oldPrice": 144999,
+          "price": 159999,
+          "oldPrice": 139999,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/08/rbtech_zotac_rtx4070_1.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-twin-edge-12gb-used",
           "history": [
-            144999,
             139999,
             139999,
             139999,
@@ -164298,7 +164424,8 @@
             139999,
             139999,
             139999,
-            139999
+            139999,
+            159999
           ]
         },
         {
@@ -164808,7 +164935,7 @@
           "url": "https://rbtechngames.com/product/silverstone-triton-750rx-750w-80-plus-gold-power-supply",
           "history": [
             22999,
-            22999,
+            20499,
             20499,
             20499,
             20499,
@@ -165803,7 +165930,7 @@
             67499,
             67499,
             67499,
-            67499,
+            64999,
             64999,
             64999,
             64999
@@ -167363,7 +167490,7 @@
             97999,
             97999,
             97999,
-            97999,
+            109999,
             109999,
             109999,
             109999
@@ -167545,7 +167672,7 @@
             67499,
             67499,
             67499,
-            67499,
+            61499,
             61499,
             61499,
             61499
