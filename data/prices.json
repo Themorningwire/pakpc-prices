@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:27:11.184160+00:00",
+  "lastUpdated": "2026-12-17T21:48:38.548028+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,36 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_931d3655",
+          "name": "Gigabyte X870 Aorus Elite X3D Ice AMD AM5 ATX Motherboard",
+          "brand": "Gigabyte",
+          "category": "motherboard",
+          "price": 96990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-x870-aorus-elite-x3d-ice-price-in-pakistan-pakbyte.webp?v=1797528007",
+          "url": "https://www.pakbyte.pk/products/gigabyte-x870-aorus-elite-x3d-ice-amd-am5-atx-motherboard",
+          "history": [
+            96990
+          ]
+        },
+        {
+          "id": "pakbyte_108137e4",
+          "name": "Gigabyte X870E Aorus Elite X3D ATX Motherboard",
+          "brand": "Gigabyte",
+          "category": "motherboard",
+          "price": 94490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-X870-Aurus-x3d-Price-in-pakistan-pakbyte.webp?v=1797527626",
+          "url": "https://www.pakbyte.pk/products/gigabyte-x870e-aorus-elite-x3d-atx-motherboard",
+          "history": [
+            94490
+          ]
+        },
         {
           "id": "pakbyte_ebed32ac",
           "name": "Thermaltake Smart BX3 Pro SE 750W Non Modular Power Supply",
@@ -20,6 +50,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-BX3-Pro-SE-Power-Supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797505336",
           "url": "https://www.pakbyte.pk/products/thermaltake-smart-bx3-pro-se-750w-non-modular-power-supply",
           "history": [
+            18790,
             18790
           ]
         },
@@ -35,6 +66,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-smart-bm3-650w-price-in-pakistan-pakbyte_1.webp?v=1797504991",
           "url": "https://www.pakbyte.pk/products/thermaltake-smart-bm3-650w-80-plus-bronze-atx-3-1-pcie-5-ready-semi-modular-power-supply",
           "history": [
+            16290,
             16290
           ]
         },
@@ -50,6 +82,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cpu-cooler-Price-in-pakistan-pakbyte_1.webp?v=1797504048",
           "url": "https://www.pakbyte.pk/products/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cooler-with-pump-lcd-white",
           "history": [
+            20790,
             20790
           ]
         },
@@ -65,6 +98,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-360mm-aio-liquid-cooler-price-in-pakistan-pakbyte_1.webp?v=1797503608",
           "url": "https://www.pakbyte.pk/products/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cooler-with-pump-lcd-black",
           "history": [
+            20790,
             20790
           ]
         },
@@ -80,6 +114,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-mid-tower-case-black-price-in-pakbyte-pakbyte_1.webp?v=1797501826",
           "url": "https://www.pakbyte.pk/products/thermaltake-vision-330-cr-argb-mid-tower-case-black",
           "history": [
+            21290,
             21290
           ]
         },
@@ -95,6 +130,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-case-price-in-pakistan-pakbyte_1.webp?v=1797501662",
           "url": "https://www.pakbyte.pk/products/thermaltake-vision-330-cr-argb-mid-tower-case-snow",
           "history": [
+            21290,
             21290
           ]
         },
@@ -110,6 +146,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-gma-12rw-rgb-gas-spring-monitor-arm-price-in-pakistan-pakbyte_1.webp?v=1797428874",
           "url": "https://www.pakbyte.pk/products/mxg-gma-12rw-rgb-gas-spring-monitor-arm",
           "history": [
+            15990,
             15990,
             15990,
             15990,
@@ -131,6 +168,7 @@
             9990,
             9990,
             9990,
+            9990,
             9990
           ]
         },
@@ -146,6 +184,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-360-argb-cooler-price-in-pakistan-pakbyte_1.jpg?v=1797417463",
           "url": "https://www.pakbyte.pk/products/antec-vortex-360-argb-360mm-aio-liquid-cpu-cooler",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -167,6 +206,7 @@
             18990,
             18990,
             18990,
+            18990,
             18990
           ]
         },
@@ -182,6 +222,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-luna-360-argb-white-aio-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797415652",
           "url": "https://www.pakbyte.pk/products/antec-luna-360-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            19490,
             19490,
             19490,
             19490,
@@ -203,6 +244,7 @@
             12990,
             12990,
             12990,
+            12990,
             12990
           ]
         },
@@ -218,6 +260,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f620-digital-pro-high-performance-cpu-air-cooler-price-in-Pakistan-Pakbyte_1.webp?v=1797414273",
           "url": "https://www.pakbyte.pk/products/antec-f620-digital-pro-high-performance-cpu-air-cooler-with-temperature-display-black",
           "history": [
+            12490,
             12490,
             12490,
             12490,
@@ -239,6 +282,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -254,6 +298,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f400-argb-cpu-air-cooler-white-price-in-pakistan-pakbyte1_1.webp?v=1797413049",
           "url": "https://www.pakbyte.pk/products/antec-f400-argb-cpu-air-cooler-white",
           "history": [
+            5990,
             5990,
             5990,
             5990,
@@ -275,6 +320,7 @@
             5490,
             5490,
             5490,
+            5490,
             5490
           ]
         },
@@ -290,6 +336,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-a450-frgb-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797411944",
           "url": "https://www.pakbyte.pk/products/antec-a450-frgb-cpu-air-cooler",
           "history": [
+            3690,
             3690,
             3690,
             3690,
@@ -311,6 +358,7 @@
             2490,
             2490,
             2490,
+            2490,
             2490
           ]
         },
@@ -326,6 +374,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne1200-1200w-80-plus-platinum-atx-3_2.webp?v=1797404307",
           "url": "https://www.pakbyte.pk/products/antec-ne1200-1200w-80-plus-platinum-atx-3-1-fully-modular-power-supply",
           "history": [
+            44990,
             44990,
             44990,
             44990,
@@ -347,6 +396,7 @@
             39990,
             39990,
             39990,
+            39990,
             39990
           ]
         },
@@ -362,6 +412,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797402119",
           "url": "https://www.pakbyte.pk/products/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply",
           "history": [
+            34990,
             34990,
             34990,
             34990,
@@ -383,6 +434,7 @@
             44990,
             44990,
             44990,
+            44990,
             44990
           ]
         },
@@ -398,6 +450,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797354101",
           "url": "https://www.pakbyte.pk/products/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -421,6 +474,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -436,6 +490,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk850-v2-850w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797352400",
           "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-black",
           "history": [
+            30990,
             30990,
             30990,
             30990,
@@ -459,6 +514,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -474,6 +530,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ANtec-Mega1000-fully-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797346009",
           "url": "https://www.pakbyte.pk/products/antec-mega1000w-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -497,6 +554,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -512,6 +570,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk1000-pro-1000w-80-plus-bronze-semi-modular-power-supply_1.webp?v=1797344340",
           "url": "https://www.pakbyte.pk/products/antec-csk1000-pro-1000w-atx3-1-bronze-80-plus-power-supply",
           "history": [
+            29990,
             29990,
             29990,
             29990,
@@ -535,6 +594,7 @@
             22990,
             22990,
             22990,
+            22990,
             22990
           ]
         },
@@ -550,6 +610,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSKDC750w-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797343186",
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-black",
           "history": [
+            18490,
             18490,
             18490,
             18490,
@@ -573,6 +634,7 @@
             19490,
             19490,
             19490,
+            19490,
             19490
           ]
         },
@@ -592,6 +654,7 @@
             15490,
             15490,
             15490,
+            15490,
             15490
           ]
         },
@@ -607,6 +670,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-Flux-Wood-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797260355",
           "url": "https://www.pakbyte.pk/products/antec-flux-wood-mid-tower-e-atx-pc-case-black",
           "history": [
+            32490,
             32490,
             32490,
             32490,
@@ -632,6 +696,7 @@
             33990,
             33990,
             33990,
+            33990,
             33990
           ]
         },
@@ -647,6 +712,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midtoer-rgb-Pc-CAse-Price-in-Pakistan-Pakbye_1.jpg?v=1797257523",
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-white",
           "history": [
+            32990,
             32990,
             32990,
             32990,
@@ -672,6 +738,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -687,6 +754,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Argb-Midtower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093628",
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-atx-pc-case-white",
           "history": [
+            27990,
             27990,
             27990,
             27990,
@@ -718,6 +786,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -733,6 +802,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1797092540",
           "url": "https://www.pakbyte.pk/products/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-black",
           "history": [
+            10490,
             10490,
             10490,
             10490,
@@ -764,6 +834,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -779,6 +850,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX10M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091089",
           "url": "https://www.pakbyte.pk/products/antec-vcx10m-rgb-matx-mini-tower-pc-case-black",
           "history": [
+            9490,
             9490,
             9490,
             9490,
@@ -810,6 +882,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -833,6 +906,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -848,6 +922,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DXLIGHT-PC-SYNC-Monitor-Light-Bar-price-in-pakistan-pakbyte_1.webp?v=1796969062",
           "url": "https://www.pakbyte.pk/products/dx-light-pc-sync-monitor-light-bar-with-rgbic-backlight",
           "history": [
+            8490,
             8490,
             8490,
             8490,
@@ -883,6 +958,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -898,6 +974,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1_56e98779-df1d-48a7-a320-efa2b81dc58b.avif?v=1796967906",
           "url": "https://www.pakbyte.pk/products/dx-light-32-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            7990,
             7990,
             7990,
             7990,
@@ -933,6 +1010,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -948,6 +1026,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/DX-Light-PC-SYNC-Backlight-Price-in-Pakistan-Pakbyte_1.avif?v=1796967505",
           "url": "https://www.pakbyte.pk/products/dx-light-24-4-sided-rgbic-monitor-sync-backlight",
           "history": [
+            6990,
             6990,
             6990,
             6990,
@@ -983,6 +1062,7 @@
             5990,
             5990,
             5990,
+            5990,
             5990
           ]
         },
@@ -998,6 +1078,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Moondrop-ChuIII-wired-Earbuds-Price-in-Pakistan-Pakbyte_1.jpg?v=1796965334",
           "url": "https://www.pakbyte.pk/products/moondrop-chu-iii-iem-wired-earbuds-with-in-ear-monitors-silver",
           "history": [
+            8990,
             8990,
             8990,
             8990,
@@ -1033,6 +1114,7 @@
             20990,
             20990,
             20990,
+            20990,
             20990
           ]
         },
@@ -1048,6 +1130,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/atk-z1-ultimate-gaming-mouse-price-in-pakistan-pakbyte.webp?v=1796914755",
           "url": "https://www.pakbyte.pk/products/atk-blazing-sky-z1-ultimate-2-0-wireless-gaming-mouse-orange",
           "history": [
+            19990,
             19990,
             19990,
             19990,
@@ -1083,6 +1166,7 @@
             7490,
             7490,
             7490,
+            7490,
             7490
           ]
         },
@@ -1098,6 +1182,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MadLion-M3-Pro-Wireless-Mouse-Price-in-Pakistan-Pakbyte.jpg?v=1796912089",
           "url": "https://www.pakbyte.pk/products/madlions-m3-pro-63g-lightweight-tri-mode-wireless-gaming-mouse-red",
           "history": [
+            7490,
             7490,
             7490,
             7490,
@@ -10920,7 +11005,7 @@
           "category": "headset",
           "price": 8490,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-g7-pro-price-in-pakistan-pakbyte_1.webp?v=1789670833",
           "url": "https://www.pakbyte.pk/products/aula-g7-pro-wireless-gaming-headset-with-7-1-surround-sound-white",
@@ -11568,8 +11653,8 @@
           "name": "Gigabyte B550M H ARGB DDR4 AMD AM4 microATX Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 27490,
-          "oldPrice": null,
+          "price": 25990,
+          "oldPrice": 27490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-b550m-h-argb-price-in-pakistan-pakbyte_1.webp?v=1789369512",
@@ -11586,7 +11671,7 @@
             27490,
             27490,
             27490,
-            27490
+            25990
           ]
         },
         {
@@ -11802,8 +11887,8 @@
           "name": "ViewSonic VX2537 25\" 420Hz FHD Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 69990,
-          "oldPrice": null,
+          "price": 64990,
+          "oldPrice": 69990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ViewSonic-VX2537-25-FHD-Gaming-Monitor-Price-in-Pakistan-Pakbyte_1.webp?v=1788762350",
@@ -11820,7 +11905,7 @@
             69990,
             69990,
             69990,
-            69990
+            64990
           ]
         },
         {
@@ -12582,8 +12667,8 @@
           "name": "ViewSonic VX27G32A 2K 27″ QHD 275Hz Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 68990,
-          "oldPrice": null,
+          "price": 64990,
+          "oldPrice": 68990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ViewSonic-VX27G32A-2K-27-QHD-275Hz-Gaming-Monitor-Price-in-Pakistan-Pakbyte_4.jpg?v=1787240690",
@@ -12600,7 +12685,7 @@
             68990,
             68990,
             68990,
-            68990
+            64990
           ]
         },
         {
@@ -12608,8 +12693,8 @@
           "name": "ViewSonic VX27G31A 27\" FHD Omni Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 49990,
-          "oldPrice": null,
+          "price": 47990,
+          "oldPrice": 49990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/viewsonic-vx27g31a-price-in-pakistan-pakbyte_2.webp?v=1787239603",
@@ -12626,7 +12711,7 @@
             49990,
             49990,
             49990,
-            49990
+            47990
           ]
         },
         {
@@ -12634,8 +12719,8 @@
           "name": "ViewSonic VX2532 - 320Hz 1080p FHD IPS 25\" Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 48990,
-          "oldPrice": null,
+          "price": 46990,
+          "oldPrice": 48990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/viewsonic-vx2532-price-in-pakistan-pakbyte_1.webp?v=1787207331",
@@ -12652,7 +12737,7 @@
             48990,
             48990,
             48990,
-            48990
+            46990
           ]
         },
         {
@@ -14818,8 +14903,8 @@
           "name": "GIGABYTE A620M H AM5 DDR5 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 26990,
-          "oldPrice": null,
+          "price": 26490,
+          "oldPrice": 26990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-a620m-h-rev-1-0-am5-ddr5-motherboard-price-in-pakistan-pakbyte_1.webp?v=1784711295",
@@ -14836,7 +14921,7 @@
             26990,
             26990,
             26990,
-            26990
+            26490
           ]
         },
         {
@@ -16619,7 +16704,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ATK-A9-Pro-Max-Lightweight-Wireless-Mouse-price-in-Pakistan-Pakbyte_1.webp?v=1783929298",
           "url": "https://www.pakbyte.pk/products/atk-dragonfly-a9-pro-max-2-0-gaming-mouse-white",
           "history": [
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -20779,7 +20864,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ATK-Dragonfly-A9-Pro-Max-Gaming-Mouse-Price-in-Pakistan-Pakbyte.webp?v=1780580091",
           "url": "https://www.pakbyte.pk/products/atk-dragonfly-a9-pro-max-2-0-gaming-mouse-black",
           "history": [
-            14990,
+            12990,
             12990,
             12990,
             12990,
@@ -22254,8 +22339,8 @@
           "name": "ViewSonic VX2757-2K-PRO-4 27” QHD 2k 425Hz Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 104990,
-          "oldPrice": null,
+          "price": 98990,
+          "oldPrice": 104990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ViewSonic-VX2757-2K-PRO-4-27-QHD-Gaming-Monitor-Price-in-Pakistan-Pakbyte_1.jpg?v=1778737782",
@@ -22272,7 +22357,7 @@
             104990,
             104990,
             104990,
-            104990
+            98990
           ]
         },
         {
@@ -22306,8 +22391,8 @@
           "name": "ViewSonic XG2730D IPS 4K 27\" 144Hz Dual Mode Esports Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 91990,
-          "oldPrice": null,
+          "price": 87990,
+          "oldPrice": 91990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ViewSonic-XG2730D-IPS-4K-27-144Hz-Dual-Mode-Esports-Gaming-Monitor-Price-in-Pakistan-Pakbyte.webp?v=1778737272",
@@ -22324,7 +22409,7 @@
             91990,
             91990,
             91990,
-            91990
+            87990
           ]
         },
         {
@@ -37946,7 +38031,7 @@
             87799,
             87799,
             87799,
-            87799,
+            124990,
             124990,
             124990,
             124990,
@@ -39136,7 +39221,7 @@
           "url": "https://www.pakbyte.pk/products/sama-yf1203-reverse-pc-fan-120mm-argb-single-pack-white",
           "history": [
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -39162,7 +39247,7 @@
           "url": "https://www.pakbyte.pk/products/sama-yf1203-reverse-pc-fan-120mm-argb-single-pack-black",
           "history": [
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -45941,7 +46026,7 @@
           "brand": "Thermaltake",
           "category": "psu",
           "price": 24790,
-          "oldPrice": 27790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-850W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan-Pakbyte_3.jpg?v=1765558811",
@@ -45957,7 +46042,7 @@
             27790,
             27790,
             27790,
-            27790,
+            24790,
             24790
           ]
         },
@@ -45967,7 +46052,7 @@
           "brand": "Thermaltake",
           "category": "psu",
           "price": 20790,
-          "oldPrice": 25790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-750W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan_1.jpg?v=1765558487",
@@ -45983,7 +46068,7 @@
             25790,
             25790,
             25790,
-            25790,
+            20790,
             20790
           ]
         },
@@ -45993,7 +46078,7 @@
           "brand": "Thermaltake",
           "category": "psu",
           "price": 24790,
-          "oldPrice": 27790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-toughpower-gt-850w-price-in-pakistan-pakbyte_1.webp?v=1765557798",
@@ -46009,7 +46094,7 @@
             27790,
             27790,
             27790,
-            27790,
+            24790,
             24790
           ]
         },
@@ -46019,7 +46104,7 @@
           "brand": "Thermaltake",
           "category": "psu",
           "price": 20790,
-          "oldPrice": 25790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-TOUGHPOWER-GT-750W-80-Plus-Gold-Power-Supply-Price-in-Pakistan-Pakbyte_2.webp?v=1765557458",
@@ -46035,7 +46120,7 @@
             25790,
             25790,
             25790,
-            25790,
+            20790,
             20790
           ]
         },
@@ -46149,7 +46234,7 @@
           "brand": "Thermaltake",
           "category": "case",
           "price": 36990,
-          "oldPrice": 39790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Tower-600-Black-Mid-Tower-ATX-Case-Black-Price-in-Pakistan-Pakbyte_4.jpg?v=1765555868",
@@ -46165,7 +46250,7 @@
             39790,
             39790,
             39790,
-            39790,
+            36990,
             36990
           ]
         },
@@ -46253,7 +46338,7 @@
           "brand": "Thermaltake",
           "category": "case",
           "price": 20290,
-          "oldPrice": 22790,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-View-380-TG-ARGB-MT-Case-Price-in-Pakistan-Pakbyte_4.jpg?v=1765553736",
@@ -46269,7 +46354,7 @@
             22790,
             22790,
             22790,
-            22790,
+            20290,
             20290
           ]
         },
@@ -55508,8 +55593,8 @@
           "name": "Asus X870 AYW Gaming WIFI AM5 ATX Motherboard - White",
           "brand": "ASUS",
           "category": "motherboard",
-          "price": 98490,
-          "oldPrice": null,
+          "price": 84990,
+          "oldPrice": 98490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-x870-ayw-gaming-wifi-white-price-in-pakistan-pakbyte_1.webp?v=1761392626",
@@ -55526,7 +55611,7 @@
             98490,
             98490,
             98490,
-            98490
+            84990
           ]
         },
         {
@@ -56692,7 +56777,7 @@
             209999,
             209999,
             209999,
-            209999,
+            272990,
             272990,
             272990,
             272990,
@@ -62568,7 +62653,7 @@
             59790,
             59790,
             59790,
-            59790,
+            53990,
             53990,
             53990,
             53990,
@@ -62892,8 +62977,8 @@
           "name": "Gigabyte B760M H DDR4 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 28990,
-          "oldPrice": null,
+          "price": 27490,
+          "oldPrice": 28990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-b760m-h-ddr4-motherboard-price-in-pakistan_1.jpg?v=1755278329",
@@ -62910,7 +62995,7 @@
             28990,
             28990,
             28990,
-            28990
+            27490
           ]
         },
         {
@@ -63022,8 +63107,8 @@
           "name": "Gigabyte Z790 Eagle AX DDR5 Intel 12/13/14th Gen ATX Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 69990,
-          "oldPrice": null,
+          "price": 68990,
+          "oldPrice": 69990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-Z790Eagle-AX-DDR5.jpg?v=1755276074",
@@ -63040,7 +63125,7 @@
             69990,
             69990,
             69990,
-            69990
+            68990
           ]
         },
         {
@@ -63100,8 +63185,8 @@
           "name": "GIGABYTE Z890 Eagle WIFI7 Intel Core Ultra ATX, DDR5 LGA 1851 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 83990,
-          "oldPrice": null,
+          "price": 76990,
+          "oldPrice": 83990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTEMBINTELZ890EAGLE_1.webp?v=1755274951",
@@ -63118,7 +63203,7 @@
             83990,
             83990,
             83990,
-            83990
+            76990
           ]
         },
         {
@@ -63126,8 +63211,8 @@
           "name": "Gigabyte X870 Eagle Wifi7 AMD AM5 ATX DDR5 LGA 1718 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 78990,
-          "oldPrice": null,
+          "price": 76990,
+          "oldPrice": 78990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-x870-eagle-wifi7-motherboard-price-in-pakistan_1.jpg?v=1755274280",
@@ -63144,7 +63229,7 @@
             78990,
             78990,
             78990,
-            78990
+            76990
           ]
         },
         {
@@ -83805,7 +83890,7 @@
           "history": [
             14890,
             14890,
-            14890,
+            15990,
             15990,
             15990,
             15990,
@@ -96700,7 +96785,7 @@
           "url": "https://www.pakbyte.pk/products/sama-yf1203i-argb",
           "history": [
             1790,
-            1790,
+            1899,
             1899,
             1899,
             1899,
@@ -99189,7 +99274,7 @@
           "brand": "Super",
           "category": "psu",
           "price": 31999,
-          "oldPrice": 29990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Super-Flower-Leadex-III-Gold-850W-Fully-Modular-PCIe-5-0-Power-Supply-PakByte-Computers-25271315497027.jpg?v=1754512926",
@@ -99205,7 +99290,7 @@
             29990,
             29990,
             29990,
-            29990,
+            31999,
             31999
           ]
         },
@@ -100866,7 +100951,7 @@
             17500,
             17500,
             17500,
-            17500,
+            17990,
             17990,
             17990,
             17990,
@@ -106300,7 +106385,7 @@
             4990,
             4990,
             4990,
-            4990,
+            4490,
             4490,
             4490,
             4490,
@@ -106390,8 +106475,8 @@
           "name": "Gigabyte A520M K V2 AMD AM4 microATX Motherboard",
           "brand": "Gigabyte",
           "category": "motherboard",
-          "price": 20990,
-          "oldPrice": null,
+          "price": 18490,
+          "oldPrice": 20990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-A520M-K-V2-AMD-AM4-microATX-Motherboard-PakByte-Computers-24909513326659.png?v=1753677667",
@@ -106408,7 +106493,7 @@
             20990,
             20990,
             20990,
-            20990
+            18490
           ]
         },
         {
@@ -123732,9 +123817,9 @@
           "name": "Gigabyte Z790 D DDR4 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 74300,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 63990,
+          "oldPrice": 74300,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-Z790-D-DDR4-Motherboard-PakByte-Computers-24397659406403.webp?v=1753680435",
           "url": "https://www.pakbyte.pk/products/gigabyte-z790-d-ddr4-motherboard",
@@ -123750,7 +123835,7 @@
             74300,
             74300,
             74300,
-            74300
+            63990
           ]
         },
         {
@@ -147697,7 +147782,7 @@
             7149,
             7149,
             7149,
-            7149,
+            7299,
             7299,
             7299,
             7299,
@@ -157992,6 +158077,186 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_a9f22adf",
+          "name": "Zotac Gaming GeForce RTX 4080 Super Trinity OC 16GB Graphics Card &#8211; White Edition (R",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 324999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_zotac_rtx_4080_super_trinity_oc_white.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-super-trinity-oc-16gb-graphics-card-white-edition-refurb",
+          "history": [
+            324999
+          ]
+        },
+        {
+          "id": "rbtechgames_4e77042e",
+          "name": "Zotac Gaming GeForce RTX 4060 Ti 8GB Twin Edge OC Graphics Card &#8211; White Edition (REF",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 124999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_zotac_rtx_4060_ti_8gb_twin_edge_oc_white.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-ti-8gb-twin-edge-oc-graphics-card-white-edition-refurb",
+          "history": [
+            124999
+          ]
+        },
+        {
+          "id": "rbtechgames_9b019fc7",
+          "name": "Zotac Gaming GeForce RTX 4090 Trinity OC 24GB Graphics Card &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 849999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2022/10/zotac_4090trinity.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4090-trinity-oc-24gb-graphics-card-refurb",
+          "history": [
+            849999
+          ]
+        },
+        {
+          "id": "rbtechgames_66190492",
+          "name": "Zotac Gaming GeForce RTX 4080 Super Trinity 16GB Graphics Card &#8211; Black Edition (REFU",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 324999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/03/rbtech_zotac_trinity_RTX4080_SUPER_BLACK_5.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-super-trinity-16gb-graphics-card-black-edition-refurb",
+          "history": [
+            324999
+          ]
+        },
+        {
+          "id": "rbtechgames_5f7b6781",
+          "name": "ZOTAC GAMING GeForce RTX 4080 16GB AMP Extreme AIRO &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 299999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2022/12/zotac_trinity_4080-1.png",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-16gb-amp-extreme-airo-refurb",
+          "history": [
+            299999
+          ]
+        },
+        {
+          "id": "rbtechgames_b1b051c0",
+          "name": "Zotac Gaming GeForce RTX 4070 Ti Trinity OC 12GB Graphics Card &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 204999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/01/zotac_4070ti_trinityoc_1.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-trinity-oc-12gb-graphics-card-refurb",
+          "history": [
+            204999
+          ]
+        },
+        {
+          "id": "rbtechgames_ac82bef5",
+          "name": "Zotac Gaming GeForce RTX 4070 Ti Trinity 12GB Graphics Card &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 199999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/03/rbtech_zotac_rtx4070ti_1.webp",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-trinity-12gb-graphics-card-refurb",
+          "history": [
+            199999
+          ]
+        },
+        {
+          "id": "rbtechgames_7b7da375",
+          "name": "Zotac Gaming GeForce RTX 4070 Ti Super Trinity 16GB &#8211; Black Edition (REFURB)",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 229999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/03/rbtech_zotac_trinity_4070ti_Super_16GB_BLACK.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-trinity-16gb-black-edition-refurb",
+          "history": [
+            229999
+          ]
+        },
+        {
+          "id": "rbtechgames_f6820fb4",
+          "name": "ZOTAC Gaming GeForce RTX 4070 Ti Super Solid 16GB Graphics Card (REFURB)",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 229999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/09/rbtech_zotac_rtx_4070_ti_super_solid.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-solid-16gb-graphics-card-refurb",
+          "history": [
+            229999
+          ]
+        },
+        {
+          "id": "rbtechgames_bcf840b2",
+          "name": "Zotac Gaming GeForce RTX 4070 Ti Super Trinity OC 16GB Graphics Card &#8211; White Edition",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 229999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2025/08/rbtech_zotac_rtx_4070_ti_super_trinity_oc_white.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-trinity-oc-16gb-graphics-card-white-edition-refurb",
+          "history": [
+            229999
+          ]
+        },
+        {
+          "id": "rbtechgames_e09f002a",
+          "name": "Zotac Gaming GeForce RTX 4060 Ti AMP 16GB Graphics Card &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 169999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_zotac_rtx_4060_ti_amp_16gb.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-ti-amp-16gb-graphics-card-refurb",
+          "history": [
+            169999
+          ]
+        },
+        {
+          "id": "rbtechgames_942a2474",
+          "name": "ZOTAC GAMING GeForce RTX 4070 Twin Edge OC 12GB &#8211; REFURB",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 154999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/04/zotac_rtx_4070_1.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-twin-edge-oc-12gb-refurb",
+          "history": [
+            154999
+          ]
+        },
+        {
           "id": "rbtechgames_48bcfb01",
           "name": "Apacer NOX RGB 32GB (2x16GB) 6000Mhz CL38 DDR5 Ram – Black/White",
           "brand": "Apacer",
@@ -158003,6 +158268,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_apacer_nox_rgb_ddr5_black-scaled.png",
           "url": "https://rbtechngames.com/product/apacer-nox-rgb-32gb-2x16gb-6000mhz-cl38-ddr5-ram-black-white",
           "history": [
+            152499,
             152499
           ]
         },
@@ -158784,32 +159050,6 @@
             22999,
             22999,
             22999
-          ]
-        },
-        {
-          "id": "rbtechgames_34b5359f",
-          "name": "Gigabyte GeForce RTX 5070 Windforce 12GB OC SFF Graphics Card (New Without Box)",
-          "brand": "Gigabyte",
-          "category": "gpu",
-          "price": 264999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2025/04/rbtech_gigabyte_rtx_5070_windforce_oc_sff_12gb.webp",
-          "url": "https://rbtechngames.com/product/gigabyte-geforce-rtx-5070-windforce-12gb-oc-sff-graphics-card-new-without-box",
-          "history": [
-            299999,
-            299999,
-            299999,
-            299999,
-            299999,
-            299999,
-            299999,
-            299999,
-            264999,
-            264999,
-            264999,
-            264999
           ]
         },
         {
@@ -160009,6 +160249,32 @@
           ]
         },
         {
+          "id": "rbtechgames_84a77dbb",
+          "name": "AMD Ryzen 9 5900X 3.7 GHz 12-Core AM4 Processor &#8211; TRAY",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 72499,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2021/05/ryzen_9_5900x.jpg",
+          "url": "https://rbtechngames.com/product/amd-ryzen-9-5900x-3-7-ghz-12-core-am4-processor-tray",
+          "history": [
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499,
+            72499
+          ]
+        },
+        {
           "id": "rbtechgames_74061240",
           "name": "Gigabyte H610M H V2 M-ATX LGA1700 DDR4 Gaming Motherboard &#8211; USED",
           "brand": "Gigabyte",
@@ -160104,7 +160370,7 @@
             434999,
             434999,
             434999,
-            434999,
+            409999,
             409999,
             409999,
             409999,
@@ -160546,7 +160812,7 @@
             439999,
             439999,
             439999,
-            439999,
+            404999,
             404999,
             404999,
             404999,
@@ -161878,6 +162144,32 @@
             294999,
             294999,
             294999
+          ]
+        },
+        {
+          "id": "rbtechgames_60e91f1a",
+          "name": "ZOTAC GAMING GeForce RTX 4060 Ti 8GB Twin Edge &#8211; USED (Refurb)",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 124999,
+          "oldPrice": 114999,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_zotac_twinedge_rtx_4060ti.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-ti-8gb-twin-edge-used-refurb",
+          "history": [
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            114999,
+            124999
           ]
         },
         {
@@ -164403,55 +164695,33 @@
           ]
         },
         {
-          "id": "rbtechgames_e0e48004",
-          "name": "ZOTAC GAMING GeForce RTX 4070 Twin Edge 12GB &#8211; USED",
+          "id": "rbtechgames_4f1ebaf9",
+          "name": "ZOTAC GAMING Twin Edge GeForce RTX 4060 Ti 16GB &#8211; REFURB",
           "brand": "Zotac",
           "category": "gpu",
           "price": 159999,
-          "oldPrice": 139999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2023/08/rbtech_zotac_rtx4070_1.jpg",
-          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-twin-edge-12gb-used",
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/03/rbtech_zotac_twin_edge_rtx_4060TI_16GB.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-twin-edge-geforce-rtx-4060-ti-16gb-refurb",
           "history": [
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
-            139999,
             159999
           ]
         },
         {
-          "id": "rbtechgames_d6f03a8f",
-          "name": "Zotac Gaming GeForce RTX 3060 Ti Twin Edge OC 8GB Graphics Card &#8211; USED",
+          "id": "rbtechgames_d9dbb81f",
+          "name": "ZOTAC GAMING GeForce RTX 4060 8GB Twin Edge &#8211; REFURB",
           "brand": "Zotac",
           "category": "gpu",
-          "price": 87999,
+          "price": 104999,
           "oldPrice": null,
           "inStock": true,
           "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2025/12/rbtech_zotac_rtx_3060_ti_twin_edge_oc.jpg",
-          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-3060-ti-twin-edge-oc-8gb-graphics-card-used",
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_zotac_twinedge_rtx_4060.jpg",
+          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-8gb-twin-edge-refurb",
           "history": [
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999,
-            87999
+            104999
           ]
         },
         {
@@ -164934,7 +165204,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/09/rbtech_silverstone_triton_750rx.jpg",
           "url": "https://rbtechngames.com/product/silverstone-triton-750rx-750w-80-plus-gold-power-supply",
           "history": [
-            22999,
+            20499,
             20499,
             20499,
             20499,
@@ -165929,7 +166199,7 @@
             67499,
             67499,
             67499,
-            67499,
+            64999,
             64999,
             64999,
             64999,
@@ -167263,6 +167533,21 @@
           ]
         },
         {
+          "id": "rbtechgames_860f9083",
+          "name": "AMD Ryzen 7 5700X3D TRAY Processor",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 94999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2023/05/rbtech_amdryzen_1.webp",
+          "url": "https://rbtechngames.com/product/amd-ryzen-7-5700x3d-tray-processor",
+          "history": [
+            94999
+          ]
+        },
+        {
           "id": "rbtechgames_499f5b1e",
           "name": "XPG Lancer Blade RGB 64GB DDR5 6000MHz CL30 (2x32GB) Desktop Memory &#8211; Black",
           "brand": "XPG",
@@ -167489,7 +167774,7 @@
             97999,
             97999,
             97999,
-            97999,
+            109999,
             109999,
             109999,
             109999,
@@ -167671,7 +167956,7 @@
             67499,
             67499,
             67499,
-            67499,
+            61499,
             61499,
             61499,
             61499,
@@ -168381,6 +168666,32 @@
           ]
         },
         {
+          "id": "rbtechgames_81090cbf",
+          "name": "AMD Ryzen 7 5800X3D Gaming Processor &#8211; TRAY",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 119999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2022/11/amd_5800x_1.jpg",
+          "url": "https://rbtechngames.com/product/amd-ryzen-7-5800x-3d-gaming-processor",
+          "history": [
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999,
+            119999
+          ]
+        },
+        {
           "id": "rbtechgames_ddb524ae",
           "name": "Glorious Model I Wired 69 Grams &#8211; Matte Black",
           "brand": "Glorious",
@@ -168508,6 +168819,32 @@
             24999,
             24999,
             24999
+          ]
+        },
+        {
+          "id": "rbtechgames_73b47447",
+          "name": "AMD Ryzen 5 3600 Processor (TRAY)",
+          "brand": "AMD",
+          "category": "cpu",
+          "price": 20499,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2021/08/amd_ryzen_tray.jpg",
+          "url": "https://rbtechngames.com/product/amd-ryzen-5-3600-processor-tray",
+          "history": [
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499,
+            20499
           ]
         },
         {
