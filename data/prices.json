@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T04:05:51.653170+00:00",
+  "lastUpdated": "2026-12-18T12:01:16.171520+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,111 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_f4320f67",
+          "name": "Thermalright TL-UC36 360mm ARGB PWM Case Fan with RPM Display",
+          "brand": "Thermalright",
+          "category": "monitor",
+          "price": 8790,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-tl-uc36-360mm-argb-pwm-case-fan-price-in-pakistan-pakbyte_1.webp?v=1797586938",
+          "url": "https://www.pakbyte.pk/products/thermalright-tl-uc36-360mm-argb-pwm-case-fan-with-rpm-display",
+          "history": [
+            8790
+          ]
+        },
+        {
+          "id": "pakbyte_97a90857",
+          "name": "Thermalright Peerless Assassin 120H-T ARGB CPU Air Cooler - Black",
+          "brand": "Thermalright",
+          "category": "cooler",
+          "price": 10490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-peerless-assassin-120h-t-argb-black-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797586590",
+          "url": "https://www.pakbyte.pk/products/thermalright-peerless-assassin-120h-t-argb-cpu-air-cooler-black",
+          "history": [
+            10490
+          ]
+        },
+        {
+          "id": "pakbyte_9a73e35f",
+          "name": "Thermalright Frozen Horizon Digital-P 360 SP ARGB AIO 360mm CPU Liquid Cooler - White",
+          "brand": "Thermalright",
+          "category": "cooler",
+          "price": 19490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-frozen-horizon-digital-p-360-sp-argb-aio-360mm-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797571878",
+          "url": "https://www.pakbyte.pk/products/thermalright-frozen-horizon-digital-p-360-sp-argb-aio-360mm-cpu-liquid-cooler-white",
+          "history": [
+            19490
+          ]
+        },
+        {
+          "id": "pakbyte_0ce4659f",
+          "name": "Thermalright Frozen Horizon Digital-P 360 SP ARGB AIO 360mm CPU Liquid Cooler - Black",
+          "brand": "Thermalright",
+          "category": "cooler",
+          "price": 19490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-frozen-horizon-digital-p-360-sp-argb-aio-360mm-liquid-cooler-price-in-pakistan-pakbyte_1.webp?v=1797571594",
+          "url": "https://www.pakbyte.pk/products/thermalright-frozen-horizon-digital-p-360-sp-argb-aio-360mm-cpu-liquid-cooler-black",
+          "history": [
+            19490
+          ]
+        },
+        {
+          "id": "pakbyte_41a3ae1e",
+          "name": "Thermalright Dynamic Vision Pro 360 LCD ARGB CPU Liquid Cooler - White",
+          "brand": "Thermalright",
+          "category": "cooler",
+          "price": 37990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-dynamic-vision-pro-360-argb-360mm-aio-cpu-liquid-cooler-price-in-pakistan-pakbyte_1.webp?v=1797570896",
+          "url": "https://www.pakbyte.pk/products/thermalright-dynamic-vision-pro-360-lcd-argb-cpu-liquid-cooler-white",
+          "history": [
+            37990
+          ]
+        },
+        {
+          "id": "pakbyte_d1fa6146",
+          "name": "Thermalright Dynamic Vision Pro 360 LCD ARGB CPU Liquid Cooler - Black",
+          "brand": "Thermalright",
+          "category": "cooler",
+          "price": 37990,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-Dynamic-vision-pro-360-argb-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797570612",
+          "url": "https://www.pakbyte.pk/products/thermalright-dynamic-vision-pro-360-lcd-argb-cpu-liquid-cooler-black",
+          "history": [
+            37990
+          ]
+        },
+        {
+          "id": "pakbyte_14164a2d",
+          "name": "ATK X1 SE Lightweight Wireless Gaming Mouse - White",
+          "brand": "ATK",
+          "category": "mouse",
+          "price": 7490,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/atk-x1-se-price-in-pakistan-pakbyte_c7a28659-8619-4988-bca3-55af9451d5ab.webp?v=1797569333",
+          "url": "https://www.pakbyte.pk/products/atk-x1-se-lightweight-wireless-gaming-mouse-white",
+          "history": [
+            7490
+          ]
+        },
         {
           "id": "pakbyte_931d3655",
           "name": "Gigabyte X870 Aorus Elite X3D Ice AMD AM5 ATX Motherboard",
@@ -20,6 +125,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-x870-aorus-elite-x3d-ice-price-in-pakistan-pakbyte.webp?v=1797528007",
           "url": "https://www.pakbyte.pk/products/gigabyte-x870-aorus-elite-x3d-ice-amd-am5-atx-motherboard",
           "history": [
+            96990,
             96990,
             96990
           ]
@@ -37,6 +143,7 @@
           "url": "https://www.pakbyte.pk/products/gigabyte-x870e-aorus-elite-x3d-atx-motherboard",
           "history": [
             94490,
+            94490,
             94490
           ]
         },
@@ -52,6 +159,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-BX3-Pro-SE-Power-Supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797505336",
           "url": "https://www.pakbyte.pk/products/thermaltake-smart-bx3-pro-se-750w-non-modular-power-supply",
           "history": [
+            18790,
             18790,
             18790,
             18790
@@ -71,6 +179,7 @@
           "history": [
             16290,
             16290,
+            16290,
             16290
           ]
         },
@@ -86,6 +195,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cpu-cooler-Price-in-pakistan-pakbyte_1.webp?v=1797504048",
           "url": "https://www.pakbyte.pk/products/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cooler-with-pump-lcd-white",
           "history": [
+            20790,
             20790,
             20790,
             20790
@@ -105,6 +215,7 @@
           "history": [
             20790,
             20790,
+            20790,
             20790
           ]
         },
@@ -120,6 +231,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-mid-tower-case-black-price-in-pakbyte-pakbyte_1.webp?v=1797501826",
           "url": "https://www.pakbyte.pk/products/thermaltake-vision-330-cr-argb-mid-tower-case-black",
           "history": [
+            21290,
             21290,
             21290,
             21290
@@ -139,6 +251,7 @@
           "history": [
             21290,
             21290,
+            21290,
             21290
           ]
         },
@@ -154,6 +267,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-gma-12rw-rgb-gas-spring-monitor-arm-price-in-pakistan-pakbyte_1.webp?v=1797428874",
           "url": "https://www.pakbyte.pk/products/mxg-gma-12rw-rgb-gas-spring-monitor-arm",
           "history": [
+            15990,
             15990,
             15990,
             15990,
@@ -179,6 +293,7 @@
             9990,
             9990,
             9990,
+            9990,
             9990
           ]
         },
@@ -194,6 +309,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-360-argb-cooler-price-in-pakistan-pakbyte_1.jpg?v=1797417463",
           "url": "https://www.pakbyte.pk/products/antec-vortex-360-argb-360mm-aio-liquid-cpu-cooler",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -219,6 +335,7 @@
             18990,
             18990,
             18990,
+            18990,
             18990
           ]
         },
@@ -234,6 +351,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-luna-360-argb-white-aio-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797415652",
           "url": "https://www.pakbyte.pk/products/antec-luna-360-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            19490,
             19490,
             19490,
             19490,
@@ -259,6 +377,7 @@
             12990,
             12990,
             12990,
+            12990,
             12990
           ]
         },
@@ -274,6 +393,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f620-digital-pro-high-performance-cpu-air-cooler-price-in-Pakistan-Pakbyte_1.webp?v=1797414273",
           "url": "https://www.pakbyte.pk/products/antec-f620-digital-pro-high-performance-cpu-air-cooler-with-temperature-display-black",
           "history": [
+            12490,
             12490,
             12490,
             12490,
@@ -299,6 +419,7 @@
             8490,
             8490,
             8490,
+            8490,
             8490
           ]
         },
@@ -314,6 +435,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f400-argb-cpu-air-cooler-white-price-in-pakistan-pakbyte1_1.webp?v=1797413049",
           "url": "https://www.pakbyte.pk/products/antec-f400-argb-cpu-air-cooler-white",
           "history": [
+            5990,
             5990,
             5990,
             5990,
@@ -339,6 +461,7 @@
             5490,
             5490,
             5490,
+            5490,
             5490
           ]
         },
@@ -354,6 +477,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-a450-frgb-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797411944",
           "url": "https://www.pakbyte.pk/products/antec-a450-frgb-cpu-air-cooler",
           "history": [
+            3690,
             3690,
             3690,
             3690,
@@ -379,6 +503,7 @@
             2490,
             2490,
             2490,
+            2490,
             2490
           ]
         },
@@ -394,6 +519,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne1200-1200w-80-plus-platinum-atx-3_2.webp?v=1797404307",
           "url": "https://www.pakbyte.pk/products/antec-ne1200-1200w-80-plus-platinum-atx-3-1-fully-modular-power-supply",
           "history": [
+            44990,
             44990,
             44990,
             44990,
@@ -419,6 +545,7 @@
             39990,
             39990,
             39990,
+            39990,
             39990
           ]
         },
@@ -434,6 +561,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797402119",
           "url": "https://www.pakbyte.pk/products/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply",
           "history": [
+            34990,
             34990,
             34990,
             34990,
@@ -459,6 +587,7 @@
             44990,
             44990,
             44990,
+            44990,
             44990
           ]
         },
@@ -474,6 +603,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797354101",
           "url": "https://www.pakbyte.pk/products/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -501,6 +631,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -516,6 +647,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk850-v2-850w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797352400",
           "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-black",
           "history": [
+            30990,
             30990,
             30990,
             30990,
@@ -543,6 +675,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -558,6 +691,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ANtec-Mega1000-fully-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797346009",
           "url": "https://www.pakbyte.pk/products/antec-mega1000w-fully-modular-power-supply",
           "history": [
+            39990,
             39990,
             39990,
             39990,
@@ -585,6 +719,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -600,6 +735,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk1000-pro-1000w-80-plus-bronze-semi-modular-power-supply_1.webp?v=1797344340",
           "url": "https://www.pakbyte.pk/products/antec-csk1000-pro-1000w-atx3-1-bronze-80-plus-power-supply",
           "history": [
+            29990,
             29990,
             29990,
             29990,
@@ -627,6 +763,7 @@
             22990,
             22990,
             22990,
+            22990,
             22990
           ]
         },
@@ -642,6 +779,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSKDC750w-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797343186",
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-black",
           "history": [
+            18490,
             18490,
             18490,
             18490,
@@ -669,6 +807,7 @@
             19490,
             19490,
             19490,
+            19490,
             19490
           ]
         },
@@ -690,6 +829,7 @@
             15490,
             15490,
             15490,
+            15490,
             15490
           ]
         },
@@ -705,6 +845,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-Flux-Wood-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797260355",
           "url": "https://www.pakbyte.pk/products/antec-flux-wood-mid-tower-e-atx-pc-case-black",
           "history": [
+            32490,
             32490,
             32490,
             32490,
@@ -734,6 +875,7 @@
             33990,
             33990,
             33990,
+            33990,
             33990
           ]
         },
@@ -749,6 +891,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midtoer-rgb-Pc-CAse-Price-in-Pakistan-Pakbye_1.jpg?v=1797257523",
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-white",
           "history": [
+            32990,
             32990,
             32990,
             32990,
@@ -778,6 +921,7 @@
             31990,
             31990,
             31990,
+            31990,
             31990
           ]
         },
@@ -793,6 +937,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Argb-Midtower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093628",
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-atx-pc-case-white",
           "history": [
+            27990,
             27990,
             27990,
             27990,
@@ -828,6 +973,7 @@
             26990,
             26990,
             26990,
+            26990,
             26990
           ]
         },
@@ -843,6 +989,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1797092540",
           "url": "https://www.pakbyte.pk/products/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-black",
           "history": [
+            10490,
             10490,
             10490,
             10490,
@@ -878,6 +1025,7 @@
             10490,
             10490,
             10490,
+            10490,
             10490
           ]
         },
@@ -893,6 +1041,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX10M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091089",
           "url": "https://www.pakbyte.pk/products/antec-vcx10m-rgb-matx-mini-tower-pc-case-black",
           "history": [
+            9490,
             9490,
             9490,
             9490,
@@ -928,6 +1077,7 @@
             12490,
             12490,
             12490,
+            12490,
             12490
           ]
         },
@@ -943,6 +1093,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-AX65-RGB-Casing-Price-in-Pakistan-Pakbyte_4.jpg?v=1797089975",
           "url": "https://www.pakbyte.pk/products/antec-ax65-argb-atx-mid-tower-gaming-pc-case-black",
           "history": [
+            12490,
             12490,
             12490,
             12490,
@@ -9385,8 +9536,8 @@
           "name": "ATK X1 SE Lightweight Wireless Gaming Mouse - Black",
           "brand": "ATK",
           "category": "mouse",
-          "price": 7990,
-          "oldPrice": null,
+          "price": 7490,
+          "oldPrice": 7990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/atk-x1-se-price-in-pakistan-pakbyte.webp?v=1791910502",
@@ -9403,7 +9554,7 @@
             7990,
             7990,
             7990,
-            7990
+            7490
           ]
         },
         {
@@ -11715,7 +11866,7 @@
             27490,
             27490,
             27490,
-            27490,
+            25990,
             25990,
             25990
           ]
@@ -11949,7 +12100,7 @@
             69990,
             69990,
             69990,
-            69990,
+            64990,
             64990,
             64990
           ]
@@ -12729,7 +12880,7 @@
             68990,
             68990,
             68990,
-            68990,
+            64990,
             64990,
             64990
           ]
@@ -12755,7 +12906,7 @@
             49990,
             49990,
             49990,
-            49990,
+            47990,
             47990,
             47990
           ]
@@ -12781,7 +12932,7 @@
             48990,
             48990,
             48990,
-            48990,
+            46990,
             46990,
             46990
           ]
@@ -14965,7 +15116,7 @@
             26990,
             26990,
             26990,
-            26990,
+            26490,
             26490,
             26490
           ]
@@ -22257,7 +22408,7 @@
           "category": "keyboard",
           "price": 5990,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-yooso-z686-price-in-pakistan-pakbyte_1.webp?v=1778858169",
           "url": "https://www.pakbyte.pk/products/e-yooso-z686-tri-mode-wireless-bt-2-4g-usb-type-c-wired-mechanical-keyboard-white-blue-switch",
@@ -22401,7 +22552,7 @@
             104990,
             104990,
             104990,
-            104990,
+            98990,
             98990,
             98990
           ]
@@ -22453,7 +22604,7 @@
             91990,
             91990,
             91990,
-            91990,
+            87990,
             87990,
             87990
           ]
@@ -23425,8 +23576,8 @@
           "name": "Thermalright Levita Vision 360 ARGB CPU AIO Cooler - White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 71990,
-          "oldPrice": null,
+          "price": 62990,
+          "oldPrice": 71990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-levita-vision-360-argb-white-price-in-pakistan-pakbyte_1.webp?v=1777879260",
@@ -23443,7 +23594,7 @@
             71990,
             71990,
             71990,
-            71990
+            62990
           ]
         },
         {
@@ -23451,8 +23602,8 @@
           "name": "Thermalright Levita Vision 360 ARGB CPU AIO Cooler -  Black",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 68990,
-          "oldPrice": null,
+          "price": 62990,
+          "oldPrice": 68990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-levita-vision-360-argb-liquid-cooler-bk-price-in-pakistan-pakbyte_1.webp?v=1777879009",
@@ -23469,7 +23620,7 @@
             68990,
             68990,
             68990,
-            68990
+            62990
           ]
         },
         {
@@ -32317,8 +32468,8 @@
           "name": "Thermalright Trofeo Vision LCD AIO Display 9.16” PC Monitor - White",
           "brand": "Thermalright",
           "category": "monitor",
-          "price": 19490,
-          "oldPrice": null,
+          "price": 13990,
+          "oldPrice": 19490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-Trofeo-Vision-LCD-price-in-pakistan-pakbyte_1.jpg?v=1771997108",
@@ -32335,7 +32486,7 @@
             19490,
             19490,
             19490,
-            19490
+            13990
           ]
         },
         {
@@ -32343,8 +32494,8 @@
           "name": "Thermalright Trofeo Vision LCD AIO Display 9.16” PC Monitor - Black",
           "brand": "Thermalright",
           "category": "monitor",
-          "price": 18490,
-          "oldPrice": null,
+          "price": 13990,
+          "oldPrice": 18490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-trofeo-vision-lcd-price-in-pakistan-pakbyte_9.webp?v=1771996644",
@@ -32361,7 +32512,7 @@
             18490,
             18490,
             18490,
-            18490
+            13990
           ]
         },
         {
@@ -32473,9 +32624,9 @@
           "name": "Thermalright Peerless Vision 360 UB ARGB CPU Liquid Cooler - White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 35499,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 34490,
+          "oldPrice": 35499,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-peerless-vision-360-ub-lcd-argb-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.jpg?v=1771947208",
           "url": "https://www.pakbyte.pk/products/thermalright-peerless-vision-360-ub-argb-cpu-liquid-cooler-white",
@@ -32491,7 +32642,7 @@
             35499,
             35499,
             35499,
-            35499
+            34490
           ]
         },
         {
@@ -32499,8 +32650,8 @@
           "name": "Thermalright Peerless Vision 360 UB ARGB CPU Liquid Cooler - Black",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 35499,
-          "oldPrice": null,
+          "price": 34490,
+          "oldPrice": 35499,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-peerless-vision-360-ub-argb-black-price-in-pakistan-pakbyte_4.webp?v=1771946941",
@@ -32517,7 +32668,7 @@
             35499,
             35499,
             35499,
-            35499
+            34490
           ]
         },
         {
@@ -32525,8 +32676,8 @@
           "name": "Thermalright Peerless Vision 360 ARGB 3.95\" LCD Square Screen CPU Liquid Cooler - White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 32490,
-          "oldPrice": null,
+          "price": 31490,
+          "oldPrice": 32490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-Peerless-Vision-360-ARGB-CPU-Liquid-Cooler-price-in-pakistan-pakbyte_1.jpg?v=1771946438",
@@ -32543,7 +32694,7 @@
             32490,
             32490,
             32490,
-            32490
+            31490
           ]
         },
         {
@@ -32551,8 +32702,8 @@
           "name": "Thermalright Peerless Vision 360 ARGB 3.95\" LCD Square Screen CPU Liquid Cooler - Black",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 31990,
-          "oldPrice": null,
+          "price": 31490,
+          "oldPrice": 31990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-peerless-vision-360-argb-black-price-in-pakistan-pakbyte_1.webp?v=1771946162",
@@ -32569,7 +32720,7 @@
             31990,
             31990,
             31990,
-            31990
+            31490
           ]
         },
         {
@@ -38075,7 +38226,7 @@
             87799,
             87799,
             87799,
-            87799,
+            124990,
             124990,
             124990,
             124990,
@@ -46086,7 +46237,7 @@
             27790,
             27790,
             27790,
-            27790,
+            24790,
             24790,
             24790,
             24790
@@ -46112,7 +46263,7 @@
             25790,
             25790,
             25790,
-            25790,
+            20790,
             20790,
             20790,
             20790
@@ -46138,7 +46289,7 @@
             27790,
             27790,
             27790,
-            27790,
+            24790,
             24790,
             24790,
             24790
@@ -46164,7 +46315,7 @@
             25790,
             25790,
             25790,
-            25790,
+            20790,
             20790,
             20790,
             20790
@@ -46294,7 +46445,7 @@
             39790,
             39790,
             39790,
-            39790,
+            36990,
             36990,
             36990,
             36990
@@ -46398,7 +46549,7 @@
             22790,
             22790,
             22790,
-            22790,
+            20290,
             20290,
             20290,
             20290
@@ -55655,7 +55806,7 @@
             98490,
             98490,
             98490,
-            98490,
+            84990,
             84990,
             84990
           ]
@@ -56821,7 +56972,7 @@
             209999,
             209999,
             209999,
-            209999,
+            272990,
             272990,
             272990,
             272990,
@@ -58031,9 +58182,9 @@
           "name": "Thermalright Peerless Assassin 120 Digital ARGB CPU Air Cooler - White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 16990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 16490,
+          "oldPrice": 16990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-peerless-assassin-120-digital-argb-white-price-in-pakistna-pakbyte_1.webp?v=1759248882",
           "url": "https://www.pakbyte.pk/products/thermalright-peerless-assassin-120-digital-argb-white-cpu-air-cooler-white",
@@ -58049,7 +58200,7 @@
             16990,
             16990,
             16990,
-            16990
+            16490
           ]
         },
         {
@@ -58057,9 +58208,9 @@
           "name": "Thermalright Peerless Assassin 120 Digital ARGB CPU Air Cooler - Black",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 15499,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 16490,
+          "oldPrice": 15499,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-peerless-assassin-120-digital-argb-black-price-in-pakistan-pakbyte_1.webp?v=1759248760",
           "url": "https://www.pakbyte.pk/products/thermalright-peerless-assassin-120-digital-argb-cpu-air-cooler-black",
@@ -58075,7 +58226,7 @@
             15499,
             15499,
             15499,
-            15499
+            16490
           ]
         },
         {
@@ -58183,29 +58334,18 @@
           ]
         },
         {
-          "id": "pakbyte_322d7b5d",
-          "name": "Thermalright Trofeo Vision 360 ARGB White AIO CPU Liquid Cooler - White",
+          "id": "pakbyte_508d9822",
+          "name": "Thermalright Trofeo Vision 360 ARGB AIO CPU Liquid Cooler - White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 45990,
+          "price": 41990,
           "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-trofeo-vision-360-argb-white-price-in-pakistan-pakbyte_1.webp?v=1759244952",
           "url": "https://www.pakbyte.pk/products/thermalright-trofeo-vision-360-argb-white-aio-cpu-liquid-cooler-white",
           "history": [
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990,
-            45990
+            41990
           ]
         },
         {
@@ -62697,7 +62837,7 @@
             59790,
             59790,
             59790,
-            59790,
+            53990,
             53990,
             53990,
             53990,
@@ -63039,7 +63179,7 @@
             28990,
             28990,
             28990,
-            28990,
+            27490,
             27490,
             27490
           ]
@@ -63169,7 +63309,7 @@
             69990,
             69990,
             69990,
-            69990,
+            68990,
             68990,
             68990
           ]
@@ -63247,7 +63387,7 @@
             83990,
             83990,
             83990,
-            83990,
+            76990,
             76990,
             76990
           ]
@@ -63273,7 +63413,7 @@
             78990,
             78990,
             78990,
-            78990,
+            76990,
             76990,
             76990
           ]
@@ -64947,8 +65087,8 @@
           "name": "Thermalright Mjolnir Vision X 360 ARGB 360mm AIO Liquid CPU Cooler, without Fans – White",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 27990,
-          "oldPrice": null,
+          "price": 24990,
+          "oldPrice": 27990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermalright-mjolnir-vision-x-360-argb-aio-cooler.webp?v=1754937277",
@@ -64965,7 +65105,7 @@
             27990,
             27990,
             27990,
-            27990
+            24990
           ]
         },
         {
@@ -68483,8 +68623,8 @@
           "name": "Thermalright Mjolnir Vision X 360 AIO CPU Liquid Cooler without fans - Black",
           "brand": "Thermalright",
           "category": "cooler",
-          "price": 27490,
-          "oldPrice": null,
+          "price": 24990,
+          "oldPrice": 27490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-Mjolnir-Vision-X-360-AIO-CPU-Liquid-Cooler-Black-Without-Fans-PakByte-Computers-26339684974659.webp?v=1753669620",
@@ -68501,7 +68641,7 @@
             27490,
             27490,
             27490,
-            27490
+            24990
           ]
         },
         {
@@ -71318,7 +71458,7 @@
           "brand": "Corsair",
           "category": "psu",
           "price": 42490,
-          "oldPrice": 38500,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Corsair-RM850x-Fully-Modular-Power-Supply-PakByte-Computers-26288447815747.jpg?v=1753670404",
@@ -71334,7 +71474,7 @@
             38500,
             38500,
             38500,
-            38500,
+            42490,
             42490
           ]
         },
@@ -73113,7 +73253,7 @@
           "category": "monitor",
           "price": 15290,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AndaSeat-Stealth-II-Duo-A6D-2S-Ergonomic-Dual-Monitor-Arm-Black-PakByte-Computers-26155706777667.jpg?v=1753670764",
           "url": "https://www.pakbyte.pk/products/andaseat-stealth-ii-duo-a6d-2s-ergonomic-dual-monitor-arm-black",
@@ -83934,7 +84074,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermalright-TB-750S-750W-80-Plus-Bronze-Power-Supply-PakByte-Computers-25832005763139.jpg?v=1753672672",
           "url": "https://www.pakbyte.pk/products/thermalright-tb-750s-750w-80-plus-bronze-power-supply",
           "history": [
-            14890,
+            15990,
             15990,
             15990,
             15990,
@@ -99334,7 +99474,7 @@
             29990,
             29990,
             29990,
-            29990,
+            31999,
             31999,
             31999,
             31999
@@ -100995,7 +101135,7 @@
             17500,
             17500,
             17500,
-            17500,
+            17990,
             17990,
             17990,
             17990,
@@ -106429,7 +106569,7 @@
             4990,
             4990,
             4990,
-            4990,
+            4490,
             4490,
             4490,
             4490,
@@ -106537,7 +106677,7 @@
             20990,
             20990,
             20990,
-            20990,
+            18490,
             18490,
             18490
           ]
@@ -123879,7 +124019,7 @@
             74300,
             74300,
             74300,
-            74300,
+            63990,
             63990,
             63990
           ]
@@ -147826,7 +147966,7 @@
             7149,
             7149,
             7149,
-            7149,
+            7299,
             7299,
             7299,
             7299,
@@ -158134,6 +158274,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_amd_rzyen_5_3400g.jpg",
           "url": "https://rbtechngames.com/product/amd-ryzen-5-3400g-am4-processor-with-radeon-rx-vega-11-graphics-tray",
           "history": [
+            26999,
             26999
           ]
         },
@@ -158149,6 +158290,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_zotac_rtx_4090_oem.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4090-24gb-graphics-card-oem-edition-refurb",
           "history": [
+            829999,
             829999
           ]
         },
@@ -158164,6 +158306,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_zotac_rtx_4080_super_trinity_oc_white.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-super-trinity-oc-16gb-graphics-card-white-edition-refurb",
           "history": [
+            324999,
             324999,
             324999
           ]
@@ -158181,6 +158324,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-ti-8gb-twin-edge-oc-graphics-card-white-edition-refurb",
           "history": [
             124999,
+            124999,
             124999
           ]
         },
@@ -158196,6 +158340,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2022/10/zotac_4090trinity.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4090-trinity-oc-24gb-graphics-card-refurb",
           "history": [
+            849999,
             849999,
             849999
           ]
@@ -158213,6 +158358,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-super-trinity-16gb-graphics-card-black-edition-refurb",
           "history": [
             324999,
+            324999,
             324999
           ]
         },
@@ -158228,6 +158374,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2022/12/zotac_trinity_4080-1.png",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4080-16gb-amp-extreme-airo-refurb",
           "history": [
+            299999,
             299999,
             299999
           ]
@@ -158245,6 +158392,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-trinity-oc-12gb-graphics-card-refurb",
           "history": [
             204999,
+            204999,
             204999
           ]
         },
@@ -158260,6 +158408,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2023/03/rbtech_zotac_rtx4070ti_1.webp",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-trinity-12gb-graphics-card-refurb",
           "history": [
+            199999,
             199999,
             199999
           ]
@@ -158277,6 +158426,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-trinity-16gb-black-edition-refurb",
           "history": [
             229999,
+            229999,
             229999
           ]
         },
@@ -158292,6 +158442,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/09/rbtech_zotac_rtx_4070_ti_super_solid.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-solid-16gb-graphics-card-refurb",
           "history": [
+            229999,
             229999,
             229999
           ]
@@ -158309,6 +158460,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-super-trinity-oc-16gb-graphics-card-white-edition-refurb",
           "history": [
             229999,
+            229999,
             229999
           ]
         },
@@ -158325,6 +158477,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-ti-amp-16gb-graphics-card-refurb",
           "history": [
             169999,
+            169999,
             169999
           ]
         },
@@ -158333,15 +158486,16 @@
           "name": "ZOTAC GAMING GeForce RTX 4070 Twin Edge OC 12GB &#8211; REFURB",
           "brand": "Zotac",
           "category": "gpu",
-          "price": 154999,
-          "oldPrice": null,
+          "price": 159999,
+          "oldPrice": 154999,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2023/04/zotac_rtx_4070_1.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-twin-edge-oc-12gb-refurb",
           "history": [
             154999,
-            154999
+            154999,
+            159999
           ]
         },
         {
@@ -158356,6 +158510,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/02/rbtech_apacer_nox_rgb_ddr5_black-scaled.png",
           "url": "https://rbtechngames.com/product/apacer-nox-rgb-32gb-2x16gb-6000mhz-cl38-ddr5-ram-black-white",
           "history": [
+            152499,
             152499,
             152499,
             152499
@@ -160457,7 +160612,7 @@
             434999,
             434999,
             434999,
-            434999,
+            409999,
             409999,
             409999,
             409999,
@@ -160899,7 +161054,7 @@
             439999,
             439999,
             439999,
-            439999,
+            404999,
             404999,
             404999,
             404999,
@@ -162256,7 +162411,7 @@
             114999,
             114999,
             114999,
-            114999,
+            124999,
             124999,
             124999
           ]
@@ -164796,6 +164951,7 @@
           "url": "https://rbtechngames.com/product/zotac-gaming-twin-edge-geforce-rtx-4060-ti-16gb-refurb",
           "history": [
             159999,
+            159999,
             159999
           ]
         },
@@ -164811,6 +164967,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_zotac_twinedge_rtx_4060.jpg",
           "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4060-8gb-twin-edge-refurb",
           "history": [
+            104999,
             104999,
             104999
           ]
@@ -165908,32 +166065,6 @@
           ]
         },
         {
-          "id": "rbtechgames_b882965f",
-          "name": "Zotac Gaming GeForce RTX 5060 Ti AMP 16GB Graphics Card",
-          "brand": "Zotac",
-          "category": "gpu",
-          "price": 264999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2025/06/rbtech_zotac_rtx_5060_ti_amp_16gb.jpg",
-          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-5060-ti-amp-16gb-graphics-card",
-          "history": [
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999,
-            264999
-          ]
-        },
-        {
           "id": "rbtechgames_00fa6dc1",
           "name": "Asus Prime GeForce RTX 5070 12GB OC Graphics Card",
           "brand": "ASUS",
@@ -166288,7 +166419,7 @@
             67499,
             67499,
             67499,
-            67499,
+            64999,
             64999,
             64999,
             64999,
@@ -167636,6 +167767,7 @@
           "url": "https://rbtechngames.com/product/amd-ryzen-7-5700x3d-tray-processor",
           "history": [
             94999,
+            94999,
             94999
           ]
         },
@@ -167864,7 +167996,7 @@
             97999,
             97999,
             97999,
-            97999,
+            109999,
             109999,
             109999,
             109999,
@@ -168046,7 +168178,7 @@
             67499,
             67499,
             67499,
-            67499,
+            61499,
             61499,
             61499,
             61499,
@@ -168703,32 +168835,6 @@
             33499,
             33499,
             33499
-          ]
-        },
-        {
-          "id": "rbtechgames_ec89fae0",
-          "name": "HP Omen Sequencer Mechanical Optical Gaming Keyboard",
-          "brand": "HP",
-          "category": "keyboard",
-          "price": 8499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2021/02/hp_omen_sequencer.jpg",
-          "url": "https://rbtechngames.com/product/hp-omen-sequencer-mechanical-optical-gaming-keyboard-2",
-          "history": [
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499,
-            8499
           ]
         },
         {
