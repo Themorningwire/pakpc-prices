@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:56:55.332400+00:00",
+  "lastUpdated": "2026-12-28T15:40:43.922613+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -12287,7 +12287,7 @@
           "category": "keyboard",
           "price": 14950,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/attack-shark-r68-he-price-in-pakistan-pakbyte_1_95cd5207-7057-4ac4-b6d3-74a7174228f4.webp?v=1793111473",
           "url": "https://www.pakbyte.pk/products/attack-shark-r68-he-carbon-fiber-8000hz-rapid-trigger-keyboard-black",
@@ -12604,7 +12604,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-he-hall-effect-gaming-keyboard-black-grey-dragon-king-price-in-pakistan-pakbyte-1.jpg?v=1797851478",
           "url": "https://www.pakbyte.pk/products/aula-f75-he-hall-effect-tri-mode-gaming-keyboard-black-grey-dragon-king-magnetic-switches",
           "history": [
-            13450,
+            13950,
             13950,
             13950,
             13950,
@@ -24611,7 +24611,7 @@
           "category": "mouse",
           "price": 3790,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/eweadn-e7-price-in-pakistan-pakbyte.webp?v=1781760312",
           "url": "https://www.pakbyte.pk/products/eweadn-e7-tri-mode-wireless-gaming-mouse-white",
@@ -35583,7 +35583,7 @@
           "category": "keyboard",
           "price": 11750,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/epomaker-aula-f75-gaming-keyboard-black-price-in-pakistan-pakbyte_2.jpg?v=1755315243",
           "url": "https://www.pakbyte.pk/products/aula-f75-gasket-75-wireless-hot-swappable-gaming-keyboard-black-reaper-switches",
@@ -43461,7 +43461,7 @@
           "category": "gpu",
           "price": 410990,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-rog-strix-rtx-5070-ti-oc-price-in-pakistan-pakbyte_2.webp?v=1767243871",
           "url": "https://www.pakbyte.pk/products/asus-rog-strix-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-graphics-card",
@@ -76923,7 +76923,7 @@
           "category": "monitor",
           "price": 12490,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AndaSeat-Stealth-Pro-II-RGB-Ergonomic-Single-Monitor-Arm-Black-PakByte-Computers-26155593662531.jpg?v=1753670788",
           "url": "https://www.pakbyte.pk/products/andaseat-stealth-pro-ii-rgb-ergonomic-single-monitor-arm-black",
@@ -92237,7 +92237,7 @@
           "category": "psu",
           "price": 2199,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Ugreen-4-Port-USB-3-0-Hub-5Gbps-High-Speed-Data-Transmission-with-USB-C-Power-Supply-for-PC-Laptop-Flash-Drive-Mobile-HDD-Windows-PakByte-Computers-25763831611459.jpg?v=1753673662",
           "url": "https://www.pakbyte.pk/products/ugreen-4-port-usb-3-0-hub-5gbps-high-speed-data-transmission-with-usb-c-power-supply-for-pc-laptop-flash-drive-mobile-hdd-windows",
@@ -107770,7 +107770,7 @@
             88999,
             88999,
             88999,
-            88999,
+            99999,
             99999,
             99999,
             99999,
@@ -161792,26 +161792,8 @@
             229999,
             229999,
             229999,
+            229999,
             229999
-          ]
-        },
-        {
-          "id": "rbtechgames_f792015d",
-          "name": "HP Envy 16 (H1023DX), Intel Core i9 13th Gen, 16GB RAM, 1TB SSD, RTX 4060, 16&#8243; QHD+ ",
-          "brand": "Intel",
-          "category": "gpu",
-          "price": 334999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_hp_envy_16_rtx_4060.jpg",
-          "url": "https://rbtechngames.com/product/hp-envy-16-h1023dx-intel-core-i9-13th-gen-16gb-ram-1tb-ssd-rtx-4060-16-qhd-120hz-ips-touch-display-natural-silver-used",
-          "history": [
-            334999,
-            334999,
-            334999,
-            334999,
-            334999
           ]
         },
         {
@@ -161826,6 +161808,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_rog_strix_g16_2023_eclipse_grey_1.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2024-g614jvr-intel-core-i9-14th-gen-16gb-ram-1tb-ssd-rtx-4060-16-qhd-240hz-ips-display-volt-green-used",
           "history": [
+            354999,
             354999,
             354999,
             354999,
@@ -161849,6 +161832,7 @@
             339999,
             339999,
             339999,
+            339999,
             339999
           ]
         },
@@ -161864,6 +161848,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/Screenshot-2026-12-26-230543.png",
           "url": "https://rbtechngames.com/product/hp-omen-16-am0305tx-intel-core-i7-14th-gen-16gb-ram-512gb-ssd-rtx-5070-16-qhd-240hz-ips-display-league-of-legends-limited-edition-new",
           "history": [
+            534999,
             534999,
             534999,
             534999,
@@ -161887,6 +161872,7 @@
             439999,
             439999,
             439999,
+            439999,
             439999
           ]
         },
@@ -161906,6 +161892,7 @@
             134999,
             134999,
             134999,
+            134999,
             134999
           ]
         },
@@ -161921,6 +161908,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_dual_rx_9060_xt_white.webp",
           "url": "https://rbtechngames.com/product/asus-dual-radeon-rx-9060-xt-16gb-graphics-card-white-edition",
           "history": [
+            199999,
             199999,
             199999,
             199999,
@@ -161956,6 +161944,7 @@
             294999,
             294999,
             294999,
+            294999,
             294999
           ]
         },
@@ -161971,7 +161960,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asrock_amd_radeon_rx_9060_xt_16gb_challenger_oc.png",
           "url": "https://rbtechngames.com/product/asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-graphics-card",
           "history": [
-            194999,
+            189999,
             189999,
             189999,
             189999,
@@ -165200,7 +165189,7 @@
             109999,
             109999,
             109999,
-            109999,
+            114999,
             114999,
             114999,
             114999,
@@ -165604,8 +165593,8 @@
           "name": "WD Blue SN5100 NVMe M.2 Gen 4 SSD &#8211; 500GB/1TB/2TB/4TB",
           "brand": "WD",
           "category": "storage",
-          "price": 42999,
-          "oldPrice": null,
+          "price": 39999,
+          "oldPrice": 42999,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_wd_blue_sn5100_4tb.webp",
@@ -165622,7 +165611,7 @@
             42999,
             42999,
             42999,
-            42999
+            39999
           ]
         },
         {
@@ -169875,7 +169864,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/05/rbtech_msi_rtx_5070_ti_ventus_3x_oc_16gb.png",
           "url": "https://rbtechngames.com/product/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-graphics-card",
           "history": [
-            444999,
+            464999,
             464999,
             464999,
             464999,
