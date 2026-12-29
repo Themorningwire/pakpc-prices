@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:40:43.922613+00:00",
+  "lastUpdated": "2026-12-29T01:30:26.730690+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -107769,7 +107769,7 @@
             88999,
             88999,
             88999,
-            88999,
+            99999,
             99999,
             99999,
             99999,
@@ -161777,6 +161777,21 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_4c33c3e9",
+          "name": "Gigabyte X870E Aorus Elite WIFI7 ATX AM5 DDR5 Gaming Motherboard &#8211; OPEN BOX",
+          "brand": "Gigabyte",
+          "category": "ram",
+          "price": 84999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_gigabyte_x870e_aorus_elite_wifi7.webp",
+          "url": "https://rbtechngames.com/product/gigabyte-x870e-aorus-elite-wifi7-atx-am5-ddr5-gaming-motherboard-open-box",
+          "history": [
+            84999
+          ]
+        },
+        {
           "id": "rbtechgames_c470e204",
           "name": "MSI Stealth 15M (A11UEK-089CA), Intel Core i7 11th Gen, 16GB RAM, 1TB SSD, RTX 3060, 15.6&",
           "brand": "MSI",
@@ -161788,6 +161803,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_msi_stealth_15m_a11uek_carbon_gray.webp",
           "url": "https://rbtechngames.com/product/msi-stealth-15m-a11uek-089ca-intel-core-i7-11th-gen-16gb-ram-1tb-ssd-rtx-3060-15-6-fhd-144hz-ips-display-carbon-gray-used",
           "history": [
+            229999,
             229999,
             229999,
             229999,
@@ -161813,6 +161829,7 @@
             354999,
             354999,
             354999,
+            354999,
             354999
           ]
         },
@@ -161828,6 +161845,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_rog_strix_g16_2023_eclipse_grey_1.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2023-g614jv-as73-intel-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-4060-16-fhd-165hz-ips-display-eclipse-gray-used",
           "history": [
+            339999,
             339999,
             339999,
             339999,
@@ -161853,6 +161871,7 @@
             534999,
             534999,
             534999,
+            534999,
             534999
           ]
         },
@@ -161873,6 +161892,7 @@
             439999,
             439999,
             439999,
+            439999,
             439999
           ]
         },
@@ -161888,6 +161908,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/04/rbtech_asus_rog_strix_rtx_4060.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-geforce-rtx-4060-oc-edition-8gb-gddr6-graphics-card-used",
           "history": [
+            134999,
             134999,
             134999,
             134999,
@@ -163116,32 +163137,6 @@
             19999,
             19999,
             19999
-          ]
-        },
-        {
-          "id": "rbtechgames_278ab64b",
-          "name": "ATK Blazing Sky X1 V2 Ultimate 2.0+ Esports Wireless Gaming Mouse &#8211; Black/White/Meta",
-          "brand": "ATK",
-          "category": "mouse",
-          "price": 18999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/01/rbtech_atk_blazing_sky_x1_v2_series_metallic_red.webp",
-          "url": "https://rbtechngames.com/product/atk-blazing-sky-x1-v2-ultimate-2-0-esports-wireless-gaming-mouse-black-white-metallic-red-metallic-silver-2",
-          "history": [
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999,
-            18999
           ]
         },
         {
@@ -165188,7 +165183,7 @@
             109999,
             109999,
             109999,
-            109999,
+            114999,
             114999,
             114999,
             114999,
@@ -165594,7 +165589,7 @@
           "brand": "WD",
           "category": "storage",
           "price": 39999,
-          "oldPrice": 42999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/09/rbtech_wd_blue_sn5100_4tb.webp",
@@ -165610,7 +165605,7 @@
             42999,
             42999,
             42999,
-            42999,
+            39999,
             39999
           ]
         },
@@ -172450,6 +172445,32 @@
             20499,
             20499,
             20499
+          ]
+        },
+        {
+          "id": "rbtechgames_1d3a580b",
+          "name": "LEXAR 8GB (1X8) DDR4 3200MHz Desktop Memory Kit",
+          "brand": "LEXAR",
+          "category": "ram",
+          "price": 15499,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2021/07/lexar.png",
+          "url": "https://rbtechngames.com/product/lexar-8gb-1x8-ddr4-3200mhz-desktop-memory-kit",
+          "history": [
+            17499,
+            17499,
+            17499,
+            15499,
+            15499,
+            15499,
+            15499,
+            15499,
+            15499,
+            15499,
+            15499,
+            15499
           ]
         },
         {
