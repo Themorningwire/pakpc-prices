@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:36:52.047448+00:00",
+  "lastUpdated": "2026-12-29T23:08:40.867772+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,126 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_26976dbb",
+          "name": "Astro AGC-U31A ATX Gaming PC Case with 4 ARGB Fans",
+          "brand": "Astro",
+          "category": "cooler",
+          "price": 14750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/astro-agc-u31a-atx-gaming-pc-case-price-in-pakistan-pakbyte-1.png?v=1798558336",
+          "url": "https://www.pakbyte.pk/products/astro-agc-u31a-atx-gaming-pc-case",
+          "history": [
+            14750
+          ]
+        },
+        {
+          "id": "pakbyte_ab23d227",
+          "name": "Astro AGC-L17M Micro-ATX Gaming PC Case with 3 ARGB Fans",
+          "brand": "Astro",
+          "category": "cooler",
+          "price": 12750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/astro-agc-l17m-micro-atx-gaming-pc-case-price-in-pakistan-pakbyte-1.png?v=1798558335",
+          "url": "https://www.pakbyte.pk/products/astro-agc-l17m-micro-atx-gaming-pc-case",
+          "history": [
+            12750
+          ]
+        },
+        {
+          "id": "pakbyte_5cc325f9",
+          "name": "Cooler Master EliteLiquid 240 ARGB AIO Liquid CPU Cooler - White",
+          "brand": "Cooler Master",
+          "category": "cooler",
+          "price": 12749,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558333",
+          "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white",
+          "history": [
+            12749
+          ]
+        },
+        {
+          "id": "pakbyte_255fc6f1",
+          "name": "Cooler Master EliteLiquid 240 ARGB AIO Liquid CPU Cooler - Black",
+          "brand": "Cooler Master",
+          "category": "cooler",
+          "price": 11749,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-black-price-in-pakistan-pakbyte-1.png?v=1798558332",
+          "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-black",
+          "history": [
+            11749
+          ]
+        },
+        {
+          "id": "pakbyte_ba115a10",
+          "name": "Cooler Master EliteLiquid 360 ARGB AIO Liquid CPU Cooler - White",
+          "brand": "Cooler Master",
+          "category": "cooler",
+          "price": 16749,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558274",
+          "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white",
+          "history": [
+            16749
+          ]
+        },
+        {
+          "id": "pakbyte_b58b2ca2",
+          "name": "Aiwa GF278-HD-PRO 27-inch IPS FHD 240Hz Gaming Monitor with RGB Ring Light",
+          "brand": "Aiwa",
+          "category": "monitor",
+          "price": 43750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aiwa-gf278-hd-pro-27-inch-ips-240hz-gaming-monitor-price-in-pakistan-pakbyte-1.jpg?v=1798558274",
+          "url": "https://www.pakbyte.pk/products/aiwa-gf278-hd-pro-27-inch-ips-240hz-gaming-monitor",
+          "history": [
+            43750
+          ]
+        },
+        {
+          "id": "pakbyte_f1ec17f2",
+          "name": "Koorui E2712K 27-inch VA FHD 144Hz Monitor",
+          "brand": "Koorui",
+          "category": "monitor",
+          "price": 34749,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-e2712k-27-inch-va-144hz-monitor-price-in-pakistan-pakbyte-1.jpg?v=1798558271",
+          "url": "https://www.pakbyte.pk/products/koorui-e2712k-27-inch-va-144hz-monitor",
+          "history": [
+            34749
+          ]
+        },
+        {
+          "id": "pakbyte_c1360bd7",
+          "name": "Koorui 24E4 24-inch VA FHD 165Hz Gaming Monitor",
+          "brand": "Koorui",
+          "category": "monitor",
+          "price": 30750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-24e4-24-inch-va-165hz-gaming-monitor-price-in-pakistan-pakbyte-1.jpg?v=1798558224",
+          "url": "https://www.pakbyte.pk/products/koorui-24e4-24-inch-va-165hz-gaming-monitor",
+          "history": [
+            30750
+          ]
+        },
         {
           "id": "pakbyte_916c3bc4",
           "name": "Antec Vortex View 360 ARGB AIO Liquid CPU Cooler with 5-inch Display",
@@ -20,6 +140,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-view-360-aio-liquid-cooler-price-in-pakistan-pakbyte-1.jpg?v=1798554830",
           "url": "https://www.pakbyte.pk/products/antec-vortex-view-360-argb-aio-liquid-cpu-cooler-with-5-inch-display",
           "history": [
+            39950,
             39950
           ]
         },
@@ -35,6 +156,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f600-argb-air-cooler-white-price-in-pakistan-pakbyte-1.jpg?v=1798554829",
           "url": "https://www.pakbyte.pk/products/antec-f600-argb-cpu-air-cooler-white",
           "history": [
+            8950,
             8950
           ]
         },
@@ -50,6 +172,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-z890-gaming-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554828",
           "url": "https://www.pakbyte.pk/products/msi-z890-gaming-wifi-6e-ddr5-intel-lga-1851-atx-motherboard",
           "history": [
+            87500,
             87500
           ]
         },
@@ -65,6 +188,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-z890-p-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554781",
           "url": "https://www.pakbyte.pk/products/msi-pro-z890-p-wifi-6e-ddr5-intel-lga-1851-atx-motherboard",
           "history": [
+            87450,
             87450
           ]
         },
@@ -80,6 +204,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-z790-a-wifi-ii-price-in-pakistan-pakbyte-1.webp?v=1798554779",
           "url": "https://www.pakbyte.pk/products/msi-pro-z790-a-wifi-ii-ddr5-intel-lga-1700-atx-motherboard",
           "history": [
+            84950,
             84950
           ]
         },
@@ -95,6 +220,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b760-gaming-plus-wifi-ddr4-price-in-pakistan-pakbyte-1.webp?v=1798554778",
           "url": "https://www.pakbyte.pk/products/msi-b760-gaming-plus-wifi-ddr4-intel-lga-1700-atx-motherboard",
           "history": [
+            58450,
             58450
           ]
         },
@@ -110,6 +236,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b760m-gaming-plus-wifi-ddr4-price-in-pakistan-pakbyte-1.webp?v=1798554730",
           "url": "https://www.pakbyte.pk/products/msi-b760m-gaming-plus-wifi-ddr4-intel-lga-1700-micro-atx-motherboard",
           "history": [
+            55450,
             55450
           ]
         },
@@ -125,6 +252,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-h610m-s-ddr4-ii-price-in-pakistan-pakbyte-1.webp?v=1798554729",
           "url": "https://www.pakbyte.pk/products/msi-pro-h610m-s-ddr4-ii-intel-lga-1700-micro-atx-motherboard",
           "history": [
+            25450,
             25450
           ]
         },
@@ -140,6 +268,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-plus-max-wifi-white-price-in-pakistan-pakbyte-1.webp?v=1798554728",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-plus-max-wifi-ddr5-amd-am5-atx-motherboard-white",
           "history": [
+            114950,
             114950
           ]
         },
@@ -155,6 +284,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-b850-tomahawk-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554727",
           "url": "https://www.pakbyte.pk/products/msi-mag-b850-tomahawk-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            94850,
             94850
           ]
         },
@@ -170,6 +300,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b850-s-evo-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554669",
           "url": "https://www.pakbyte.pk/products/msi-pro-b850-s-evo-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            64850,
             64850
           ]
         },
@@ -185,6 +316,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550-gaming-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554668",
           "url": "https://www.pakbyte.pk/products/msi-b550-gaming-wifi-6e-ddr4-amd-am4-atx-motherboard",
           "history": [
+            48950,
             48950
           ]
         },
@@ -200,6 +332,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550-gaming-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554667",
           "url": "https://www.pakbyte.pk/products/msi-b550-gaming-ddr4-amd-am4-atx-motherboard",
           "history": [
+            45950,
             45950
           ]
         },
@@ -215,6 +348,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550m-gaming-plus-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554666",
           "url": "https://www.pakbyte.pk/products/msi-b550m-gaming-plus-wifi-6e-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            43450,
             43450
           ]
         },
@@ -230,6 +364,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550-s-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554617",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550-s-ddr4-amd-am4-atx-motherboard",
           "history": [
+            38949,
             38949
           ]
         },
@@ -245,6 +380,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550m-pro-vdh-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554616",
           "url": "https://www.pakbyte.pk/products/msi-b550m-pro-vdh-wifi-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            39949,
             39949
           ]
         },
@@ -260,6 +396,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550m-p-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554615",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550m-p-wifi-6e-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            37950,
             37950
           ]
         },
@@ -275,6 +412,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550m-p-am4-price-in-pakistan-pakbyte-1.webp?v=1798554614",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550m-p-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            34950,
             34950
           ]
         },
@@ -290,6 +428,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-max-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554562",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-max-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            112350,
             112350
           ]
         },
@@ -4380,8 +4519,8 @@
           "name": "Thermaltake Smart BX3 Pro SE 750W Non Modular Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 18790,
-          "oldPrice": null,
+          "price": 18249,
+          "oldPrice": 18790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-BX3-Pro-SE-Power-Supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797505336",
@@ -4398,7 +4537,7 @@
             18790,
             18790,
             18790,
-            18790
+            18249
           ]
         },
         {
@@ -4406,8 +4545,8 @@
           "name": "Thermaltake Smart BM3 650W 80 Plus Bronze ATX 3.1 & PCIE 5 Ready Semi-Modular Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 16290,
-          "oldPrice": null,
+          "price": 15850,
+          "oldPrice": 16290,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-smart-bm3-650w-price-in-pakistan-pakbyte_1.webp?v=1797504991",
@@ -4424,7 +4563,7 @@
             16290,
             16290,
             16290,
-            16290
+            15850
           ]
         },
         {
@@ -4432,8 +4571,8 @@
           "name": "Thermaltake LB360-S ARGB Sync 360mm AIO Liquid Cooler with Pump LCD - White",
           "brand": "Thermaltake",
           "category": "cooler",
-          "price": 20790,
-          "oldPrice": null,
+          "price": 20249,
+          "oldPrice": 20790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-lb360-s-argb-sync-360mm-aio-liquid-cpu-cooler-Price-in-pakistan-pakbyte_1.webp?v=1797504048",
@@ -4450,7 +4589,7 @@
             20790,
             20790,
             20790,
-            20790
+            20249
           ]
         },
         {
@@ -4458,8 +4597,8 @@
           "name": "Thermaltake LB360-S ARGB Sync 360mm AIO Liquid Cooler with Pump LCD - Black",
           "brand": "Thermaltake",
           "category": "cooler",
-          "price": 20790,
-          "oldPrice": null,
+          "price": 20249,
+          "oldPrice": 20790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-360mm-aio-liquid-cooler-price-in-pakistan-pakbyte_1.webp?v=1797503608",
@@ -4476,7 +4615,7 @@
             20790,
             20790,
             20790,
-            20790
+            20249
           ]
         },
         {
@@ -4484,8 +4623,8 @@
           "name": "Thermaltake Vision 330 CR ARGB Mid Tower Case - Black",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 21290,
-          "oldPrice": null,
+          "price": 21249,
+          "oldPrice": 21290,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-mid-tower-case-black-price-in-pakbyte-pakbyte_1.webp?v=1797501826",
@@ -4502,7 +4641,7 @@
             21290,
             21290,
             21290,
-            21290
+            21249
           ]
         },
         {
@@ -4510,8 +4649,8 @@
           "name": "Thermaltake Vision 330 CR ARGB Mid Tower Case - Snow",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 21290,
-          "oldPrice": null,
+          "price": 21249,
+          "oldPrice": 21290,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-vision-330-cr-argb-case-price-in-pakistan-pakbyte_1.webp?v=1797501662",
@@ -4528,7 +4667,7 @@
             21290,
             21290,
             21290,
-            21290
+            21249
           ]
         },
         {
@@ -4615,7 +4754,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 18950,
-          "oldPrice": 18990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-luna-360-argb-aio-liquid-cpu-cooler-price-in-pakistan-pakbyte_1.webp?v=1797417210",
@@ -4631,7 +4770,7 @@
             18990,
             18990,
             18990,
-            18990,
+            18950,
             18950
           ]
         },
@@ -4667,7 +4806,7 @@
           "brand": "Antec",
           "category": "monitor",
           "price": 12950,
-          "oldPrice": 12990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f620-digital-pro-high-performance-cpu-air-cooler-price-in-pakistan-pakbyte_5.webp?v=1797414942",
@@ -4683,7 +4822,7 @@
             12990,
             12990,
             12990,
-            12990,
+            12950,
             12950
           ]
         },
@@ -4693,7 +4832,7 @@
           "brand": "Antec",
           "category": "monitor",
           "price": 12450,
-          "oldPrice": 12490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f620-digital-pro-high-performance-cpu-air-cooler-price-in-Pakistan-Pakbyte_1.webp?v=1797414273",
@@ -4709,7 +4848,7 @@
             12490,
             12490,
             12490,
-            12490,
+            12450,
             12450
           ]
         },
@@ -4719,7 +4858,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 8450,
-          "oldPrice": 8490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f600-argb-cpu-air-cooler-black-price-in-pakistan-pakbyte_2.webp?v=1797413338",
@@ -4735,7 +4874,7 @@
             8490,
             8490,
             8490,
-            8490,
+            8450,
             8450
           ]
         },
@@ -4745,7 +4884,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 5950,
-          "oldPrice": 5990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f400-argb-cpu-air-cooler-white-price-in-pakistan-pakbyte1_1.webp?v=1797413049",
@@ -4761,7 +4900,7 @@
             5990,
             5990,
             5990,
-            5990,
+            5950,
             5950
           ]
         },
@@ -4771,7 +4910,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 5450,
-          "oldPrice": 5490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-f400-argb-cpu-air-cooler-black-price-in-pakistan-pakbyte_1.webp?v=1797412456",
@@ -4787,7 +4926,7 @@
             5490,
             5490,
             5490,
-            5490,
+            5450,
             5450
           ]
         },
@@ -4797,7 +4936,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 3449,
-          "oldPrice": 3690,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-a450-frgb-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797411944",
@@ -4813,7 +4952,7 @@
             3690,
             3690,
             3690,
-            3690,
+            3449,
             3449
           ]
         },
@@ -4823,7 +4962,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 2450,
-          "oldPrice": 2490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-a35-frgb-cpu-air-cooler-price-in-pakistan-pakbyte_1.webp?v=1797410875",
@@ -4839,7 +4978,7 @@
             2490,
             2490,
             2490,
-            2490,
+            2450,
             2450
           ]
         },
@@ -4849,7 +4988,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 44950,
-          "oldPrice": 44990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne1200-1200w-80-plus-platinum-atx-3_2.webp?v=1797404307",
@@ -4865,7 +5004,7 @@
             44990,
             44990,
             44990,
-            44990,
+            44950,
             44950
           ]
         },
@@ -4875,7 +5014,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 39950,
-          "oldPrice": 39990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-NE1000P-Modular-Power-supply-Price-in-Pakistan-Pakbyte_4.avif?v=1797403867",
@@ -4891,7 +5030,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950
           ]
         },
@@ -4901,7 +5040,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 34950,
-          "oldPrice": 34990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply-Price-in-Pakistan-Pakbyte_1.webp?v=1797402119",
@@ -4917,7 +5056,7 @@
             34990,
             34990,
             34990,
-            34990,
+            34950,
             34950
           ]
         },
@@ -4927,7 +5066,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 44950,
-          "oldPrice": 44990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-GSK1200-Modular-Power-Supply-Price-in-Pakistan-Pakbyte_4.avif?v=1797401052",
@@ -4943,7 +5082,7 @@
             44990,
             44990,
             44990,
-            44990,
+            44950,
             44950
           ]
         },
@@ -4953,7 +5092,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 39950,
-          "oldPrice": 39990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797354101",
@@ -4969,7 +5108,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950
           ]
         },
@@ -4979,7 +5118,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 31950,
-          "oldPrice": 31990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-GSK850W-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797352880",
@@ -4995,7 +5134,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950
           ]
         },
@@ -5005,7 +5144,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 30950,
-          "oldPrice": 30990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-gsk850-v2-850w-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797352400",
@@ -5021,7 +5160,7 @@
             30990,
             30990,
             30990,
-            30990,
+            30950,
             30950
           ]
         },
@@ -5031,7 +5170,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 26950,
-          "oldPrice": 26990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-GSK750-V2-Price-in-Pakistan-Pakbyte_1.jpg?v=1797348784",
@@ -5047,7 +5186,7 @@
             26990,
             26990,
             26990,
-            26990,
+            26950,
             26950
           ]
         },
@@ -5057,7 +5196,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 39950,
-          "oldPrice": 39990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ANtec-Mega1000-fully-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797346009",
@@ -5073,7 +5212,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950
           ]
         },
@@ -5083,7 +5222,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 31950,
-          "oldPrice": 31990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-mega-850w-gold-80-plus-gold-fully-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797344831",
@@ -5099,7 +5238,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950
           ]
         },
@@ -5109,7 +5248,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 29950,
-          "oldPrice": 29990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk1000-pro-1000w-80-plus-bronze-semi-modular-power-supply_1.webp?v=1797344340",
@@ -5125,7 +5264,7 @@
             29990,
             29990,
             29990,
-            29990,
+            29950,
             29950
           ]
         },
@@ -5135,7 +5274,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 22950,
-          "oldPrice": 22990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSK850-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797344042",
@@ -5151,7 +5290,7 @@
             22990,
             22990,
             22990,
-            22990,
+            22950,
             22950
           ]
         },
@@ -5161,7 +5300,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 18450,
-          "oldPrice": 18490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-CSKDC750w-non-modular-power-supply-price-in-pakistan-pakbyte_1.jpg?v=1797343186",
@@ -5177,7 +5316,7 @@
             18490,
             18490,
             18490,
-            18490,
+            18450,
             18450
           ]
         },
@@ -5187,7 +5326,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 19450,
-          "oldPrice": 19490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-price-in-_pakistan-pakbyte_1.webp?v=1797342583",
@@ -5203,7 +5342,7 @@
             19490,
             19490,
             19490,
-            19490,
+            19450,
             19450
           ]
         },
@@ -5213,7 +5352,7 @@
           "brand": "Antec",
           "category": "psu",
           "price": 15450,
-          "oldPrice": 15490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-csk650dc-650w-80-plus-bronze-non-modular-power-supply-price-in-pakistan-pakbyte_1.webp?v=1797341767",
@@ -5229,7 +5368,7 @@
             15490,
             15490,
             15490,
-            15490,
+            15450,
             15450
           ]
         },
@@ -5265,7 +5404,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 33950,
-          "oldPrice": 33990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Curve-Mid-Tower-PC-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797258166",
@@ -5281,7 +5420,7 @@
             33990,
             33990,
             33990,
-            33990,
+            33950,
             33950
           ]
         },
@@ -5291,7 +5430,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 32950,
-          "oldPrice": 32990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midtoer-rgb-Pc-CAse-Price-in-Pakistan-Pakbye_1.jpg?v=1797257523",
@@ -5307,7 +5446,7 @@
             32990,
             32990,
             32990,
-            32990,
+            32950,
             32950
           ]
         },
@@ -5317,7 +5456,7 @@
           "brand": "Antec",
           "category": "cooler",
           "price": 31950,
-          "oldPrice": 31990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C5-Midower-RGB-Pc-Case-Price-in-Pakistan-Pakbyte_1.jpg?v=1797256895",
@@ -5333,7 +5472,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950
           ]
         },
@@ -5343,7 +5482,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 27950,
-          "oldPrice": 27990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Argb-Midtower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093628",
@@ -5359,7 +5498,7 @@
             27990,
             27990,
             27990,
-            27990,
+            27950,
             27950
           ]
         },
@@ -5369,7 +5508,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 26950,
-          "oldPrice": 26990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-C3-Mid-tower-pc-case-price-in-pakistan-pakbyte_1.jpg?v=1797093001",
@@ -5385,7 +5524,7 @@
             26990,
             26990,
             26990,
-            26990,
+            26950,
             26950
           ]
         },
@@ -5395,7 +5534,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 10450,
-          "oldPrice": 10490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-price-in-pakistan-pakbyte_1.webp?v=1797092540",
@@ -5411,7 +5550,7 @@
             10490,
             10490,
             10490,
-            10490,
+            10450,
             10450
           ]
         },
@@ -5421,7 +5560,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 10450,
-          "oldPrice": 10490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX20M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091884",
@@ -5437,7 +5576,7 @@
             10490,
             10490,
             10490,
-            10490,
+            10450,
             10450
           ]
         },
@@ -5447,7 +5586,7 @@
           "brand": "Antec",
           "category": "case",
           "price": 9450,
-          "oldPrice": 9490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Antec-VCX10M-RGB-Casing-Price-in-Pakistan-Pakbyte_1.jpg?v=1797091089",
@@ -5463,7 +5602,7 @@
             9490,
             9490,
             9490,
-            9490,
+            9450,
             9450
           ]
         },
@@ -8775,7 +8914,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 127949,
-          "oldPrice": 120490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-z890-tomahawk-wifi-ii-price-in-pakistan-pakbyte_1.webp?v=1795069125",
@@ -8791,7 +8930,7 @@
             120490,
             120490,
             120490,
-            120490,
+            127949,
             127949
           ]
         },
@@ -13949,7 +14088,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 29650,
-          "oldPrice": 28990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550m-a-pro-motherboard-price-in-pakistan-pakbyte-4.jpg?v=1791811512",
@@ -13965,7 +14104,7 @@
             28990,
             28990,
             28990,
-            28990,
+            29650,
             29650
           ]
         },
@@ -15769,7 +15908,7 @@
           "brand": "Aula",
           "category": "keyboard",
           "price": 15999,
-          "oldPrice": 12350,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-white-contour-price-in-pakistan-Pakbyte.webp?v=1789629072",
@@ -15785,7 +15924,7 @@
             12350,
             12350,
             12350,
-            12350,
+            15999,
             15999
           ]
         },
@@ -20739,7 +20878,7 @@
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-h610m-e-ddr5-motherboard-price-in-pakistan-pakbyte_1.png?v=1784196672",
-          "url": "https://www.pakbyte.pk/products/msi-pro-h610m-e-ddr5-intel-12-13th-gen-microatx-motherboard-1",
+          "url": "https://www.pakbyte.pk/products/msi-pro-h610m-e-ddr5-intel-12-13th-gen-microatx-motherboard",
           "history": [
             25990,
             25990,
@@ -22659,7 +22798,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 97450,
-          "oldPrice": 97990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Z890-Gaming-Plus-Wifi6e-Motherboard-Price-in-Pakistan-Pakbyte_1.webp?v=1783322889",
@@ -22675,7 +22814,7 @@
             97990,
             97990,
             97990,
-            97990,
+            97450,
             97450
           ]
         },
@@ -22711,7 +22850,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 81949,
-          "oldPrice": 81990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-z790-project-zero-motherboard-price-in-pakistan-pakbyte_1.jpg?v=1783320687",
@@ -22727,7 +22866,7 @@
             81990,
             81990,
             81990,
-            81990,
+            81949,
             81949
           ]
         },
@@ -22737,7 +22876,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 26450,
-          "oldPrice": 24990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-h610m-s-price-in-pakistan-pakbyte.webp?v=1783320020",
@@ -22753,7 +22892,7 @@
             24990,
             24990,
             24990,
-            24990,
+            26450,
             26450
           ]
         },
@@ -25648,8 +25787,8 @@
           "name": "Koorui G2511X 24 Inch 240Hz FHD 1080P Fast IPS Gaming Monitor",
           "brand": "Koorui",
           "category": "monitor",
-          "price": 40990,
-          "oldPrice": null,
+          "price": 37849,
+          "oldPrice": 40990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-g2511x-24-5-hdmi-price-in-pakistan-pakbyte_1.webp?v=1780418829",
@@ -25666,7 +25805,7 @@
             40990,
             40990,
             40990,
-            40990
+            37849
           ]
         },
         {
@@ -28508,8 +28647,8 @@
           "name": "KOORUI GN06 27-inch IPS FHD 180Hz Gaming Monitor",
           "brand": "KOORUI",
           "category": "monitor",
-          "price": 41790,
-          "oldPrice": null,
+          "price": 38450,
+          "oldPrice": 41790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/KOORUI-GN06-27-inch-IPS-FHD-180Hz-Gaming-Monitor-Price-in-Pakistan-Pakbyte_1.jpg?v=1777109239",
@@ -28526,7 +28665,7 @@
             41790,
             41790,
             41790,
-            41790
+            38450
           ]
         },
         {
@@ -28534,8 +28673,8 @@
           "name": "KOORUI 24E3 24-inch IPS FHD 165Hz Gaming Monitor",
           "brand": "KOORUI",
           "category": "monitor",
-          "price": 35790,
-          "oldPrice": null,
+          "price": 32449,
+          "oldPrice": 35790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Koorui-24E3-165hz-gaming-monitor-price-in-pakistan-pakbyte_1.jpg?v=1777104987",
@@ -28552,7 +28691,7 @@
             35790,
             35790,
             35790,
-            35790
+            32449
           ]
         },
         {
@@ -30068,8 +30207,8 @@
           "name": "Maxsun B850M I-CAFE PRO AMD AM5 Motherboard",
           "brand": "AMD",
           "category": "motherboard",
-          "price": 50990,
-          "oldPrice": null,
+          "price": 49750,
+          "oldPrice": 50990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Maxsun-B850M-I-CAFE-PRO-AMD-AM5-Motherboard-Price-in-Pakistan-Pakbyte_1.jpg?v=1775628865",
@@ -30086,7 +30225,7 @@
             50990,
             50990,
             50990,
-            50990
+            49750
           ]
         },
         {
@@ -30094,8 +30233,8 @@
           "name": "Maxsun MS-eSport B850M WIFI ICE Motherboard",
           "brand": "MaxSUN",
           "category": "motherboard",
-          "price": 47990,
-          "oldPrice": null,
+          "price": 46750,
+          "oldPrice": 47990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Maxsun-MS-eSport-B850M-ICE-WIFI-Price-in-Pakistan-Pakbyte_1.webp?v=1775627745",
@@ -30112,7 +30251,7 @@
             47990,
             47990,
             47990,
-            47990
+            46750
           ]
         },
         {
@@ -30146,8 +30285,8 @@
           "name": "Maxsun Challenger B850M-K M-ATX DDR5 AMD AM5 Motherboard",
           "brand": "AMD",
           "category": "ram",
-          "price": 35990,
-          "oldPrice": null,
+          "price": 34750,
+          "oldPrice": 35990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Maxsun-Challenger-B850M-K-M-ATX-DDR5-AMD-AM5-Motherboard-Price-in-Pakistan-Pakbyte_1.jpg?v=1775626222",
@@ -30164,7 +30303,7 @@
             35990,
             35990,
             35990,
-            35990
+            34750
           ]
         },
         {
@@ -30172,8 +30311,8 @@
           "name": "Maxsun MS-Challenger B650M-K Motherboard",
           "brand": "MaxSUN",
           "category": "motherboard",
-          "price": 30990,
-          "oldPrice": null,
+          "price": 29750,
+          "oldPrice": 30990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Maxsun-MS-Challenger-B650M-K-Motherboard-Price-in-Pakistan-Pakbyte_1.jpg?v=1775625564",
@@ -30190,7 +30329,7 @@
             30990,
             30990,
             30990,
-            30990
+            29750
           ]
         },
         {
@@ -35606,8 +35745,8 @@
           "name": "Maxsun Challenger B760M-N D5 Intel 12/13th Gen microATX Motherboard",
           "brand": "Intel",
           "category": "motherboard",
-          "price": 26990,
-          "oldPrice": null,
+          "price": 25750,
+          "oldPrice": 26990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/maxsun-challenger-b760m-n-d5-motherboard-price-in-pakistan-pakbyte_1.jpg?v=1772636942",
@@ -35624,7 +35763,7 @@
             26990,
             26990,
             26990,
-            26990
+            25750
           ]
         },
         {
@@ -35658,8 +35797,8 @@
           "name": "Maxsun Challenger H610M-H V1 DDR4 Intel 12/13/14th Gen microATX Motherboard",
           "brand": "Intel",
           "category": "ram",
-          "price": 22990,
-          "oldPrice": null,
+          "price": 21750,
+          "oldPrice": 22990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/maxsun-ms-challenger-h610m-h-v1-price-in-pakistan-pakbyte_1.webp?v=1772636135",
@@ -35676,7 +35815,7 @@
             22990,
             22990,
             22990,
-            22990
+            21750
           ]
         },
         {
@@ -35840,8 +35979,8 @@
           "name": "Maxsun Challenger B450M AMD AM4 microATX Motherboard",
           "brand": "AMD",
           "category": "motherboard",
-          "price": 20990,
-          "oldPrice": null,
+          "price": 19750,
+          "oldPrice": 20990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/maxsun-challenger-b450m-motherboard-price-in-pakistan-pakbyte_1.jpg?v=1772613964",
@@ -35858,7 +35997,7 @@
             20990,
             20990,
             20990,
-            20990
+            19750
           ]
         },
         {
@@ -37531,7 +37670,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 31350,
-          "oldPrice": 31490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-a620am-b-evo-price-in-pakistan-pakbyte_1.webp?v=1771917813",
@@ -37547,7 +37686,7 @@
             31490,
             31490,
             31490,
-            31490,
+            31350,
             31350
           ]
         },
@@ -37583,7 +37722,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 104949,
-          "oldPrice": 104990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-PRO-X870-E-GAMING-PLUS-WIFI-Price-in-Pakistan-Pakistan_1.webp?v=1771916033",
@@ -37599,7 +37738,7 @@
             104990,
             104990,
             104990,
-            104990,
+            104949,
             104949
           ]
         },
@@ -44369,7 +44508,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 55949,
-          "oldPrice": 48490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-B760M-Gaming-Plus-Wifi-DDR5-Motherboard-Price-in-Pakistan-Pakbyte.jpg?v=1767020845",
@@ -44385,7 +44524,7 @@
             48490,
             48490,
             48490,
-            48490,
+            55949,
             55949
           ]
         },
@@ -45954,8 +46093,8 @@
           "name": "FSP VG15FE ATX Mid Tower Gaming Case with PSU",
           "brand": "FSP",
           "category": "psu",
-          "price": 18790,
-          "oldPrice": null,
+          "price": 18750,
+          "oldPrice": 18790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/FSP-VG15FE-ATX-Mid-Tower-Gaming-Case-with-PSU-Price-in-Pakistan-Pakbyte_2.webp?v=1766472899",
@@ -45972,7 +46111,7 @@
             18790,
             18790,
             18790,
-            18790
+            18750
           ]
         },
         {
@@ -45980,8 +46119,8 @@
           "name": "Cooler Master MasterFrame 600 ATX Mid-Tower Case -  Silver",
           "brand": "Cooler Master",
           "category": "ram",
-          "price": 49790,
-          "oldPrice": null,
+          "price": 49750,
+          "oldPrice": 49790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-MasterFrame-600-ATX-Mid-Tower-Case-price-in-pakistan-pakbyte_2.jpg?v=1766418893",
@@ -45998,7 +46137,7 @@
             49790,
             49790,
             49790,
-            49790
+            49750
           ]
         },
         {
@@ -46032,8 +46171,8 @@
           "name": "Cooler Master MasterFrame 500 Mesh ARGB PC Case - Silver",
           "brand": "Cooler Master",
           "category": "ram",
-          "price": 44790,
-          "oldPrice": null,
+          "price": 39750,
+          "oldPrice": 44790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-masterframe-500-mesh-argb-silver-price-in-pakistan-pakbyte_3.webp?v=1766418042",
@@ -46050,7 +46189,7 @@
             44790,
             44790,
             44790,
-            44790
+            39750
           ]
         },
         {
@@ -46370,8 +46509,8 @@
           "name": "Cooler Master Hyper 212 3DHP ARGB CPU Cooler",
           "brand": "Cooler Master",
           "category": "cooler",
-          "price": 10790,
-          "oldPrice": null,
+          "price": 8749,
+          "oldPrice": 10790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-Hyper-212-3DHP-ARGB-CPU-Cooler-Price-in-Pakistan-Pakbyte_1.webp?v=1766407441",
@@ -46388,7 +46527,7 @@
             10790,
             10790,
             10790,
-            10790
+            8749
           ]
         },
         {
@@ -46422,9 +46561,9 @@
           "name": "Cooler Master RPD High Performance Thermal Paste",
           "brand": "Cooler Master",
           "category": "cooler",
-          "price": 1290,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 1449,
+          "oldPrice": 1290,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-high-performance-thermal-paste-price-in-pakistan-pakbyte.webp?v=1766394885",
           "url": "https://www.pakbyte.pk/products/cooler-master-rpd-high-performance-thermal-paste",
@@ -46440,7 +46579,7 @@
             1290,
             1290,
             1290,
-            1290
+            1449
           ]
         },
         {
@@ -46448,9 +46587,9 @@
           "name": "Cooler Master CryoFuze 7 4g Thermal Paste",
           "brand": "Cooler Master",
           "category": "cooler",
-          "price": 2190,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 1930,
+          "oldPrice": 2190,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-CryoFuze-7-4g-Thermal-Paste-Price-in-Pakistan-Pakbyte_1.jpg?v=1766394253",
           "url": "https://www.pakbyte.pk/products/cooler-master-cryofuze-7-4g-thermal-paste",
@@ -46466,7 +46605,7 @@
             2190,
             2190,
             2190,
-            2190
+            1930
           ]
         },
         {
@@ -46474,8 +46613,8 @@
           "name": "Cooler Master MasterLiquid 240 Core II 240 mm Liquid CPU Cooler - White",
           "brand": "Cooler Master",
           "category": "cpu",
-          "price": 22790,
-          "oldPrice": null,
+          "price": 14750,
+          "oldPrice": 22790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-MasterLiquid-240-Core-II-240-mm-Liquid-CPU-Cooler-White-Price-in-Pakistan-Pakbyte_2.webp?v=1766392118",
@@ -46492,7 +46631,7 @@
             22790,
             22790,
             22790,
-            22790
+            14750
           ]
         },
         {
@@ -46500,8 +46639,8 @@
           "name": "Cooler Master MasterLiquid 240 Core II 240 mm Liquid CPU Cooler",
           "brand": "Cooler Master",
           "category": "cpu",
-          "price": 22790,
-          "oldPrice": null,
+          "price": 14750,
+          "oldPrice": 22790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-MasterLiquid-240-Core-II-240-mm-Liquid-CPU-Cooler-Price-in-Pakistan-Pakbyte_2.webp?v=1766391757",
@@ -46518,7 +46657,7 @@
             22790,
             22790,
             22790,
-            22790
+            14750
           ]
         },
         {
@@ -50270,8 +50409,8 @@
           "name": "Thermaltake Toughpower PT 1200W 80 Plus Platinum Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 53790,
-          "oldPrice": null,
+          "price": 47249,
+          "oldPrice": 53790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-PT-1200W-80-Plus-Platinum-Power-Supply-Price-in-Pakistan-Pakbyte_1.webp?v=1765559488",
@@ -50288,7 +50427,7 @@
             53790,
             53790,
             53790,
-            53790
+            47249
           ]
         },
         {
@@ -50296,8 +50435,8 @@
           "name": "Thermaltake Toughpower PT 1000W 80 Plus Platinum Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 46790,
-          "oldPrice": null,
+          "price": 38249,
+          "oldPrice": 46790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-PT-1000W-80-Plus-Platinum-Power-Supply-Price-in-Pakistan-Pakbyte_4.webp?v=1765559144",
@@ -50314,7 +50453,7 @@
             46790,
             46790,
             46790,
-            46790
+            38249
           ]
         },
         {
@@ -50322,8 +50461,8 @@
           "name": "Thermaltake Toughpower GT 850W 80 Plus Gold Power Supply - Snow",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 24790,
-          "oldPrice": null,
+          "price": 23450,
+          "oldPrice": 24790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-850W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan-Pakbyte_3.jpg?v=1765558811",
@@ -50340,7 +50479,7 @@
             24790,
             24790,
             24790,
-            24790
+            23450
           ]
         },
         {
@@ -50348,8 +50487,8 @@
           "name": "Thermaltake Toughpower GT 750W 80 Plus Gold Power Supply - Snow",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 20790,
-          "oldPrice": null,
+          "price": 19850,
+          "oldPrice": 20790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Toughpower-GT-750W-80-Plus-Gold-Power-Supply-Snow-Price-in-Pakistan_1.jpg?v=1765558487",
@@ -50366,7 +50505,7 @@
             20790,
             20790,
             20790,
-            20790
+            19850
           ]
         },
         {
@@ -50374,8 +50513,8 @@
           "name": "Thermaltake ToughPower GT 850W 80 Plus Gold Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 24790,
-          "oldPrice": null,
+          "price": 23450,
+          "oldPrice": 24790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thermaltake-toughpower-gt-850w-price-in-pakistan-pakbyte_1.webp?v=1765557798",
@@ -50392,7 +50531,7 @@
             24790,
             24790,
             24790,
-            24790
+            23450
           ]
         },
         {
@@ -50400,8 +50539,8 @@
           "name": "Thermaltake Toughpower GT 750W 80 Plus Gold Power Supply",
           "brand": "Thermaltake",
           "category": "psu",
-          "price": 20790,
-          "oldPrice": null,
+          "price": 19850,
+          "oldPrice": 20790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-TOUGHPOWER-GT-750W-80-Plus-Gold-Power-Supply-Price-in-Pakistan-Pakbyte_2.webp?v=1765557458",
@@ -50418,7 +50557,7 @@
             20790,
             20790,
             20790,
-            20790
+            19850
           ]
         },
         {
@@ -50530,8 +50669,8 @@
           "name": "Thermaltake Tower 600 Mid-Tower ATX Case - Black",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 36990,
-          "oldPrice": null,
+          "price": 35249,
+          "oldPrice": 36990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Tower-600-Black-Mid-Tower-ATX-Case-Black-Price-in-Pakistan-Pakbyte_4.jpg?v=1765555868",
@@ -50548,7 +50687,7 @@
             36990,
             36990,
             36990,
-            36990
+            35249
           ]
         },
         {
@@ -50634,8 +50773,8 @@
           "name": "Thermaltake View 380 TG ARGB ARGB Mid Tower ATX Case - Black",
           "brand": "Thermaltake",
           "category": "case",
-          "price": 20290,
-          "oldPrice": null,
+          "price": 20249,
+          "oldPrice": 20290,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-View-380-TG-ARGB-MT-Case-Price-in-Pakistan-Pakbyte_4.jpg?v=1765553736",
@@ -50652,7 +50791,7 @@
             20290,
             20290,
             20290,
-            20290
+            20249
           ]
         },
         {
@@ -50712,8 +50851,8 @@
           "name": "Thermaltake Pure Duo 12 ARGB 120mm Sync Radiator Fan - White - 2 Fan Pack",
           "brand": "Thermaltake",
           "category": "cooler",
-          "price": 5190,
-          "oldPrice": null,
+          "price": 4249,
+          "oldPrice": 5190,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Pure-Duo-12-ARGB-120mm-Sync-Radiator-Fan-White-Price-in-Pakistan-Pakbyte_2.jpg?v=1765552542",
@@ -50730,7 +50869,7 @@
             5190,
             5190,
             5190,
-            5190
+            4249
           ]
         },
         {
@@ -50738,9 +50877,9 @@
           "name": "Thermaltake Pure 12 ARGB 120mm Radiator Case Fan - Black - 3-Fan Pack",
           "brand": "Thermaltake",
           "category": "cooler",
-          "price": 8190,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 6249,
+          "oldPrice": 8190,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Thermaltake-Pure-12-ARGB-Sync-Radiator-Fan-TT-Premium-Edition-3-Fan-Pack-Black-Price-in-Pakistan.jpg?v=1765552162",
           "url": "https://www.pakbyte.pk/products/thermaltake-pure-12-argb-120mm-radiator-case-fan-black-3-fan-pack",
@@ -50756,7 +50895,7 @@
             8190,
             8190,
             8190,
-            8190
+            6249
           ]
         },
         {
@@ -55081,7 +55220,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 67850,
-          "oldPrice": 67990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b850-gaming-plus-wifi6e-price-in-pakistan-pakbyte_7.webp?v=1764058588",
@@ -55097,7 +55236,7 @@
             67990,
             67990,
             67990,
-            67990,
+            67850,
             67850
           ]
         },
@@ -55107,7 +55246,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 58350,
-          "oldPrice": 54990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b850-s-wifi6e-price-in-pakistan-pakbyte_2.webp?v=1764057701",
@@ -55123,7 +55262,7 @@
             54990,
             54990,
             54990,
-            54990,
+            58350,
             58350
           ]
         },
@@ -58330,9 +58469,9 @@
           "name": "Koorui S2721PM 27\", 1ms, HDR1000, 1440p, Mini-LED IPS, 200hz Gaming Monitor",
           "brand": "Koorui",
           "category": "monitor",
-          "price": 99990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 87750,
+          "oldPrice": 99990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-s2721pm-price-in-pakistan-pakbyte_1.webp?v=1762344990",
           "url": "https://www.pakbyte.pk/products/koorui-s2721pm-27-1ms-hdr1000-1440p-mini-led-ips-200hz-gaming-monitor",
@@ -58348,7 +58487,7 @@
             99990,
             99990,
             99990,
-            99990
+            87750
           ]
         },
         {
@@ -58434,8 +58573,8 @@
           "name": "Koorui G2511E 24.5 Inch 320hz, 1ms, FHD, IPS, HDR400 Gaming Monitor",
           "brand": "Koorui",
           "category": "monitor",
-          "price": 51990,
-          "oldPrice": null,
+          "price": 47350,
+          "oldPrice": 51990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-g2511e-price-in-pakistan-pakbyte_2.webp?v=1762343984",
@@ -58452,7 +58591,7 @@
             51990,
             51990,
             51990,
-            51990
+            47350
           ]
         },
         {
@@ -58460,8 +58599,8 @@
           "name": "Koorui G2511P 24.5 Inch 200hz, 1ms, FHD, IPS, HDR400 Gaming Monitor",
           "brand": "Koorui",
           "category": "monitor",
-          "price": 37490,
-          "oldPrice": null,
+          "price": 34350,
+          "oldPrice": 37490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-g2511p-price-in-pakistan-pakbyte_1.webp?v=1762343772",
@@ -58478,7 +58617,7 @@
             37490,
             37490,
             37490,
-            37490
+            34350
           ]
         },
         {
@@ -58512,8 +58651,8 @@
           "name": "Koorui N07 27 Inch 4K IPS UHD (3840x2160) Monitor",
           "brand": "Koorui",
           "category": "monitor",
-          "price": 57990,
-          "oldPrice": null,
+          "price": 54449,
+          "oldPrice": 57990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-n07-price-in-pakistan-pakbyte_1.webp?v=1762008327",
@@ -58530,7 +58669,7 @@
             57990,
             57990,
             57990,
-            57990
+            54449
           ]
         },
         {
@@ -60645,7 +60784,7 @@
           "brand": "XPG",
           "category": "ram",
           "price": 67490,
-          "oldPrice": 60490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/xpg-d35g-rgb-black-price-in-pakistan-pakbyte_1.webp?v=1760695041",
@@ -60661,7 +60800,7 @@
             60490,
             60490,
             60490,
-            60490,
+            67490,
             67490
           ]
         },
@@ -63427,7 +63566,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 58949,
-          "oldPrice": 49490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b760-gaming-plus-wifi-motherboard_1.jpg?v=1757150939",
@@ -63443,7 +63582,7 @@
             49490,
             49490,
             49490,
-            49490,
+            58949,
             58949
           ]
         },
@@ -73765,7 +73904,7 @@
             17999,
             17999,
             17999,
-            17999,
+            12999,
             12999
           ]
         },
@@ -76081,32 +76220,6 @@
             51490,
             51490,
             51490
-          ]
-        },
-        {
-          "id": "pakbyte_bfc93eec",
-          "name": "MSI PRO Z790-A MAX WiFi ProSeries DDR5 Motherboard",
-          "brand": "MSI",
-          "category": "ram",
-          "price": 85700,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-PRO-Z790-A-MAX-WiFi-ProSeries-DDR5-Motherboard-PakByte-Computers-26188457934915.jpg?v=1753670492",
-          "url": "https://www.pakbyte.pk/products/msi-pro-z790-a-max-wifi-proseries-ddr5-motherboard",
-          "history": [
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700,
-            85700
           ]
         },
         {
@@ -80483,7 +80596,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 31350,
-          "oldPrice": 29490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Pro-B760M-E-DDR5-Intel-12-13-14th-Gen-microATX-Motherboard-PakByte-Computers-26019956260931.jpg?v=1748004453",
@@ -80499,7 +80612,7 @@
             29490,
             29490,
             29490,
-            29490,
+            31350,
             31350
           ]
         },
@@ -93925,7 +94038,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 22850,
-          "oldPrice": 22990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-B450M-A-Pro-Max-II-ProSeries-Motherboard-PakByte-Computers-25758107369539.jpg?v=1753674373",
@@ -93941,7 +94054,7 @@
             22990,
             22990,
             22990,
-            22990,
+            22850,
             22850
           ]
         },
@@ -103785,6 +103898,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Bloody-G575-Pro-Dual-Mode-RGB-Gaming-Headset-7-1-Virtual-Sound-Gun-Grey-PakByte-Computers-25264044900419.jpg?v=1753676522",
           "url": "https://www.pakbyte.pk/products/bloody-g575-pro-dual-mode-rgb-gaming-headset-7-1-virtual-sound-gun-grey",
           "history": [
+            7190,
             7190
           ]
         },
@@ -105786,7 +105900,7 @@
             89990,
             89990,
             89990,
-            89990,
+            88990,
             88990
           ]
         },
@@ -108041,7 +108155,7 @@
             88999,
             88999,
             88999,
-            88999,
+            99999,
             99999,
             99999,
             99999,
@@ -109353,32 +109467,6 @@
           ]
         },
         {
-          "id": "pakbyte_528bc3c8",
-          "name": "MSI Pro H610M-E DDR5 Intel Motherboard",
-          "brand": "MSI",
-          "category": "ram",
-          "price": 25990,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Pro-H610M-E-DDR5-Intel-Motherboard-PakByte-Computers-25845361016899.jpg?v=1753677397",
-          "url": "https://www.pakbyte.pk/products/msi-pro-h610m-e-ddr5-intel-12-13th-gen-microatx-motherboard",
-          "history": [
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990,
-            25990
-          ]
-        },
-        {
           "id": "pakbyte_25293c9e",
           "name": "MSI Pro B760M-E DDR4 Intel 12/13th Gen Motherboard",
           "brand": "MSI",
@@ -109462,7 +109550,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 42350,
-          "oldPrice": 39990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-B760M-Bomber-Wifi-DDR5-Intel-12-13-14th-Gen-microATX-Motheboard-PakByte-Computers-24969236447299.jpg?v=1753677413",
@@ -109478,7 +109566,7 @@
             39990,
             39990,
             39990,
-            39990,
+            42350,
             42350
           ]
         },
@@ -109539,11 +109627,11 @@
           "name": "MSI Pro Z790-A Max Wifi DDR5 Intel 12/13/14th Gen ATX Motherboard",
           "brand": "MSI",
           "category": "ram",
-          "price": 88999,
-          "oldPrice": null,
+          "price": 85949,
+          "oldPrice": 88999,
           "inStock": true,
           "lowStock": false,
-          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Pro-Z790-A-Max-Wifi-DDR5-Intel-12-13-14th-Gen-ATX-Motherboard-PakByte-Computers-24961548845123.jpg?v=1753677426",
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-z790-a-max-wifi-price-in-pakistan-pakbyte-1.jpg?v=1798560959",
           "url": "https://www.pakbyte.pk/products/msi-pro-z790-a-max-wifi-ddr5-intel-12-13-14th-gen-atx-motherboard",
           "history": [
             88999,
@@ -109557,7 +109645,7 @@
             88999,
             88999,
             88999,
-            88999
+            85949
           ]
         },
         {
@@ -109592,7 +109680,7 @@
           "brand": "MSI",
           "category": "motherboard",
           "price": 24350,
-          "oldPrice": 21490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Pro-A520M-A-Gaming-Motherboard-PakByte-Computers-25845414854723.jpg?v=1753677426",
@@ -109608,7 +109696,7 @@
             21490,
             21490,
             21490,
-            21490,
+            24350,
             24350
           ]
         },
@@ -109618,7 +109706,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 34450,
-          "oldPrice": 34990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-PRO-B550M-PRO-VDH-WIFI-Micro-ATX-AMD-Motherboard-PakByte-Computers-24961512144963.jpg?v=1753677436",
@@ -109634,7 +109722,7 @@
             34990,
             34990,
             34990,
-            34990,
+            34450,
             34450
           ]
         },
@@ -109644,7 +109732,7 @@
           "brand": "MSI",
           "category": "ram",
           "price": 32350,
-          "oldPrice": 32490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-Pro-B650M-B-DDR5-Motherboard-PakByte-Computers-25845435465795.jpg?v=1753677436",
@@ -109660,7 +109748,7 @@
             32490,
             32490,
             32490,
-            32490,
+            32350,
             32350
           ]
         },
@@ -112243,8 +112331,8 @@
           "name": "Cooler Master MWE Gold 1050 V2 Fully Modular ATX 3.0 Power Supply",
           "brand": "Cooler Master",
           "category": "cooler",
-          "price": 50790,
-          "oldPrice": null,
+          "price": 39750,
+          "oldPrice": 50790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-MWE-Gold-1050-V2-Fully-Modular-ATX-3-0-Power-Supply-PakByte-Computers-24799153422403.jpg?v=1753677914",
@@ -112261,7 +112349,7 @@
             50790,
             50790,
             50790,
-            50790
+            39750
           ]
         },
         {
@@ -112269,8 +112357,8 @@
           "name": "Cooler Master MWE Gold 1250 V2 Fully Modular ATX 3.0 Power Supply",
           "brand": "Cooler Master",
           "category": "cooler",
-          "price": 55790,
-          "oldPrice": null,
+          "price": 52750,
+          "oldPrice": 55790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-MWE-Gold-1250-V2-Fully-Modular-ATX-3-0-Power-Supply-PakByte-Computers-24790729850947.jpg?v=1753677929",
@@ -112287,7 +112375,7 @@
             55790,
             55790,
             55790,
-            55790
+            52750
           ]
         },
         {
@@ -162051,6 +162139,21 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_4f119c06",
+          "name": "Aula F99 Max 96% Wireless Mechanical Gaming Keyboard &#8211; Gradient Grey (LEOBOG Reaper ",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 16499,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_f99_max_gradient_grey.webp",
+          "url": "https://rbtechngames.com/product/aula-f99-max-96-wireless-mechanical-gaming-keyboard-gradient-grey-leobog-reaper-switches",
+          "history": [
+            16499
+          ]
+        },
+        {
           "id": "rbtechgames_4c33c3e9",
           "name": "Gigabyte X870E Aorus Elite WIFI7 ATX AM5 DDR5 Gaming Motherboard &#8211; OPEN BOX",
           "brand": "Gigabyte",
@@ -162062,6 +162165,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_gigabyte_x870e_aorus_elite_wifi7.webp",
           "url": "https://rbtechngames.com/product/gigabyte-x870e-aorus-elite-wifi7-atx-am5-ddr5-gaming-motherboard-open-box",
           "history": [
+            84999,
             84999,
             84999
           ]
@@ -162078,6 +162182,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_msi_stealth_15m_a11uek_carbon_gray.webp",
           "url": "https://rbtechngames.com/product/msi-stealth-15m-a11uek-089ca-intel-core-i7-11th-gen-16gb-ram-1tb-ssd-rtx-3060-15-6-fhd-144hz-ips-display-carbon-gray-used",
           "history": [
+            229999,
             229999,
             229999,
             229999,
@@ -162107,6 +162212,7 @@
             354999,
             354999,
             354999,
+            354999,
             354999
           ]
         },
@@ -162122,6 +162228,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_rog_strix_g16_2023_eclipse_grey_1.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2023-g614jv-as73-intel-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-4060-16-fhd-165hz-ips-display-eclipse-gray-used",
           "history": [
+            339999,
             339999,
             339999,
             339999,
@@ -162151,6 +162258,7 @@
             534999,
             534999,
             534999,
+            534999,
             534999
           ]
         },
@@ -162173,6 +162281,7 @@
             439999,
             439999,
             439999,
+            439999,
             439999
           ]
         },
@@ -162188,6 +162297,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/04/rbtech_asus_rog_strix_rtx_4060.png",
           "url": "https://rbtechngames.com/product/asus-rog-strix-geforce-rtx-4060-oc-edition-8gb-gddr6-graphics-card-used",
           "history": [
+            134999,
             134999,
             134999,
             134999,
@@ -163236,32 +163346,6 @@
             12999,
             12999,
             12999
-          ]
-        },
-        {
-          "id": "rbtechgames_04d49957",
-          "name": "Aula F99 Max 96% Wireless Mechanical Gaming Keyboard &#8211; Gradient Grey (Star Vector Sw",
-          "brand": "Aula",
-          "category": "keyboard",
-          "price": 16499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_aula_f99_max_gradient_grey.webp",
-          "url": "https://rbtechngames.com/product/aula-f99-max-96-wireless-mechanical-gaming-keyboard-gradient-grey-star-vector-switches",
-          "history": [
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499,
-            16499
           ]
         },
         {
@@ -165462,7 +165546,7 @@
           "history": [
             109999,
             109999,
-            109999,
+            114999,
             114999,
             114999,
             114999,
@@ -165884,7 +165968,7 @@
             42999,
             42999,
             42999,
-            42999,
+            39999,
             39999,
             39999,
             39999
@@ -168826,32 +168910,6 @@
             104999,
             104999,
             104999
-          ]
-        },
-        {
-          "id": "rbtechgames_1ab25733",
-          "name": "ZOTAC GAMING GeForce RTX 3060 Twin Edge 12GB &#8211; USED",
-          "brand": "Zotac",
-          "category": "gpu",
-          "price": 109999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2022/09/zotac_rtx_3060_1-1.jpg",
-          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-3060-twin-edge-12gb-used",
-          "history": [
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999,
-            109999
           ]
         },
         {
@@ -172741,7 +172799,7 @@
           "url": "https://rbtechngames.com/product/lexar-8gb-1x8-ddr4-3200mhz-desktop-memory-kit",
           "history": [
             17499,
-            17499,
+            15499,
             15499,
             15499,
             15499,
