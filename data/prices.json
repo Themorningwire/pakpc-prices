@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T05:10:23.914473+00:00",
+  "lastUpdated": "2026-12-31T13:56:30.353723+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,231 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_8b842d46",
+          "name": "ZOTAC GeForce RTX 4070 Trinity OC White (Moon White) 12GB GDDR6X Graphics Card",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 189999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/zotac-rtx-4070-trinity-oc-white-12gb-price-in-pakistan-pakbyte-1.jpg?v=1798715483",
+          "url": "https://www.pakbyte.pk/products/zotac-geforce-rtx-4070-trinity-oc-white-moon-white-12gb-gddr6x-graphics-card",
+          "history": [
+            189999
+          ]
+        },
+        {
+          "id": "pakbyte_1ef023bf",
+          "name": "Gigabyte GeForce RTX 2060 Gaming OC 6G Graphics Card",
+          "brand": "Gigabyte",
+          "category": "gpu",
+          "price": 64999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-rtx-2060-gaming-oc-6g-price-in-pakistan-pakbyte-1.jpg?v=1798715115",
+          "url": "https://www.pakbyte.pk/products/gigabyte-geforce-rtx-2060-gaming-oc-6g-graphics-card",
+          "history": [
+            64999
+          ]
+        },
+        {
+          "id": "pakbyte_4bac2553",
+          "name": "ZOTAC GeForce RTX 2060 OC HA 6GB GDDR6 Triple Fan Graphics Card",
+          "brand": "Zotac",
+          "category": "gpu",
+          "price": 64999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/zotac-rtx-2060-oc-ha-6gb-price-in-pakistan-pakbyte-1_833fa1ce-da3f-4bc8-9076-197843c741eb.jpg?v=1798715386",
+          "url": "https://www.pakbyte.pk/products/zotac-geforce-rtx-2060-oc-ha-6gb-gddr6-triple-fan-graphics-card",
+          "history": [
+            64999
+          ]
+        },
+        {
+          "id": "pakbyte_27471ba5",
+          "name": "MSI GeForce RTX 4070 Super 12GB Ventus 2X White OC Graphics Card",
+          "brand": "MSI",
+          "category": "gpu",
+          "price": 229999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-4070-super-ventus-2x-white-oc-12gb-price-in-pakistan-pakbyte-1.webp?v=1798715113",
+          "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-4070-super-12gb-ventus-2x-white-oc-graphics-card",
+          "history": [
+            229999
+          ]
+        },
+        {
+          "id": "pakbyte_5e210440",
+          "name": "GALAX GeForce RTX 3060 Ti EX (1-Click OC) 8GB GDDR6 Graphics Card",
+          "brand": "GALAX",
+          "category": "gpu",
+          "price": 97999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/galax-rtx-3060-ti-ex-1-click-oc-8gb-price-in-pakistan-pakbyte-1_8236aae4-aac7-4831-914d-d70aff7ac6e0.jpg?v=1798715168",
+          "url": "https://www.pakbyte.pk/products/galax-geforce-rtx-3060-ti-ex-1-click-oc-8gb-gddr6-graphics-card",
+          "history": [
+            97999
+          ]
+        },
+        {
+          "id": "pakbyte_5949727a",
+          "name": "ASUS Dual Radeon RX 6700 XT OC Edition 12GB GDDR6 Graphics Card",
+          "brand": "ASUS",
+          "category": "gpu",
+          "price": 99999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-dual-rx-6700-xt-oc-12gb-price-in-pakistan-pakbyte-1.jpg?v=1798715071",
+          "url": "https://www.pakbyte.pk/products/asus-dual-radeon-rx-6700-xt-oc-edition-12gb-gddr6-graphics-card",
+          "history": [
+            99999
+          ]
+        },
+        {
+          "id": "pakbyte_cc8eb66f",
+          "name": "MSI GeForce RTX 3080 Suprim X 10GB GDDR6X Graphics Card",
+          "brand": "MSI",
+          "category": "gpu",
+          "price": 159999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-3080-suprim-x-10gb-price-in-pakistan-pakbyte-1.webp?v=1798715069",
+          "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-3080-suprim-x-10gb-gddr6x-graphics-card",
+          "history": [
+            159999
+          ]
+        },
+        {
+          "id": "pakbyte_67b4bcfa",
+          "name": "ASUS TUF Gaming GeForce RTX 3080 OC Edition 10GB GDDR6X Graphics Card",
+          "brand": "ASUS",
+          "category": "gpu",
+          "price": 154999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-tuf-rtx-3080-oc-10gb-price-in-pakistan-pakbyte-1.jpg?v=1798715019",
+          "url": "https://www.pakbyte.pk/products/asus-tuf-gaming-geforce-rtx-3080-oc-edition-10gb-gddr6x-graphics-card",
+          "history": [
+            154999
+          ]
+        },
+        {
+          "id": "pakbyte_016af2cf",
+          "name": "MSI GeForce RTX 3070 Ventus 3X OC 8GB GDDR6 Graphics Card",
+          "brand": "MSI",
+          "category": "gpu",
+          "price": 109999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-3070-ventus-3x-oc-8gb-price-in-pakistan-pakbyte-1.webp?v=1798715017",
+          "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-3070-ventus-3x-oc-8gb-gddr6-graphics-card",
+          "history": [
+            109999
+          ]
+        },
+        {
+          "id": "pakbyte_0e82af04",
+          "name": "ASUS KO GeForce RTX 3060 Ti OC Edition 8GB GDDR6 Graphics Card",
+          "brand": "ASUS",
+          "category": "gpu",
+          "price": 99999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-ko-rtx-3060-ti-oc-8gb-price-in-pakistan-pakbyte-1.jpg?v=1798714982",
+          "url": "https://www.pakbyte.pk/products/asus-ko-geforce-rtx-3060-ti-oc-edition-8gb-gddr6-graphics-card",
+          "history": [
+            99999
+          ]
+        },
+        {
+          "id": "pakbyte_4ea2312b",
+          "name": "MXG SMA-12UC Mechanical Spring Monitor Arm with USB-A & USB-C - Space Grey",
+          "brand": "MXG",
+          "category": "monitor",
+          "price": 10900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-sma-12uc-monitor-arm-space-grey-price-in-pakistan-pakbyte-1.webp?v=1798714993",
+          "url": "https://www.pakbyte.pk/products/mxg-sma-12uc-mechanical-spring-monitor-arm-with-usb-a-usb-c-space-grey",
+          "history": [
+            10900
+          ]
+        },
+        {
+          "id": "pakbyte_13fd0cec",
+          "name": "MXG SMA-12UC Mechanical Spring Monitor Arm with USB-A & USB-C - Light Brown",
+          "brand": "MXG",
+          "category": "monitor",
+          "price": 10900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-sma-12uc-monitor-arm-light-brown-price-in-pakistan-pakbyte-1.webp?v=1798714992",
+          "url": "https://www.pakbyte.pk/products/mxg-sma-12uc-mechanical-spring-monitor-arm-with-usb-a-usb-c-light-brown",
+          "history": [
+            10900
+          ]
+        },
+        {
+          "id": "pakbyte_679e352d",
+          "name": "MXG SMA-12UC Mechanical Spring Monitor Arm with USB-A & USB-C - White",
+          "brand": "MXG",
+          "category": "monitor",
+          "price": 10900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-sma-12uc-monitor-arm-white-price-in-pakistan-pakbyte-1.webp?v=1798714991",
+          "url": "https://www.pakbyte.pk/products/mxg-sma-12uc-mechanical-spring-monitor-arm-with-usb-a-usb-c-white",
+          "history": [
+            10900
+          ]
+        },
+        {
+          "id": "pakbyte_0263286d",
+          "name": "MXG ULH-01 Universal Adjustable Laptop Holder for Monitor Arms - White",
+          "brand": "MXG",
+          "category": "monitor",
+          "price": 2900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-ulh-01-laptop-holder-white-price-in-pakistan-pakbyte-1.webp?v=1798715045",
+          "url": "https://www.pakbyte.pk/products/mxg-ulh-01-universal-adjustable-laptop-holder-for-monitor-arms-white",
+          "history": [
+            2900
+          ]
+        },
+        {
+          "id": "pakbyte_519e6f30",
+          "name": "MXG ULH-01 Universal Adjustable Laptop Holder for Monitor Arms - Black",
+          "brand": "MXG",
+          "category": "monitor",
+          "price": 2900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-ulh-01-laptop-holder-black-price-in-pakistan-pakbyte-1.webp?v=1798715045",
+          "url": "https://www.pakbyte.pk/products/mxg-ulh-01-universal-adjustable-laptop-holder-for-monitor-arms-black",
+          "history": [
+            2900
+          ]
+        },
         {
           "id": "pakbyte_26976dbb",
           "name": "Astro AGC-U31A ATX Gaming PC Case with 4 ARGB Fans",
@@ -20,6 +245,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/astro-agc-u31a-atx-gaming-pc-case-price-in-pakistan-pakbyte-1.png?v=1798558336",
           "url": "https://www.pakbyte.pk/products/astro-agc-u31a-atx-gaming-pc-case",
           "history": [
+            14750,
             14750,
             14750,
             14750,
@@ -43,6 +269,7 @@
             12750,
             12750,
             12750,
+            12750,
             12750
           ]
         },
@@ -58,6 +285,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558333",
           "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            12749,
             12749,
             12749,
             12749,
@@ -81,6 +309,7 @@
             11749,
             11749,
             11749,
+            11749,
             11749
           ]
         },
@@ -96,6 +325,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558274",
           "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            16749,
             16749,
             16749,
             16749,
@@ -119,6 +349,7 @@
             43750,
             43750,
             43750,
+            43750,
             43750
           ]
         },
@@ -134,6 +365,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-e2712k-27-inch-va-144hz-monitor-price-in-pakistan-pakbyte-1.jpg?v=1798558271",
           "url": "https://www.pakbyte.pk/products/koorui-e2712k-27-inch-va-144hz-monitor",
           "history": [
+            34749,
             34749,
             34749,
             34749,
@@ -157,6 +389,7 @@
             30750,
             30750,
             30750,
+            30750,
             30750
           ]
         },
@@ -172,6 +405,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-view-360-aio-liquid-cooler-price-in-pakistan-pakbyte-1.jpg?v=1798554830",
           "url": "https://www.pakbyte.pk/products/antec-vortex-view-360-argb-aio-liquid-cpu-cooler-with-5-inch-display",
           "history": [
+            39950,
             39950,
             39950,
             39950,
@@ -197,6 +431,7 @@
             8950,
             8950,
             8950,
+            8950,
             8950
           ]
         },
@@ -212,6 +447,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-z890-gaming-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554828",
           "url": "https://www.pakbyte.pk/products/msi-z890-gaming-wifi-6e-ddr5-intel-lga-1851-atx-motherboard",
           "history": [
+            87500,
             87500,
             87500,
             87500,
@@ -237,6 +473,7 @@
             87450,
             87450,
             87450,
+            87450,
             87450
           ]
         },
@@ -252,6 +489,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-z790-a-wifi-ii-price-in-pakistan-pakbyte-1.webp?v=1798554779",
           "url": "https://www.pakbyte.pk/products/msi-pro-z790-a-wifi-ii-ddr5-intel-lga-1700-atx-motherboard",
           "history": [
+            84950,
             84950,
             84950,
             84950,
@@ -277,6 +515,7 @@
             58450,
             58450,
             58450,
+            58450,
             58450
           ]
         },
@@ -292,6 +531,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b760m-gaming-plus-wifi-ddr4-price-in-pakistan-pakbyte-1.webp?v=1798554730",
           "url": "https://www.pakbyte.pk/products/msi-b760m-gaming-plus-wifi-ddr4-intel-lga-1700-micro-atx-motherboard",
           "history": [
+            55450,
             55450,
             55450,
             55450,
@@ -317,6 +557,7 @@
             25450,
             25450,
             25450,
+            25450,
             25450
           ]
         },
@@ -332,6 +573,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-plus-max-wifi-white-price-in-pakistan-pakbyte-1.webp?v=1798554728",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-plus-max-wifi-ddr5-amd-am5-atx-motherboard-white",
           "history": [
+            114950,
             114950,
             114950,
             114950,
@@ -357,6 +599,7 @@
             94850,
             94850,
             94850,
+            94850,
             94850
           ]
         },
@@ -372,6 +615,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b850-s-evo-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554669",
           "url": "https://www.pakbyte.pk/products/msi-pro-b850-s-evo-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            64850,
             64850,
             64850,
             64850,
@@ -397,6 +641,7 @@
             48950,
             48950,
             48950,
+            48950,
             48950
           ]
         },
@@ -412,6 +657,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550-gaming-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554667",
           "url": "https://www.pakbyte.pk/products/msi-b550-gaming-ddr4-amd-am4-atx-motherboard",
           "history": [
+            45950,
             45950,
             45950,
             45950,
@@ -437,6 +683,7 @@
             43450,
             43450,
             43450,
+            43450,
             43450
           ]
         },
@@ -452,6 +699,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550-s-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554617",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550-s-ddr4-amd-am4-atx-motherboard",
           "history": [
+            38949,
             38949,
             38949,
             38949,
@@ -477,6 +725,7 @@
             39949,
             39949,
             39949,
+            39949,
             39949
           ]
         },
@@ -492,6 +741,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550m-p-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554615",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550m-p-wifi-6e-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            37950,
             37950,
             37950,
             37950,
@@ -517,6 +767,7 @@
             34950,
             34950,
             34950,
+            34950,
             34950
           ]
         },
@@ -532,6 +783,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-max-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554562",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-max-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            112350,
             112350,
             112350,
             112350,
@@ -1013,8 +1265,8 @@
           "name": "MSI GeForce RTX 2060 Super Ventus GP OC 8GB Graphics Card",
           "brand": "MSI",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 73999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-geforce-rtx-2060-super-ventus-gp-oc-8gb-graphics-card-price-in-pakistan-pakbyte-1.webp?v=1797808461",
@@ -1031,7 +1283,7 @@
             74990,
             74990,
             74990,
-            74990
+            73999
           ]
         },
         {
@@ -4640,7 +4892,7 @@
             18790,
             18790,
             18790,
-            18790,
+            18249,
             18249,
             18249,
             18249,
@@ -4666,7 +4918,7 @@
             16290,
             16290,
             16290,
-            16290,
+            15850,
             15850,
             15850,
             15850,
@@ -4692,7 +4944,7 @@
             20790,
             20790,
             20790,
-            20790,
+            20249,
             20249,
             20249,
             20249,
@@ -4718,7 +4970,7 @@
             20790,
             20790,
             20790,
-            20790,
+            20249,
             20249,
             20249,
             20249,
@@ -4744,7 +4996,7 @@
             21290,
             21290,
             21290,
-            21290,
+            21249,
             21249,
             21249,
             21249,
@@ -4770,7 +5022,7 @@
             21290,
             21290,
             21290,
-            21290,
+            21249,
             21249,
             21249,
             21249,
@@ -4783,8 +5035,8 @@
           "name": "MXG GMA-12RW RGB Gas Spring Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 15990,
-          "oldPrice": null,
+          "price": 15900,
+          "oldPrice": 15990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-gma-12rw-rgb-gas-spring-monitor-arm-price-in-pakistan-pakbyte_1.webp?v=1797428874",
@@ -4801,7 +5053,7 @@
             15990,
             15990,
             15990,
-            15990
+            15900
           ]
         },
         {
@@ -4809,8 +5061,8 @@
           "name": "MXG BMA-48P Quad Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 9990,
-          "oldPrice": null,
+          "price": 9900,
+          "oldPrice": 9990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-bma-48p-quad-monitor-arm-4-screen-support-full-motion-price-in-pakistan-pakbyte_1.webp?v=1797427967",
@@ -4827,7 +5079,7 @@
             9990,
             9990,
             9990,
-            9990
+            9900
           ]
         },
         {
@@ -4873,7 +5125,7 @@
             18990,
             18990,
             18990,
-            18990,
+            18950,
             18950,
             18950,
             18950,
@@ -4925,7 +5177,7 @@
             12990,
             12990,
             12990,
-            12990,
+            12950,
             12950,
             12950,
             12950,
@@ -4951,7 +5203,7 @@
             12490,
             12490,
             12490,
-            12490,
+            12450,
             12450,
             12450,
             12450,
@@ -4977,7 +5229,7 @@
             8490,
             8490,
             8490,
-            8490,
+            8450,
             8450,
             8450,
             8450,
@@ -5003,7 +5255,7 @@
             5990,
             5990,
             5990,
-            5990,
+            5950,
             5950,
             5950,
             5950,
@@ -5029,7 +5281,7 @@
             5490,
             5490,
             5490,
-            5490,
+            5450,
             5450,
             5450,
             5450,
@@ -5055,7 +5307,7 @@
             3690,
             3690,
             3690,
-            3690,
+            3449,
             3449,
             3449,
             3449,
@@ -5081,7 +5333,7 @@
             2490,
             2490,
             2490,
-            2490,
+            2450,
             2450,
             2450,
             2450,
@@ -5107,7 +5359,7 @@
             44990,
             44990,
             44990,
-            44990,
+            44950,
             44950,
             44950,
             44950,
@@ -5133,7 +5385,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5159,7 +5411,7 @@
             34990,
             34990,
             34990,
-            34990,
+            34950,
             34950,
             34950,
             34950,
@@ -5185,7 +5437,7 @@
             44990,
             44990,
             44990,
-            44990,
+            44950,
             44950,
             44950,
             44950,
@@ -5211,7 +5463,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5237,7 +5489,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5263,7 +5515,7 @@
             30990,
             30990,
             30990,
-            30990,
+            30950,
             30950,
             30950,
             30950,
@@ -5289,7 +5541,7 @@
             26990,
             26990,
             26990,
-            26990,
+            26950,
             26950,
             26950,
             26950,
@@ -5315,7 +5567,7 @@
             39990,
             39990,
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5341,7 +5593,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5367,7 +5619,7 @@
             29990,
             29990,
             29990,
-            29990,
+            29950,
             29950,
             29950,
             29950,
@@ -5393,7 +5645,7 @@
             22990,
             22990,
             22990,
-            22990,
+            22950,
             22950,
             22950,
             22950,
@@ -5419,7 +5671,7 @@
             18490,
             18490,
             18490,
-            18490,
+            18450,
             18450,
             18450,
             18450,
@@ -5445,7 +5697,7 @@
             19490,
             19490,
             19490,
-            19490,
+            19450,
             19450,
             19450,
             19450,
@@ -5471,7 +5723,7 @@
             15490,
             15490,
             15490,
-            15490,
+            15450,
             15450,
             15450,
             15450,
@@ -5523,7 +5775,7 @@
             33990,
             33990,
             33990,
-            33990,
+            33950,
             33950,
             33950,
             33950,
@@ -5549,7 +5801,7 @@
             32990,
             32990,
             32990,
-            32990,
+            32950,
             32950,
             32950,
             32950,
@@ -5575,7 +5827,7 @@
             31990,
             31990,
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5601,7 +5853,7 @@
             27990,
             27990,
             27990,
-            27990,
+            27950,
             27950,
             27950,
             27950,
@@ -5627,7 +5879,7 @@
             26990,
             26990,
             26990,
-            26990,
+            26950,
             26950,
             26950,
             26950,
@@ -5653,7 +5905,7 @@
             10490,
             10490,
             10490,
-            10490,
+            10450,
             10450,
             10450,
             10450,
@@ -5679,7 +5931,7 @@
             10490,
             10490,
             10490,
-            10490,
+            10450,
             10450,
             10450,
             10450,
@@ -5705,7 +5957,7 @@
             9490,
             9490,
             9490,
-            9490,
+            9450,
             9450,
             9450,
             9450,
@@ -6551,8 +6803,8 @@
           "name": "ASUS TUF Gaming Radeon RX 6700 XT OC Edition 12GB GDDR6 Graphic Card",
           "brand": "ASUS",
           "category": "gpu",
-          "price": 99990,
-          "oldPrice": null,
+          "price": 102999,
+          "oldPrice": 99990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/asus-tuf-rx-6700-xt-price-in-pakistan-pakbyte-3.jpg?v=1796815805",
@@ -6569,7 +6821,7 @@
             99990,
             99990,
             99990,
-            99990
+            102999
           ]
         },
         {
@@ -8423,8 +8675,8 @@
           "name": "Gigabyte AORUS GeForce RTX 3060 Ti MASTER 8GB Graphics Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 104990,
-          "oldPrice": null,
+          "price": 102999,
+          "oldPrice": 104990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-RTX3060-Aorus-Elite-Master-8gb-Graphics-Card-Price-in-Pakistan-Pakbyte_1.jpg?v=1795696951",
@@ -8441,7 +8693,7 @@
             104990,
             104990,
             104990,
-            104990
+            102999
           ]
         },
         {
@@ -8475,8 +8727,8 @@
           "name": "Gigabyte GeForce RTX 2070 Gaming 8GB 3x Fan Graphics Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 74999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-GeForce-RTX-2070-GAMING-8G-Graphics-Card-Price-in-Pakistan-Pakbyte_1.webp?v=1795677583",
@@ -8493,7 +8745,7 @@
             74990,
             74990,
             74990,
-            74990
+            74999
           ]
         },
         {
@@ -8501,8 +8753,8 @@
           "name": "Gigabyte GeForce RTX 2070 WINDFORCE 2X Graphics Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 74999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-GeForce-RTX-2070-WINDFORCE-2X-Graphics-Card-Used-Price-in-Pakistan-Pakbyte_1.jpg?v=1795677248",
@@ -8519,7 +8771,7 @@
             74990,
             74990,
             74990,
-            74990
+            74999
           ]
         },
         {
@@ -8553,8 +8805,8 @@
           "name": "Colorful iGame GeForce GTX 1660 SUPER Ultra 6GB Graphics Card",
           "brand": "Colorful",
           "category": "gpu",
-          "price": 56990,
-          "oldPrice": null,
+          "price": 56999,
+          "oldPrice": 56990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Colorful-iGame-GeForce-GTX-1660-SUPER-Ultra-price-in-pakistan-pakbyte_1.webp?v=1795675433",
@@ -8571,7 +8823,7 @@
             56990,
             56990,
             56990,
-            56990
+            56999
           ]
         },
         {
@@ -8579,8 +8831,8 @@
           "name": "NVIDIA GeForce GTX 1660 SUPER 6GB GDDR6 Graphics Card",
           "brand": "NVIDIA",
           "category": "gpu",
-          "price": 55990,
-          "oldPrice": null,
+          "price": 55999,
+          "oldPrice": 55990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Nvidia-GTX1660S-Graphics-Card-Price-in-Pakistan-Pakbyte.jpg?v=1795674932",
@@ -8597,7 +8849,7 @@
             55990,
             55990,
             55990,
-            55990
+            55999
           ]
         },
         {
@@ -8605,8 +8857,8 @@
           "name": "GIGABYTE Radeon RX 9070 GAMING OC 16G Graphics Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 229999,
-          "oldPrice": null,
+          "price": 249999,
+          "oldPrice": 229999,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-radeon-rx-9070-gaming-oc-16g-graphics-card-price-in-pakistan-pakbyte_1.webp?v=1795604209",
@@ -8623,7 +8875,7 @@
             229999,
             229999,
             229999,
-            229999
+            249999
           ]
         },
         {
@@ -8685,7 +8937,7 @@
           "category": "monitor",
           "price": 45850,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-LED-GS27F2-EK-240Hz-FHD-IPS27-Price-in-Pakistan-Pakbyte_1.webp?v=1795587487",
           "url": "https://www.pakbyte.pk/products/gigabyte-gs27f2-ek-fhd-240hz-27in-ss-ips-gaming-monitor",
@@ -8813,8 +9065,8 @@
           "name": "Gigabyte A520M H ARGB DDR4 AMD AM4 microATX Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 19950,
-          "oldPrice": null,
+          "price": 19850,
+          "oldPrice": 19950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-a520m-h-argb-price-in-pakistan-pakbyte_1.webp?v=1795583998",
@@ -8831,7 +9083,7 @@
             19950,
             19950,
             19950,
-            19950
+            19850
           ]
         },
         {
@@ -9033,7 +9285,7 @@
             120490,
             120490,
             120490,
-            120490,
+            127949,
             127949,
             127949,
             127949,
@@ -14158,7 +14410,7 @@
             29999,
             29999,
             29999,
-            29999,
+            27499,
             27499,
             27499,
             27499
@@ -14207,7 +14459,7 @@
             28990,
             28990,
             28990,
-            28990,
+            29650,
             29650,
             29650,
             29650,
@@ -16027,7 +16279,7 @@
             12350,
             12350,
             12350,
-            12350,
+            15999,
             15999,
             15999,
             15999,
@@ -22917,7 +23169,7 @@
             97990,
             97990,
             97990,
-            97990,
+            97450,
             97450,
             97450,
             97450,
@@ -22969,7 +23221,7 @@
             81990,
             81990,
             81990,
-            81990,
+            81949,
             81949,
             81949,
             81949,
@@ -22995,7 +23247,7 @@
             24990,
             24990,
             24990,
-            24990,
+            26450,
             26450,
             26450,
             26450,
@@ -24127,9 +24379,9 @@
           "name": "MXG LX100 Monitor Lightbar with Wireless Controller",
           "brand": "MXG",
           "category": "monitor",
-          "price": 7990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 7900,
+          "oldPrice": 7990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-lx100-price-in-pakistan-pakbyte_2.webp?v=1782286535",
           "url": "https://www.pakbyte.pk/products/mxg-lx100-monitor-lightbar-with-wireless-controller",
@@ -24145,7 +24397,7 @@
             7990,
             7990,
             7990,
-            7990
+            7900
           ]
         },
         {
@@ -24153,9 +24405,9 @@
           "name": "MXG EMA-12W Economical Mechanical Spring Monitor Arm – White",
           "brand": "MXG",
           "category": "monitor",
-          "price": 7590,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 7500,
+          "oldPrice": 7590,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-ema-12w-economical-mechanical-spring-monitor-arm-white-price-in-pakistan-pakbyte_1.webp?v=1782285635",
           "url": "https://www.pakbyte.pk/products/mxg-ema-12w-economical-mechanical-spring-monitor-arm-white",
@@ -24171,7 +24423,7 @@
             7590,
             7590,
             7590,
-            7590
+            7500
           ]
         },
         {
@@ -24179,8 +24431,8 @@
           "name": "MXG EMA-24W Economical Mechanical Spring Dual Monitor Arm – White",
           "brand": "MXG",
           "category": "monitor",
-          "price": 9590,
-          "oldPrice": null,
+          "price": 9500,
+          "oldPrice": 9590,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-ema-24w-economical-mechanical-spring-dual-monitor-arm-price-in-pakistan-pakbyte_2.webp?v=1782285325",
@@ -24197,7 +24449,7 @@
             9590,
             9590,
             9590,
-            9590
+            9500
           ]
         },
         {
@@ -24205,8 +24457,8 @@
           "name": "MXG MS-01 Ergonomic Height Adjustable Monitor Stand Supports 17-inch to 34-inch Monitors",
           "brand": "MXG",
           "category": "monitor",
-          "price": 3790,
-          "oldPrice": null,
+          "price": 3700,
+          "oldPrice": 3790,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-ms-01-ergonomic-height-adjustable-monitor-price-in-pakistan-pakbyte_1.webp?v=1782284282",
@@ -24223,7 +24475,7 @@
             3790,
             3790,
             3790,
-            3790
+            3700
           ]
         },
         {
@@ -24257,8 +24509,8 @@
           "name": "MXG P27IU-4K - 60Hz 4K UHD IPS 27\" Professional Monitor",
           "brand": "MXG",
           "category": "monitor",
-          "price": 68390,
-          "oldPrice": null,
+          "price": 68350,
+          "oldPrice": 68390,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-p27iu-4k-professional-monitor-price-in-pakistan-pakbyte_1.jpg?v=1782279370",
@@ -24275,7 +24527,7 @@
             68390,
             68390,
             68390,
-            68390
+            68350
           ]
         },
         {
@@ -25739,8 +25991,8 @@
           "name": "ASUS ROG STRIX GeForce RTX 2070 8G GDDR6 Graphics Gaming Card",
           "brand": "ASUS",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 74999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ASUS-ROG-STRIX_-GeForce-RTX-2070-8G-GDDR6-_Graphics-Gaming_-Card-Price-in-Pakistan-Pakbyte_1.jpg?v=1780502415",
@@ -25757,7 +26009,7 @@
             74990,
             74990,
             74990,
-            74990
+            74999
           ]
         },
         {
@@ -25791,8 +26043,8 @@
           "name": "ASUS Dual GeForce RTX 2070 Graphics Card",
           "brand": "ASUS",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 74999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Asus-Dual-RTX-2070-Graphics-Card-Price-in-Pakistan-Pakbyte_1.webp?v=1780500847",
@@ -25809,7 +26061,7 @@
             74990,
             74990,
             74990,
-            74990
+            74999
           ]
         },
         {
@@ -25908,7 +26160,7 @@
             40990,
             40990,
             40990,
-            40990,
+            37849,
             37849,
             37849,
             37849,
@@ -28768,7 +29020,7 @@
             41790,
             41790,
             41790,
-            41790,
+            38450,
             38450,
             38450,
             38450,
@@ -28794,7 +29046,7 @@
             35790,
             35790,
             35790,
-            35790,
+            32449,
             32449,
             32449,
             32449,
@@ -30328,7 +30580,7 @@
             50990,
             50990,
             50990,
-            50990,
+            49750,
             49750,
             49750,
             49750,
@@ -30354,7 +30606,7 @@
             47990,
             47990,
             47990,
-            47990,
+            46750,
             46750,
             46750,
             46750,
@@ -30406,7 +30658,7 @@
             35990,
             35990,
             35990,
-            35990,
+            34750,
             34750,
             34750,
             34750,
@@ -30432,7 +30684,7 @@
             30990,
             30990,
             30990,
-            30990,
+            29750,
             29750,
             29750,
             29750,
@@ -35866,7 +36118,7 @@
             26990,
             26990,
             26990,
-            26990,
+            25750,
             25750,
             25750,
             25750,
@@ -35918,7 +36170,7 @@
             22990,
             22990,
             22990,
-            22990,
+            21750,
             21750,
             21750,
             21750,
@@ -36100,7 +36352,7 @@
             20990,
             20990,
             20990,
-            20990,
+            19750,
             19750,
             19750,
             19750,
@@ -37789,7 +38041,7 @@
             31490,
             31490,
             31490,
-            31490,
+            31350,
             31350,
             31350,
             31350,
@@ -37841,7 +38093,7 @@
             104990,
             104990,
             104990,
-            104990,
+            104949,
             104949,
             104949,
             104949,
@@ -44627,7 +44879,7 @@
             48490,
             48490,
             48490,
-            48490,
+            55949,
             55949,
             55949,
             55949,
@@ -46214,7 +46466,7 @@
             18790,
             18790,
             18790,
-            18790,
+            18750,
             18750,
             18750,
             18750,
@@ -46240,7 +46492,7 @@
             49790,
             49790,
             49790,
-            49790,
+            49750,
             49750,
             49750,
             49750,
@@ -46292,7 +46544,7 @@
             44790,
             44790,
             44790,
-            44790,
+            39750,
             39750,
             39750,
             39750,
@@ -46630,7 +46882,7 @@
             10790,
             10790,
             10790,
-            10790,
+            8749,
             8749,
             8749,
             8749,
@@ -46682,7 +46934,7 @@
             1290,
             1290,
             1290,
-            1290,
+            1449,
             1449,
             1449,
             1449,
@@ -46697,7 +46949,7 @@
           "category": "cooler",
           "price": 1930,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Cooler-Master-CryoFuze-7-4g-Thermal-Paste-Price-in-Pakistan-Pakbyte_1.jpg?v=1766394253",
           "url": "https://www.pakbyte.pk/products/cooler-master-cryofuze-7-4g-thermal-paste",
@@ -46708,7 +46960,7 @@
             2190,
             2190,
             2190,
-            2190,
+            1930,
             1930,
             1930,
             1930,
@@ -46734,7 +46986,7 @@
             22790,
             22790,
             22790,
-            22790,
+            14750,
             14750,
             14750,
             14750,
@@ -46760,7 +47012,7 @@
             22790,
             22790,
             22790,
-            22790,
+            14750,
             14750,
             14750,
             14750,
@@ -46879,7 +47131,7 @@
           "category": "keyboard",
           "price": 10990,
           "oldPrice": null,
-          "inStock": false,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-68-he-keyboard-price-in-pakistan-white-price-in-pakistan-pakbyte_2.webp?v=1766310758",
           "url": "https://www.pakbyte.pk/products/aula-hero-68-he-wired-mechanical-meteor-magnetic-switch-custom-keyboard-white",
@@ -49217,8 +49469,8 @@
           "name": "MXG G34WIC-65 34″ Nano IPS 165hz QHD (3440x1440) Ultrawide Curved Gaming Monitor",
           "brand": "MXG",
           "category": "monitor",
-          "price": 85990,
-          "oldPrice": null,
+          "price": 85850,
+          "oldPrice": 85990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-g34wic-65-price-in-pakistan-pakbyte_1.webp?v=1765974742",
@@ -49235,7 +49487,7 @@
             85990,
             85990,
             85990,
-            85990
+            85850
           ]
         },
         {
@@ -50530,7 +50782,7 @@
             53790,
             53790,
             53790,
-            53790,
+            47249,
             47249,
             47249,
             47249,
@@ -50556,7 +50808,7 @@
             46790,
             46790,
             46790,
-            46790,
+            38249,
             38249,
             38249,
             38249,
@@ -50582,7 +50834,7 @@
             24790,
             24790,
             24790,
-            24790,
+            23450,
             23450,
             23450,
             23450,
@@ -50608,7 +50860,7 @@
             20790,
             20790,
             20790,
-            20790,
+            19850,
             19850,
             19850,
             19850,
@@ -50634,7 +50886,7 @@
             24790,
             24790,
             24790,
-            24790,
+            23450,
             23450,
             23450,
             23450,
@@ -50660,7 +50912,7 @@
             20790,
             20790,
             20790,
-            20790,
+            19850,
             19850,
             19850,
             19850,
@@ -50790,7 +51042,7 @@
             36990,
             36990,
             36990,
-            36990,
+            35249,
             35249,
             35249,
             35249,
@@ -50894,7 +51146,7 @@
             20290,
             20290,
             20290,
-            20290,
+            20249,
             20249,
             20249,
             20249,
@@ -50972,7 +51224,7 @@
             5190,
             5190,
             5190,
-            5190,
+            4249,
             4249,
             4249,
             4249,
@@ -50998,7 +51250,7 @@
             8190,
             8190,
             8190,
-            8190,
+            6249,
             6249,
             6249,
             6249,
@@ -55339,7 +55591,7 @@
             67990,
             67990,
             67990,
-            67990,
+            67850,
             67850,
             67850,
             67850,
@@ -55365,7 +55617,7 @@
             54990,
             54990,
             54990,
-            54990,
+            58350,
             58350,
             58350,
             58350,
@@ -58590,7 +58842,7 @@
             99990,
             99990,
             99990,
-            99990,
+            87750,
             87750,
             87750,
             87750,
@@ -58694,7 +58946,7 @@
             51990,
             51990,
             51990,
-            51990,
+            47350,
             47350,
             47350,
             47350,
@@ -58720,7 +58972,7 @@
             37490,
             37490,
             37490,
-            37490,
+            34350,
             34350,
             34350,
             34350,
@@ -58772,7 +59024,7 @@
             57990,
             57990,
             57990,
-            57990,
+            54449,
             54449,
             54449,
             54449,
@@ -60903,7 +61155,7 @@
             60490,
             60490,
             60490,
-            60490,
+            67490,
             67490,
             67490,
             67490,
@@ -63685,7 +63937,7 @@
             49490,
             49490,
             49490,
-            49490,
+            58949,
             58949,
             58949,
             58949,
@@ -65649,9 +65901,9 @@
           "name": "Gigabyte RTX 3070 Gaming OC 8G Graphic Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 109990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 109999,
+          "oldPrice": 109990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-rtx-3070-gaming-oc-price-in-pakistan-pakbyte_1.jpg?v=1756114967",
           "url": "https://www.pakbyte.pk/products/gigabyte-rtx-3070-gaming-oc-8g-graphic-card",
@@ -65667,7 +65919,7 @@
             109990,
             109990,
             109990,
-            109990
+            109999
           ]
         },
         {
@@ -65701,8 +65953,8 @@
           "name": "MSI Ventus RTX 2070 8GB GDRR6 Graphic Card",
           "brand": "MSI",
           "category": "gpu",
-          "price": 74990,
-          "oldPrice": null,
+          "price": 74999,
+          "oldPrice": 74990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-ventus-rtx-2070-price-in-pakistan-pakbyte_1.jpg?v=1756114339",
@@ -65719,7 +65971,7 @@
             74990,
             74990,
             74990,
-            74990
+            74999
           ]
         },
         {
@@ -65779,8 +66031,8 @@
           "name": "Gigabyte GTX 1660 Super Gaming OC 6G Graphic Card",
           "brand": "Gigabyte",
           "category": "gpu",
-          "price": 56990,
-          "oldPrice": null,
+          "price": 56999,
+          "oldPrice": 56990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-gtx-1660-super-gaming-price-in-pakistan-pakbyte_2.jpg?v=1756113465",
@@ -65797,7 +66049,7 @@
             56990,
             56990,
             56990,
-            56990
+            56999
           ]
         },
         {
@@ -65805,8 +66057,8 @@
           "name": "MSI GTX 1660 Super Ventus XS 6GB GDDR6 Graphic Card",
           "brand": "MSI",
           "category": "gpu",
-          "price": 55990,
-          "oldPrice": null,
+          "price": 55999,
+          "oldPrice": 55990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-GeForce-GTX-1660-SUPER-VENTUS-XS-6GB-Graphic-Card-Price-in-Pakistan-pakbyte_1.jpg?v=1756113219",
@@ -65823,7 +66075,7 @@
             55990,
             55990,
             55990,
-            55990
+            55999
           ]
         },
         {
@@ -66949,8 +67201,8 @@
           "name": "MXG VMA-24P Heavy-Duty Dual Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 19990,
-          "oldPrice": null,
+          "price": 19900,
+          "oldPrice": 19990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-vma-24p-monitor-arm-price-in-pakistan-pakbyte_1.webp?v=1755319463",
@@ -66967,7 +67219,7 @@
             19990,
             19990,
             19990,
-            19990
+            19900
           ]
         },
         {
@@ -66975,8 +67227,8 @@
           "name": "MXG G27IQ-18 180hz 27\" IPS 2k HDR Gaming Monitor",
           "brand": "MXG",
           "category": "monitor",
-          "price": 53990,
-          "oldPrice": null,
+          "price": 53850,
+          "oldPrice": 53990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-g27iq-18-180hz-2k-gaming-monitor-price-in-pakistan-pakbyte_1.jpg?v=1755318140",
@@ -66993,7 +67245,7 @@
             53990,
             53990,
             53990,
-            53990
+            53850
           ]
         },
         {
@@ -67497,7 +67749,7 @@
           "category": "ram",
           "price": 74750,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-Z890-UD-WIFI6E-DDR5-Motherboard_1.jpg?v=1755275280",
           "url": "https://www.pakbyte.pk/products/gigabyte-z890-ud-wifi6e-ddr5-motherboard",
@@ -67549,7 +67801,7 @@
           "category": "ram",
           "price": 71850,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-x870-eagle-wifi7-motherboard-price-in-pakistan_1.jpg?v=1755274280",
           "url": "https://www.pakbyte.pk/products/gigabyte-x870-eagle-wifi7-amd-am5-atx-ddr5-lga-1718-motherboard",
@@ -74007,7 +74259,7 @@
             17999,
             17999,
             17999,
-            17999,
+            12999,
             12999,
             12999,
             12999,
@@ -80715,7 +80967,7 @@
             29490,
             29490,
             29490,
-            29490,
+            31350,
             31350,
             31350,
             31350,
@@ -88191,8 +88443,8 @@
           "name": "MXG PMA-12 Single Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 7990,
-          "oldPrice": null,
+          "price": 7900,
+          "oldPrice": 7990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-PMA-12-Pole-Mounted-Spring-Assisted-Single-Monitor-Arm-PakByte-Computers-25828485169219.jpg?v=1753672685",
@@ -88209,7 +88461,7 @@
             7990,
             7990,
             7990,
-            7990
+            7900
           ]
         },
         {
@@ -88217,9 +88469,9 @@
           "name": "MXG EMA-12 Single Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 7499,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 7400,
+          "oldPrice": 7499,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-EMA-12-Economical-Mechanical-Spring-Single-Monitor-Arm-PakByte-Computers-25828407738435.jpg?v=1753672698",
           "url": "https://www.pakbyte.pk/products/mxg-ema-12-economical-mechanical-spring-single-monitor-arm",
@@ -88235,7 +88487,7 @@
             7499,
             7499,
             7499,
-            7499
+            7400
           ]
         },
         {
@@ -88243,9 +88495,9 @@
           "name": "MXG EMA-24 Dual Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 10490,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 9400,
+          "oldPrice": 10490,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-EMA-24-Economical-Mechanical-Spring-Dual-Monitor-Arm-PakByte-Computers-25828376215619.jpg?v=1753672698",
           "url": "https://www.pakbyte.pk/products/mxg-ema-24-economical-mechanical-spring-dual-monitor-arm",
@@ -88261,7 +88513,7 @@
             10490,
             10490,
             10490,
-            10490
+            9400
           ]
         },
         {
@@ -94157,7 +94409,7 @@
             22990,
             22990,
             22990,
-            22990,
+            22850,
             22850,
             22850,
             22850,
@@ -104011,6 +104263,7 @@
             7190,
             7190,
             7190,
+            7190,
             7190
           ]
         },
@@ -105163,8 +105416,8 @@
           "name": "MXG HMA-12R Single Heavy Duty RGB Gaming Monitor Arm - Matte Gray",
           "brand": "MXG",
           "category": "monitor",
-          "price": 17990,
-          "oldPrice": null,
+          "price": 17900,
+          "oldPrice": 17990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-HMA-12R-Single-Heavy-Duty-RGB-Gaming-Monitor-Arm-Matte-Gray-PakByte-Computers-25251340877891.jpg?v=1753676673",
@@ -105181,7 +105434,7 @@
             17990,
             17990,
             17990,
-            17990
+            17900
           ]
         },
         {
@@ -105191,7 +105444,7 @@
           "category": "monitor",
           "price": 17450,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-HMA-12R-Single-Heavy-Duty-RGB-Gaming-Monitor-Arm-Matte-White-PakByte-Computers-25828579835971.jpg?v=1753676674",
           "url": "https://www.pakbyte.pk/products/mxg-hma-12r-single-heavy-duty-rgb-gaming-monitor-arm-matte-white",
@@ -105215,9 +105468,9 @@
           "name": "MXG BMA-24U Dual Monitor Arm with USB",
           "brand": "MXG",
           "category": "monitor",
-          "price": 13490,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 13900,
+          "oldPrice": 13490,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-BMA-24U-Dual-Aluminum-Spring-Assisted-Monitor-Arm-with-USB-PakByte-Computers-25251318005827.jpg?v=1753676713",
           "url": "https://www.pakbyte.pk/products/mxg-bma-24u-dual-aluminum-spring-assisted-monitor-arm-with-usb",
@@ -105233,7 +105486,7 @@
             13490,
             13490,
             13490,
-            13490
+            13900
           ]
         },
         {
@@ -106007,7 +106260,7 @@
             89990,
             89990,
             89990,
-            89990,
+            88990,
             88990,
             88990,
             88990,
@@ -109673,7 +109926,7 @@
             39990,
             39990,
             39990,
-            39990,
+            42350,
             42350,
             42350,
             42350,
@@ -109752,7 +110005,7 @@
             88999,
             88999,
             88999,
-            88999,
+            85949,
             85949,
             85949,
             85949,
@@ -109803,7 +110056,7 @@
             21490,
             21490,
             21490,
-            21490,
+            24350,
             24350,
             24350,
             24350,
@@ -109829,7 +110082,7 @@
             34990,
             34990,
             34990,
-            34990,
+            34450,
             34450,
             34450,
             34450,
@@ -109855,7 +110108,7 @@
             32490,
             32490,
             32490,
-            32490,
+            32350,
             32350,
             32350,
             32350,
@@ -109895,8 +110148,8 @@
           "name": "MSI GeForce RTX 3060 Ventus 2X OC 12GB Graphics Card",
           "brand": "MSI",
           "category": "gpu",
-          "price": 175850,
-          "oldPrice": null,
+          "price": 114999,
+          "oldPrice": 175850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MSI-GeForce-RTX-3060-Ventus-2X-OC-12GB-Graphics-Card-PakByte-Computers-25845999599683.jpg?v=1753677551",
@@ -109913,7 +110166,7 @@
             175850,
             175850,
             175850,
-            175850
+            114999
           ]
         },
         {
@@ -110493,8 +110746,8 @@
           "name": "MXG BMA-36 Triple Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 16450,
-          "oldPrice": null,
+          "price": 16400,
+          "oldPrice": 16450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-BMA-36-Triple-Aluminum-Spring-Assisted-Monitor-Arm-PakByte-Computers-24912341237827.jpg?v=1753677641",
@@ -110511,7 +110764,7 @@
             16450,
             16450,
             16450,
-            16450
+            16400
           ]
         },
         {
@@ -110519,9 +110772,9 @@
           "name": "MXG BMA-12U Single Monitor Arm with 3.0 USB Cable - Matte Black",
           "brand": "MXG",
           "category": "monitor",
-          "price": 9450,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 9400,
+          "oldPrice": 9450,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-BMA-12U-Single-Monitor-Premium-Aluminum-Spring-Assisted-With-3-0-USB-Cable-Monitor-Arm-Matte-Black-PakByte-Computers-24912313811011.jpg?v=1753677654",
           "url": "https://www.pakbyte.pk/products/mxg-bma-12u-single-monitor-premium-aluminum-spring-assisted-with-3-0-usb-cable-monitor-arm-matte-black",
@@ -110537,7 +110790,7 @@
             9450,
             9450,
             9450,
-            9450
+            9400
           ]
         },
         {
@@ -110571,8 +110824,8 @@
           "name": "MXG BMA-12P Single Steel Articulating Monitor Arm",
           "brand": "MXG",
           "category": "monitor",
-          "price": 4490,
-          "oldPrice": null,
+          "price": 4900,
+          "oldPrice": 4490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/MXG-BMA-12P-Single-Steel-Articulating-Monitor-Arm-PakByte-Computers-24912284942403.jpg?v=1753677654",
@@ -110589,7 +110842,7 @@
             4490,
             4490,
             4490,
-            4490
+            4900
           ]
         },
         {
@@ -112456,7 +112709,7 @@
             50790,
             50790,
             50790,
-            50790,
+            39750,
             39750,
             39750,
             39750,
@@ -112482,7 +112735,7 @@
             55790,
             55790,
             55790,
-            55790,
+            52750,
             52750,
             52750,
             52750,
@@ -123105,7 +123358,7 @@
           "category": "psu",
           "price": 27350,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/GIGABYTE-750W-80-Plus-Gold-Certified-Fully-Modular-Power-Supply-GP-UD750GM-PakByte-Computers-24397746733123.webp?v=1753679725",
           "url": "https://www.pakbyte.pk/products/gigabyte-750w-80-plus-gold-certified-fully-modular-power-supply-gp-ud750gm",
@@ -127991,8 +128244,8 @@
           "name": "Gigabyte Z790 D DDR4 Motherboard",
           "brand": "Gigabyte",
           "category": "ram",
-          "price": 63990,
-          "oldPrice": null,
+          "price": 67990,
+          "oldPrice": 63990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Gigabyte-Z790-D-DDR4-Motherboard-PakByte-Computers-24397659406403.webp?v=1753680435",
@@ -128009,7 +128262,7 @@
             63990,
             63990,
             63990,
-            63990
+            67990
           ]
         },
         {
@@ -140161,7 +140414,7 @@
           "category": "headset",
           "price": 7499,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Corsair-HS60-PRO-Surround-Gaming-Headset-Yellow-PakByte-Computers-24397347127363.jpg?v=1753682902",
           "url": "https://www.pakbyte.pk/products/corsair-hs60-pro-surround-gaming-headset-yellow",
@@ -146323,7 +146576,7 @@
           "category": "mouse",
           "price": 10990,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G502-HERO-High-Performance-Gaming-Mouse-PakByte-Computers-24396982845507.jpg?v=1753684298",
           "url": "https://www.pakbyte.pk/products/logitech-g502-hero-high-performance-gaming-mouse",
@@ -162263,6 +162516,7 @@
           "url": "https://rbtechngames.com/product/msi-pro-b650m-b-ddr5-am5-gaming-motherboard-used",
           "history": [
             23499,
+            23499,
             23499
           ]
         },
@@ -162280,6 +162534,7 @@
           "history": [
             39499,
             39499,
+            39499,
             39499
           ]
         },
@@ -162295,6 +162550,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2023/10/rbtech_asus_prime_B760M-A_wifi.png",
           "url": "https://rbtechngames.com/product/asus-prime-b760m-a-wifi-ddr5-m-atx-motherboard-used",
           "history": [
+            32499,
             32499,
             32499,
             32499
@@ -162316,6 +162572,7 @@
             16499,
             16499,
             16499,
+            16499,
             16499
           ]
         },
@@ -162331,6 +162588,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_gigabyte_x870e_aorus_elite_wifi7.webp",
           "url": "https://rbtechngames.com/product/gigabyte-x870e-aorus-elite-wifi7-atx-am5-ddr5-gaming-motherboard-open-box",
           "history": [
+            84999,
             84999,
             84999,
             84999,
@@ -162364,58 +162622,6 @@
             229999,
             229999,
             229999
-          ]
-        },
-        {
-          "id": "rbtechgames_67df3814",
-          "name": "Asus ROG Strix G16 2024 (G614JVR), Intel Core i9 14th Gen, 16GB RAM, 1TB SSD, RTX 4060, 16",
-          "brand": "ASUS",
-          "category": "gpu",
-          "price": 354999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_rog_strix_g16_2023_eclipse_grey_1.png",
-          "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2024-g614jvr-intel-core-i9-14th-gen-16gb-ram-1tb-ssd-rtx-4060-16-qhd-240hz-ips-display-volt-green-used",
-          "history": [
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999,
-            354999
-          ]
-        },
-        {
-          "id": "rbtechgames_ad4f7372",
-          "name": "Asus ROG Strix G16 2023 (G614JV-AS73), Intel Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 40",
-          "brand": "ASUS",
-          "category": "gpu",
-          "price": 339999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_rog_strix_g16_2023_eclipse_grey_1.png",
-          "url": "https://rbtechngames.com/product/asus-rog-strix-g16-2023-g614jv-as73-intel-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-4060-16-fhd-165hz-ips-display-eclipse-gray-used",
-          "history": [
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999,
-            339999
           ]
         },
         {
@@ -166099,7 +166305,7 @@
             42999,
             42999,
             42999,
-            42999,
+            39999,
             39999,
             39999,
             39999,
@@ -166758,32 +166964,6 @@
             69999,
             69999,
             69999
-          ]
-        },
-        {
-          "id": "rbtechgames_1155848f",
-          "name": "Dell Latitude 7430, Intel Core i7 12th Gen, 16GB RAM, 256GB SSD, 14&#8243; FHD IPS Touch D",
-          "brand": "Intel",
-          "category": "cpu",
-          "price": 104999,
-          "oldPrice": 109999,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/08/rbtech_dell_latitude_7430_titan_grey.webp",
-          "url": "https://rbtechngames.com/product/dell-latitude-7430-intel-core-i7-12th-gen-16gb-ram-256gb-ssd-14-fhd-ips-touch-display-titan-grey-used",
-          "history": [
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999,
-            104999
           ]
         },
         {
@@ -169098,32 +169278,6 @@
             10999,
             10999,
             10999
-          ]
-        },
-        {
-          "id": "rbtechgames_f26b1a3a",
-          "name": "Intel Core Ultra 9 285K Desktop Processor",
-          "brand": "Intel",
-          "category": "cpu",
-          "price": 142499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2025/11/rbtech_intel_core_ultra_9_285k.jpg",
-          "url": "https://rbtechngames.com/product/intel-core-ultra-9-285k-desktop-processor",
-          "history": [
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499,
-            142499
           ]
         },
         {
