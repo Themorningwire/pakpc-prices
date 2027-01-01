@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:34:08.031475+00:00",
+  "lastUpdated": "2027-01-01T23:16:38.937494+00:00",
   "shops": [
     {
       "id": "pakbyte",
@@ -8,6 +8,771 @@
       "city": "Karachi",
       "verified": true,
       "products": [
+        {
+          "id": "pakbyte_0913a2ef",
+          "name": "Aula MP-WFFM Extended Gaming Mouse Pad 700x300x2mm - Black",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 650,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mp-wffm-mouse-pad-700x300-price-in-pakistan-pakbyte-1.webp?v=1798842809",
+          "url": "https://www.pakbyte.pk/products/aula-mp-wffm-extended-gaming-mouse-pad-700x300x2mm-black",
+          "history": [
+            650
+          ]
+        },
+        {
+          "id": "pakbyte_b3fe9c76",
+          "name": "Aula A500 Tri-Mode Wireless Gaming Headset with ANC - White",
+          "brand": "Aula",
+          "category": "headset",
+          "price": 12450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a500-wireless-gaming-headset-anc-white-price-in-pakistan-pakbyte-1.webp?v=1798842808",
+          "url": "https://www.pakbyte.pk/products/aula-a500-tri-mode-wireless-gaming-headset-with-anc-white",
+          "history": [
+            12450
+          ]
+        },
+        {
+          "id": "pakbyte_a75f4ef5",
+          "name": "Aula A500 Tri-Mode Wireless Gaming Headset with ANC - Black",
+          "brand": "Aula",
+          "category": "headset",
+          "price": 12350,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a500-wireless-gaming-headset-anc-black-price-in-pakistan-pakbyte-1.jpg?v=1798842807",
+          "url": "https://www.pakbyte.pk/products/aula-a500-tri-mode-wireless-gaming-headset-with-anc-black",
+          "history": [
+            12350
+          ]
+        },
+        {
+          "id": "pakbyte_f5e0096e",
+          "name": "Aula S2022 Wired Full Size Mechanical Keyboard - Grey - Red Switch",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 4450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s2022-wired-mechanical-keyboard-grey-price-in-pakistan-pakbyte-1.webp?v=1798842755",
+          "url": "https://www.pakbyte.pk/products/aula-s2022-wired-full-size-mechanical-keyboard-grey-red-switch",
+          "history": [
+            4450
+          ]
+        },
+        {
+          "id": "pakbyte_6950cd7d",
+          "name": "Aula SC620 Tri-Mode Wireless Gaming Mouse - White",
+          "brand": "Aula",
+          "category": "mouse",
+          "price": 4650,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc620-wireless-gaming-mouse-white-price-in-pakistan-pakbyte-1.jpg?v=1798842753",
+          "url": "https://www.pakbyte.pk/products/aula-sc620-tri-mode-wireless-gaming-mouse-white",
+          "history": [
+            4650
+          ]
+        },
+        {
+          "id": "pakbyte_df4e97cf",
+          "name": "Aula F108 Wireless Mechanical Keyboard - Gradient Grey - LEOBOG Nimbus V3 Switch",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 16350,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f108-wireless-mechanical-keyboard-gradient-grey-price-in-pakistan-pakbyte-1.png?v=1798842753",
+          "url": "https://www.pakbyte.pk/products/aula-f108-wireless-mechanical-keyboard-gradient-grey-leobog-nimbus-v3-switch",
+          "history": [
+            16350
+          ]
+        },
+        {
+          "id": "pakbyte_504b5c99",
+          "name": "Aula F75 MAX Wireless Mechanical Keyboard - Black/Red - LEOBOG Reaper Switch",
+          "brand": "Aula",
+          "category": "keyboard",
+          "price": 14350,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-max-wireless-mechanical-keyboard-black-red-price-in-pakistan-pakbyte-1.png?v=1798842752",
+          "url": "https://www.pakbyte.pk/products/aula-f75-max-wireless-mechanical-keyboard-black-red-leobog-reaper-switch",
+          "history": [
+            14350
+          ]
+        },
+        {
+          "id": "pakbyte_029f2adb",
+          "name": "Moondrop CHU III IEM Wired Earbuds with in‑Ear Monitors - Black",
+          "brand": "Moondrop",
+          "category": "monitor",
+          "price": 8950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/moondrop-chu-iii-iem-wired-earbuds-black-price-in-pakistan-pakbyte-1.jpg?v=1798842310",
+          "url": "https://www.pakbyte.pk/products/moondrop-chu-iii-iem-wired-earbuds-with-in-ear-monitors-black",
+          "history": [
+            8950
+          ]
+        },
+        {
+          "id": "pakbyte_6a245cde",
+          "name": "KZ Vibe X USB-C Tactile Bass IEM Earphones with Mic - Black",
+          "brand": "KZ",
+          "category": "headset",
+          "price": 9450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/kz-vibe-x-usb-c-iem-earphones-black-price-in-pakistan-pakbyte-1.jpg?v=1798842308",
+          "url": "https://www.pakbyte.pk/products/kz-vibe-x-usb-c-tactile-bass-iem-earphones-with-mic-black",
+          "history": [
+            9450
+          ]
+        },
+        {
+          "id": "pakbyte_ba367e95",
+          "name": "E-Dragon Druk EDG-1035 Mid-Tower ATX Gaming Case",
+          "brand": "E-Dragon",
+          "category": "case",
+          "price": 8950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-druk-edg-1035-price-in-pakistan-pakbyte-1.jpg?v=1798841561",
+          "url": "https://www.pakbyte.pk/products/e-dragon-druk-edg-1035-mid-tower-atx-gaming-case",
+          "history": [
+            8950
+          ]
+        },
+        {
+          "id": "pakbyte_d0e34155",
+          "name": "Thunder TGS-850 850W 80 Plus Bronze ATX Power Supply",
+          "brand": "Thunder",
+          "category": "psu",
+          "price": 18950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-tgs-850-850w-price-in-pakistan-pakbyte-1.webp?v=1798841470",
+          "url": "https://www.pakbyte.pk/products/thunder-tgs-850-850w-80-plus-bronze-atx-power-supply",
+          "history": [
+            18950
+          ]
+        },
+        {
+          "id": "pakbyte_3d2cafd2",
+          "name": "E-Dragon Chinook EDC-1530 120mm ARGB 3-Fan Kit",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 3000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-chinook-edc-1530-price-in-pakistan-pakbyte-1.jpg?v=1798841471",
+          "url": "https://www.pakbyte.pk/products/e-dragon-chinook-edc-1530-120mm-argb-3-fan-kit",
+          "history": [
+            3000
+          ]
+        },
+        {
+          "id": "pakbyte_11f9c802",
+          "name": "E-Dragon Glow Air EDC-1071 120mm RGB Case Fan",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 600,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-glow-air-edc-1071-price-in-pakistan-pakbyte-1.jpg?v=1798841470",
+          "url": "https://www.pakbyte.pk/products/e-dragon-glow-air-edc-1071-120mm-rgb-case-fan",
+          "history": [
+            600
+          ]
+        },
+        {
+          "id": "pakbyte_dd8a0a1c",
+          "name": "E-Dragon Dragon Wave EDC-1026 RGB CPU Air Cooler",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 2449,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-dragon-wave-edc-1026-price-in-pakistan-pakbyte-1.webp?v=1798841467",
+          "url": "https://www.pakbyte.pk/products/e-dragon-dragon-wave-edc-1026-rgb-cpu-air-cooler",
+          "history": [
+            2449
+          ]
+        },
+        {
+          "id": "pakbyte_a61a0dc8",
+          "name": "E-Dragon Chillspike EDC-1512 4-Heatpipe RGB CPU Air Cooler",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 3449,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-chillspike-edc-1512-price-in-pakistan-pakbyte-1.webp?v=1798841466",
+          "url": "https://www.pakbyte.pk/products/e-dragon-chillspike-edc-1512-4-heatpipe-rgb-cpu-air-cooler",
+          "history": [
+            3449
+          ]
+        },
+        {
+          "id": "pakbyte_3b040cb9",
+          "name": "E-Dragon Casper ERC-240 240mm ARGB AIO Liquid CPU Cooler - Black",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 10000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-casper-erc-240-black-price-in-pakistan-pakbyte-1.webp?v=1798841466",
+          "url": "https://www.pakbyte.pk/products/e-dragon-casper-erc-240-240mm-argb-aio-liquid-cpu-cooler-black",
+          "history": [
+            10000
+          ]
+        },
+        {
+          "id": "pakbyte_d9e0d09e",
+          "name": "E-Dragon Mushu EDG-1611 Mid-Tower Gaming Case - Black",
+          "brand": "E-Dragon",
+          "category": "case",
+          "price": 14000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-mushu-edg-1611-black-price-in-pakistan-pakbyte-1.jpg?v=1798841418",
+          "url": "https://www.pakbyte.pk/products/e-dragon-mushu-edg-1611-mid-tower-gaming-case-black",
+          "history": [
+            14000
+          ]
+        },
+        {
+          "id": "pakbyte_ccf11932",
+          "name": "E-Dragon Light Fury EDG-1116 Mid-Tower Gaming Case with 3 ARGB Fans - Black",
+          "brand": "E-Dragon",
+          "category": "cooler",
+          "price": 7920,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-light-fury-edg-1116-black-price-in-pakistan-pakbyte-1.webp?v=1798841413",
+          "url": "https://www.pakbyte.pk/products/e-dragon-light-fury-edg-1116-mid-tower-gaming-case-with-3-argb-fans-black",
+          "history": [
+            7920
+          ]
+        },
+        {
+          "id": "pakbyte_461f6266",
+          "name": "Thunder Battle Station V2 TGC-666 Panoramic Dual-Chamber Gaming Case with 4 ARGB Infinity ",
+          "brand": "Thunder",
+          "category": "ram",
+          "price": 18450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-battle-station-v2-tgc-666-black-price-in-pakistan-pakbyte-1.jpg?v=1798841412",
+          "url": "https://www.pakbyte.pk/products/thunder-battle-station-v2-tgc-666-panoramic-dual-chamber-gaming-case-with-4-argb-infinity-fans-black",
+          "history": [
+            18450
+          ]
+        },
+        {
+          "id": "pakbyte_cfad4d20",
+          "name": "Thunder Swagger TGC-2007 Gaming Case with 5.2-inch LCD Display and ARGB Fans - Black",
+          "brand": "Thunder",
+          "category": "monitor",
+          "price": 20449,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-swagger-tgc-2007-black-price-in-pakistan-pakbyte-1.webp?v=1798841410",
+          "url": "https://www.pakbyte.pk/products/thunder-swagger-tgc-2007-gaming-case-with-5-2-inch-lcd-display-and-argb-fans-black",
+          "history": [
+            20449
+          ]
+        },
+        {
+          "id": "pakbyte_65a85505",
+          "name": "Thunder Pluton TGC-2043 ARGB Gaming Case - Black",
+          "brand": "Thunder",
+          "category": "case",
+          "price": 18449,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-pluton-tgc-2043-black-price-in-pakistan-pakbyte-1.jpg?v=1798841409",
+          "url": "https://www.pakbyte.pk/products/thunder-pluton-tgc-2043-argb-gaming-case-black",
+          "history": [
+            18449
+          ]
+        },
+        {
+          "id": "pakbyte_70fce901",
+          "name": "Thunder Halberd TGC-2241 ATX Gaming Case with 3 ARGB Infinity Fans - Black",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 11200,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-halberd-tgc-2241-black-price-in-pakistan-pakbyte-1.webp?v=1798841408",
+          "url": "https://www.pakbyte.pk/products/thunder-halberd-tgc-2241-atx-gaming-case-with-3-argb-infinity-fans-black",
+          "history": [
+            11200
+          ]
+        },
+        {
+          "id": "pakbyte_59d0ac62",
+          "name": "E-Dragon Light Fury EDG-1116 Mid-Tower Gaming Case - White",
+          "brand": "E-Dragon",
+          "category": "case",
+          "price": 8160,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-light-fury-edg-1116-white-price-in-pakistan-pakbyte-1.webp?v=1798841492",
+          "url": "https://www.pakbyte.pk/products/e-dragon-light-fury-edg-1116-mid-tower-gaming-case-white",
+          "history": [
+            8160
+          ]
+        },
+        {
+          "id": "pakbyte_9ffd4856",
+          "name": "Thunder Polaris TRC-DG240I 240mm AIO Liquid CPU Cooler - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 14000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-polaris-trc-dg240i-white-price-in-pakistan-pakbyte-1.webp?v=1798841492",
+          "url": "https://www.pakbyte.pk/products/thunder-polaris-trc-dg240i-240mm-aio-liquid-cpu-cooler-white",
+          "history": [
+            14000
+          ]
+        },
+        {
+          "id": "pakbyte_c63ea17c",
+          "name": "Thunder Bora TRC-360 360mm AIO Liquid CPU Cooler - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 15350,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-bora-trc-360-white-price-in-pakistan-pakbyte-1.jpg?v=1798841493",
+          "url": "https://www.pakbyte.pk/products/thunder-bora-trc-360-360mm-aio-liquid-cpu-cooler-white",
+          "history": [
+            15350
+          ]
+        },
+        {
+          "id": "pakbyte_e2f8c872",
+          "name": "Thunder TM-711 Dual Hydraulic Monitor Arm - Up to 9kg per Arm",
+          "brand": "Thunder",
+          "category": "monitor",
+          "price": 11800,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-tm-711-dual-monitor-arm-price-in-pakistan-pakbyte-1.jpg?v=1798839789",
+          "url": "https://www.pakbyte.pk/products/thunder-tm-711-dual-hydraulic-monitor-arm-up-to-9kg-per-arm",
+          "history": [
+            11800
+          ]
+        },
+        {
+          "id": "pakbyte_f20b5c7e",
+          "name": "Thunder TM-702 Single Hydraulic Monitor Arm - Up to 9kg",
+          "brand": "Thunder",
+          "category": "monitor",
+          "price": 6600,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-tm-702-monitor-arm-price-in-pakistan-pakbyte-1.jpg?v=1798839787",
+          "url": "https://www.pakbyte.pk/products/thunder-tm-702-single-hydraulic-monitor-arm-up-to-9kg",
+          "history": [
+            6600
+          ]
+        },
+        {
+          "id": "pakbyte_131f14ab",
+          "name": "E-Dragon Draco 600W ATX Power Supply",
+          "brand": "E-Dragon",
+          "category": "psu",
+          "price": 8950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-draco-600w-price-in-pakistan-pakbyte-1.png?v=1798839786",
+          "url": "https://www.pakbyte.pk/products/e-dragon-draco-600w-atx-power-supply",
+          "history": [
+            8950
+          ]
+        },
+        {
+          "id": "pakbyte_04da8ee0",
+          "name": "Thunder Marin TCS-i36 120mm ARGB Infinity 3-Fan Kit - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 3480,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-marin-tcs-i36-white-price-in-pakistan-pakbyte-1.jpg?v=1798839786",
+          "url": "https://www.pakbyte.pk/products/thunder-marin-tcs-i36-120mm-argb-infinity-3-fan-kit-white",
+          "history": [
+            3480
+          ]
+        },
+        {
+          "id": "pakbyte_6e586022",
+          "name": "Thunder Flurry TCS-i27 120mm ARGB Infinity 3-Fan Kit - Black",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 3960,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-flurry-tcs-i27-black-price-in-pakistan-pakbyte-1.webp?v=1798839784",
+          "url": "https://www.pakbyte.pk/products/thunder-flurry-tcs-i27-120mm-argb-infinity-3-fan-kit-black",
+          "history": [
+            3960
+          ]
+        },
+        {
+          "id": "pakbyte_4ae3a00e",
+          "name": "Thunder Zyler TAC-1017 ARGB CPU Air Cooler",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 3350,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-zyler-tac-1017-price-in-pakistan-pakbyte-1.webp?v=1798839784",
+          "url": "https://www.pakbyte.pk/products/thunder-zyler-tac-1017-argb-cpu-air-cooler",
+          "history": [
+            3350
+          ]
+        },
+        {
+          "id": "pakbyte_1d88042f",
+          "name": "Thunder Polaris TRC-DG240I 240mm AIO Liquid CPU Cooler - Black",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 13000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-polaris-trc-dg240i-black-price-in-pakistan-pakbyte-1.png?v=1798839782",
+          "url": "https://www.pakbyte.pk/products/thunder-polaris-trc-dg240i-240mm-aio-liquid-cpu-cooler-black",
+          "history": [
+            13000
+          ]
+        },
+        {
+          "id": "pakbyte_6d37d545",
+          "name": "Thunder Mistral TRC-240 240mm AIO Liquid CPU Cooler - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 12000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-mistral-trc-240-white-price-in-pakistan-pakbyte-1.jpg?v=1798840168",
+          "url": "https://www.pakbyte.pk/products/thunder-mistral-trc-240-240mm-aio-liquid-cpu-cooler-white",
+          "history": [
+            12000
+          ]
+        },
+        {
+          "id": "pakbyte_98a4f26a",
+          "name": "Thunder Mistral TRC-240 240mm AIO Liquid CPU Cooler - Black",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 10900,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-mistral-trc-240-black-price-in-pakistan-pakbyte-2.png?v=1798839780",
+          "url": "https://www.pakbyte.pk/products/thunder-mistral-trc-240-240mm-aio-liquid-cpu-cooler-black",
+          "history": [
+            10900
+          ]
+        },
+        {
+          "id": "pakbyte_e4c8cfe1",
+          "name": "Thunder Piren TCC-117 RGB CPU Air Cooler",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 1949,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-piren-tcc-117-price-in-pakistan-pakbyte-1.png?v=1798839697",
+          "url": "https://www.pakbyte.pk/products/thunder-piren-tcc-117-rgb-cpu-air-cooler",
+          "history": [
+            1949
+          ]
+        },
+        {
+          "id": "pakbyte_e206e1ae",
+          "name": "Thunder Jezebel TRC-DG360I 360mm AIO Liquid CPU Cooler with Temperature Display - Black",
+          "brand": "Thunder",
+          "category": "monitor",
+          "price": 16000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-jezebel-trc-dg360i-black-price-in-pakistan-pakbyte-1.png?v=1798839695",
+          "url": "https://www.pakbyte.pk/products/thunder-jezebel-trc-dg360i-360mm-aio-liquid-cpu-cooler-with-temperature-display-black",
+          "history": [
+            16000
+          ]
+        },
+        {
+          "id": "pakbyte_4c8b5b46",
+          "name": "Thunder Jett TCC-DG120 ARGB CPU Air Cooler with Temperature Display",
+          "brand": "Thunder",
+          "category": "monitor",
+          "price": 5449,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-jett-tcc-dg120-price-in-pakistan-pakbyte-1.webp?v=1798839694",
+          "url": "https://www.pakbyte.pk/products/thunder-jett-tcc-dg120-argb-cpu-air-cooler-with-temperature-display",
+          "history": [
+            5449
+          ]
+        },
+        {
+          "id": "pakbyte_5c2fc049",
+          "name": "Thunder Hurricane TRC-DG360IL 360mm ARGB AIO Liquid CPU Cooler - Black",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 17000,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-hurricane-trc-dg360il-black-price-in-pakistan-pakbyte-1.jpg?v=1798839693",
+          "url": "https://www.pakbyte.pk/products/thunder-hurricane-trc-dg360il-360mm-argb-aio-liquid-cpu-cooler-black",
+          "history": [
+            17000
+          ]
+        },
+        {
+          "id": "pakbyte_547bd58e",
+          "name": "Thunder Cyclone TAC-120 Dual-Fan ARGB CPU Air Cooler",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 4949,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-cyclone-tac-120-price-in-pakistan-pakbyte-1.png?v=1798839692",
+          "url": "https://www.pakbyte.pk/products/thunder-cyclone-tac-120-dual-fan-argb-cpu-air-cooler",
+          "history": [
+            4949
+          ]
+        },
+        {
+          "id": "pakbyte_93a08039",
+          "name": "Thunder Arctic TRC-DG120I 120mm ARGB AIO Liquid CPU Cooler - Black",
+          "brand": "Arctic",
+          "category": "cooler",
+          "price": 9500,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-arctic-trc-dg120i-black-price-in-pakistan-pakbyte-1.jpg?v=1798839690",
+          "url": "https://www.pakbyte.pk/products/thunder-arctic-trc-dg120i-120mm-argb-aio-liquid-cpu-cooler-black",
+          "history": [
+            9500
+          ]
+        },
+        {
+          "id": "pakbyte_4176a048",
+          "name": "E-Dragon Hydra EDG-1089 Mid-Tower ATX Case with Tempered Glass",
+          "brand": "E-Dragon",
+          "category": "case",
+          "price": 7950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-hydra-edg-1089-price-in-pakistan-pakbyte-1.webp?v=1798839626",
+          "url": "https://www.pakbyte.pk/products/e-dragon-hydra-edg-1089-mid-tower-atx-case-with-tempered-glass",
+          "history": [
+            7950
+          ]
+        },
+        {
+          "id": "pakbyte_1668c1bf",
+          "name": "E-Dragon Belindo EDG-1602 Micro-ATX Gaming Case - Black",
+          "brand": "E-Dragon",
+          "category": "case",
+          "price": 7450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/e-dragon-belindo-edg-1602-black-price-in-pakistan-pakbyte-1.webp?v=1798839624",
+          "url": "https://www.pakbyte.pk/products/e-dragon-belindo-edg-1602-micro-atx-gaming-case-black",
+          "history": [
+            7450
+          ]
+        },
+        {
+          "id": "pakbyte_d1f0c6ec",
+          "name": "Thunder X-Star TGS-621 ATX Gaming Case with 3 ARGB Fans",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 11800,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-x-star-tgs-621-price-in-pakistan-pakbyte-1.webp?v=1798839623",
+          "url": "https://www.pakbyte.pk/products/thunder-x-star-tgs-621-atx-gaming-case-with-3-argb-fans",
+          "history": [
+            11800
+          ]
+        },
+        {
+          "id": "pakbyte_37a31d8c",
+          "name": "Thunder Tizona TGS-1233 ATX Gaming Case with 4 ARGB Fans",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 14800,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-tizona-tgs-1233-price-in-pakistan-pakbyte-1.webp?v=1798839621",
+          "url": "https://www.pakbyte.pk/products/thunder-tizona-tgs-1233-atx-gaming-case-with-4-argb-fans",
+          "history": [
+            14800
+          ]
+        },
+        {
+          "id": "pakbyte_e57bd32c",
+          "name": "Thunder Spartan V2 TGC-2142 Panoramic ATX Gaming Case with 4 ARGB Infinity Fans - Black",
+          "brand": "Thunder",
+          "category": "ram",
+          "price": 14750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-spartan-v2-tgc-2142-black-price-in-pakistan-pakbyte-1.jpg?v=1798839568",
+          "url": "https://www.pakbyte.pk/products/thunder-spartan-v2-tgc-2142-panoramic-atx-gaming-case-with-4-argb-infinity-fans-black",
+          "history": [
+            14750
+          ]
+        },
+        {
+          "id": "pakbyte_b5ad34dd",
+          "name": "Thunder Saber TGC-1008 ATX Gaming Case with 3 ARGB Fans - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 10700,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-saber-tgc-1008-white-price-in-pakistan-pakbyte-1.png?v=1798840167",
+          "url": "https://www.pakbyte.pk/products/thunder-saber-tgc-1008-atx-gaming-case-with-3-argb-fans-white",
+          "history": [
+            10700
+          ]
+        },
+        {
+          "id": "pakbyte_c8d9a6ba",
+          "name": "Thunder Rogue TGC-657 Panoramic ATX Gaming Case - White",
+          "brand": "Thunder",
+          "category": "ram",
+          "price": 34949,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-rogue-tgc-657-white-price-in-pakistan-pakbyte-1.png?v=1798839565",
+          "url": "https://www.pakbyte.pk/products/thunder-rogue-tgc-657-panoramic-atx-gaming-case-white",
+          "history": [
+            34949
+          ]
+        },
+        {
+          "id": "pakbyte_0b7256c2",
+          "name": "Thunder Nova TGC-1017 ATX Gaming Case with ARGB Infinity Fans - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 13950,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-nova-tgc-1017-white-price-in-pakistan-pakbyte-1.webp?v=1798839564",
+          "url": "https://www.pakbyte.pk/products/thunder-nova-tgc-1017-atx-gaming-case-with-argb-infinity-fans-white",
+          "history": [
+            13950
+          ]
+        },
+        {
+          "id": "pakbyte_8fe304df",
+          "name": "Thunder Carbon TGC-639 Mid-Tower Gaming Case - White",
+          "brand": "Thunder",
+          "category": "case",
+          "price": 32450,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-carbon-tgc-639-white-price-in-pakistan-pakbyte-1.png?v=1798839563",
+          "url": "https://www.pakbyte.pk/products/thunder-carbon-tgc-639-mid-tower-gaming-case-white",
+          "history": [
+            32450
+          ]
+        },
+        {
+          "id": "pakbyte_c2820536",
+          "name": "Thunder Battle Station V2 TGC-666 Panoramic Dual-Chamber Gaming Case with 4 ARGB Infinity ",
+          "brand": "Thunder",
+          "category": "ram",
+          "price": 18750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-battle-station-v2-tgc-666-white-price-in-pakistan-pakbyte-1.jpg?v=1798839561",
+          "url": "https://www.pakbyte.pk/products/thunder-battle-station-v2-tgc-666-panoramic-dual-chamber-gaming-case-with-4-argb-infinity-fans-white",
+          "history": [
+            18750
+          ]
+        },
+        {
+          "id": "pakbyte_010a6005",
+          "name": "Thunder Battle Station TGC-666 Dual-Chamber ATX Gaming Case with 4 ARGB Fans - White",
+          "brand": "Thunder",
+          "category": "cooler",
+          "price": 15750,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/thunder-battle-station-tgc-666-white-price-in-pakistan-pakbyte-1.png?v=1798839493",
+          "url": "https://www.pakbyte.pk/products/thunder-battle-station-tgc-666-dual-chamber-atx-gaming-case-with-4-argb-fans-white",
+          "history": [
+            15750
+          ]
+        },
         {
           "id": "pakbyte_8b842d46",
           "name": "ZOTAC GeForce RTX 4070 Trinity OC White (Moon White) 12GB GDDR6X Graphics Card",
@@ -20,6 +785,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/zotac-rtx-4070-trinity-oc-white-12gb-price-in-pakistan-pakbyte-1.jpg?v=1798715483",
           "url": "https://www.pakbyte.pk/products/zotac-geforce-rtx-4070-trinity-oc-white-moon-white-12gb-gddr6x-graphics-card",
           "history": [
+            189999,
             189999,
             189999,
             189999,
@@ -41,6 +807,7 @@
             64999,
             64999,
             64999,
+            64999,
             64999
           ]
         },
@@ -56,6 +823,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/zotac-rtx-2060-oc-ha-6gb-price-in-pakistan-pakbyte-1_833fa1ce-da3f-4bc8-9076-197843c741eb.jpg?v=1798715386",
           "url": "https://www.pakbyte.pk/products/zotac-geforce-rtx-2060-oc-ha-6gb-gddr6-triple-fan-graphics-card",
           "history": [
+            64999,
             64999,
             64999,
             64999,
@@ -77,6 +845,7 @@
             229999,
             229999,
             229999,
+            229999,
             229999
           ]
         },
@@ -92,6 +861,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/galax-rtx-3060-ti-ex-1-click-oc-8gb-price-in-pakistan-pakbyte-1_8236aae4-aac7-4831-914d-d70aff7ac6e0.jpg?v=1798715168",
           "url": "https://www.pakbyte.pk/products/galax-geforce-rtx-3060-ti-ex-1-click-oc-8gb-gddr6-graphics-card",
           "history": [
+            97999,
             97999,
             97999,
             97999,
@@ -113,6 +883,7 @@
             99999,
             99999,
             99999,
+            99999,
             99999
           ]
         },
@@ -128,6 +899,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-3080-suprim-x-10gb-price-in-pakistan-pakbyte-1.webp?v=1798715069",
           "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-3080-suprim-x-10gb-gddr6x-graphics-card",
           "history": [
+            159999,
             159999,
             159999,
             159999,
@@ -149,6 +921,7 @@
             154999,
             154999,
             154999,
+            154999,
             154999
           ]
         },
@@ -164,6 +937,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-rtx-3070-ventus-3x-oc-8gb-price-in-pakistan-pakbyte-1.webp?v=1798715017",
           "url": "https://www.pakbyte.pk/products/msi-geforce-rtx-3070-ventus-3x-oc-8gb-gddr6-graphics-card",
           "history": [
+            109999,
             109999,
             109999,
             109999,
@@ -185,6 +959,7 @@
             99999,
             99999,
             99999,
+            99999,
             99999
           ]
         },
@@ -200,6 +975,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-sma-12uc-monitor-arm-space-grey-price-in-pakistan-pakbyte-1.webp?v=1798714993",
           "url": "https://www.pakbyte.pk/products/mxg-sma-12uc-mechanical-spring-monitor-arm-with-usb-a-usb-c-space-grey",
           "history": [
+            10900,
             10900,
             10900,
             10900,
@@ -221,6 +997,7 @@
             10900,
             10900,
             10900,
+            10900,
             10900
           ]
         },
@@ -236,6 +1013,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/mxg-sma-12uc-monitor-arm-white-price-in-pakistan-pakbyte-1.webp?v=1798714991",
           "url": "https://www.pakbyte.pk/products/mxg-sma-12uc-mechanical-spring-monitor-arm-with-usb-a-usb-c-white",
           "history": [
+            10900,
             10900,
             10900,
             10900,
@@ -257,6 +1035,7 @@
             2900,
             2900,
             2900,
+            2900,
             2900
           ]
         },
@@ -275,6 +1054,7 @@
             2900,
             2900,
             2900,
+            2900,
             2900
           ]
         },
@@ -290,6 +1070,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/astro-agc-u31a-atx-gaming-pc-case-price-in-pakistan-pakbyte-1.png?v=1798558336",
           "url": "https://www.pakbyte.pk/products/astro-agc-u31a-atx-gaming-pc-case",
           "history": [
+            14750,
             14750,
             14750,
             14750,
@@ -321,6 +1102,7 @@
             12750,
             12750,
             12750,
+            12750,
             12750
           ]
         },
@@ -336,6 +1118,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558333",
           "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-240-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            12749,
             12749,
             12749,
             12749,
@@ -367,6 +1150,7 @@
             11749,
             11749,
             11749,
+            11749,
             11749
           ]
         },
@@ -382,6 +1166,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white-price-in-pakistan-pakbyte-1.png?v=1798558274",
           "url": "https://www.pakbyte.pk/products/cooler-master-eliteliquid-360-argb-aio-liquid-cpu-cooler-white",
           "history": [
+            16749,
             16749,
             16749,
             16749,
@@ -413,6 +1198,7 @@
             43750,
             43750,
             43750,
+            43750,
             43750
           ]
         },
@@ -428,6 +1214,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/koorui-e2712k-27-inch-va-144hz-monitor-price-in-pakistan-pakbyte-1.jpg?v=1798558271",
           "url": "https://www.pakbyte.pk/products/koorui-e2712k-27-inch-va-144hz-monitor",
           "history": [
+            34749,
             34749,
             34749,
             34749,
@@ -459,6 +1246,7 @@
             30750,
             30750,
             30750,
+            30750,
             30750
           ]
         },
@@ -474,6 +1262,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/antec-vortex-view-360-aio-liquid-cooler-price-in-pakistan-pakbyte-1.jpg?v=1798554830",
           "url": "https://www.pakbyte.pk/products/antec-vortex-view-360-argb-aio-liquid-cpu-cooler-with-5-inch-display",
           "history": [
+            39950,
             39950,
             39950,
             39950,
@@ -507,6 +1296,7 @@
             8950,
             8950,
             8950,
+            8950,
             8950
           ]
         },
@@ -522,6 +1312,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-z890-gaming-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554828",
           "url": "https://www.pakbyte.pk/products/msi-z890-gaming-wifi-6e-ddr5-intel-lga-1851-atx-motherboard",
           "history": [
+            87500,
             87500,
             87500,
             87500,
@@ -555,6 +1346,7 @@
             87450,
             87450,
             87450,
+            87450,
             87450
           ]
         },
@@ -570,6 +1362,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-z790-a-wifi-ii-price-in-pakistan-pakbyte-1.webp?v=1798554779",
           "url": "https://www.pakbyte.pk/products/msi-pro-z790-a-wifi-ii-ddr5-intel-lga-1700-atx-motherboard",
           "history": [
+            84950,
             84950,
             84950,
             84950,
@@ -603,6 +1396,7 @@
             58450,
             58450,
             58450,
+            58450,
             58450
           ]
         },
@@ -618,6 +1412,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b760m-gaming-plus-wifi-ddr4-price-in-pakistan-pakbyte-1.webp?v=1798554730",
           "url": "https://www.pakbyte.pk/products/msi-b760m-gaming-plus-wifi-ddr4-intel-lga-1700-micro-atx-motherboard",
           "history": [
+            55450,
             55450,
             55450,
             55450,
@@ -651,6 +1446,7 @@
             25450,
             25450,
             25450,
+            25450,
             25450
           ]
         },
@@ -666,6 +1462,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-plus-max-wifi-white-price-in-pakistan-pakbyte-1.webp?v=1798554728",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-plus-max-wifi-ddr5-amd-am5-atx-motherboard-white",
           "history": [
+            114950,
             114950,
             114950,
             114950,
@@ -699,6 +1496,7 @@
             94850,
             94850,
             94850,
+            94850,
             94850
           ]
         },
@@ -714,6 +1512,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b850-s-evo-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554669",
           "url": "https://www.pakbyte.pk/products/msi-pro-b850-s-evo-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            64850,
             64850,
             64850,
             64850,
@@ -747,6 +1546,7 @@
             48950,
             48950,
             48950,
+            48950,
             48950
           ]
         },
@@ -762,6 +1562,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-b550-gaming-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554667",
           "url": "https://www.pakbyte.pk/products/msi-b550-gaming-ddr4-amd-am4-atx-motherboard",
           "history": [
+            45950,
             45950,
             45950,
             45950,
@@ -795,6 +1596,7 @@
             43450,
             43450,
             43450,
+            43450,
             43450
           ]
         },
@@ -810,6 +1612,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550-s-am4-atx-price-in-pakistan-pakbyte-1.webp?v=1798554617",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550-s-ddr4-amd-am4-atx-motherboard",
           "history": [
+            38949,
             38949,
             38949,
             38949,
@@ -843,6 +1646,7 @@
             39949,
             39949,
             39949,
+            39949,
             39949
           ]
         },
@@ -858,6 +1662,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-pro-b550m-p-wifi-6e-price-in-pakistan-pakbyte-1.webp?v=1798554615",
           "url": "https://www.pakbyte.pk/products/msi-pro-b550m-p-wifi-6e-ddr4-amd-am4-micro-atx-motherboard",
           "history": [
+            37950,
             37950,
             37950,
             37950,
@@ -891,6 +1696,7 @@
             34950,
             34950,
             34950,
+            34950,
             34950
           ]
         },
@@ -906,6 +1712,7 @@
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/msi-mag-x870e-gaming-max-wifi-price-in-pakistan-pakbyte-1.webp?v=1798554562",
           "url": "https://www.pakbyte.pk/products/msi-mag-x870e-gaming-max-wifi-ddr5-amd-am5-atx-motherboard",
           "history": [
+            112350,
             112350,
             112350,
             112350,
@@ -1287,8 +2094,8 @@
           "name": "Aula F75 HE Hall Effect Tri-Mode Gaming Keyboard - Glacier Blue - Dragon King Magnetic Swi",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13450,
-          "oldPrice": null,
+          "price": 12550,
+          "oldPrice": 13450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-he-hall-effect-gaming-keyboard-glacier-blue-dragon-king-price-in-pakistan-pakbyte-1.jpg?v=1797851466",
@@ -1305,7 +2112,7 @@
             13450,
             13450,
             13450,
-            13450
+            12550
           ]
         },
         {
@@ -1405,7 +2212,7 @@
             74990,
             74990,
             74990,
-            74990,
+            73999,
             73999,
             73999,
             73999,
@@ -4617,7 +5424,7 @@
           "category": "case",
           "price": 23350,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/lian-li-o11-vision-m-matx-pc-case-white-price-in-pakistan-pakbyte-01.jpg?v=1797797798",
           "url": "https://www.pakbyte.pk/products/lian-li-o11-vision-m-matx-pc-case-white",
@@ -5014,7 +5821,7 @@
           "history": [
             18790,
             18790,
-            18790,
+            18249,
             18249,
             18249,
             18249,
@@ -5040,7 +5847,7 @@
           "history": [
             16290,
             16290,
-            16290,
+            15850,
             15850,
             15850,
             15850,
@@ -5066,7 +5873,7 @@
           "history": [
             20790,
             20790,
-            20790,
+            20249,
             20249,
             20249,
             20249,
@@ -5092,7 +5899,7 @@
           "history": [
             20790,
             20790,
-            20790,
+            20249,
             20249,
             20249,
             20249,
@@ -5118,7 +5925,7 @@
           "history": [
             21290,
             21290,
-            21290,
+            21249,
             21249,
             21249,
             21249,
@@ -5144,7 +5951,7 @@
           "history": [
             21290,
             21290,
-            21290,
+            21249,
             21249,
             21249,
             21249,
@@ -5175,7 +5982,7 @@
             15990,
             15990,
             15990,
-            15990,
+            15900,
             15900,
             15900,
             15900,
@@ -5201,7 +6008,7 @@
             9990,
             9990,
             9990,
-            9990,
+            9900,
             9900,
             9900,
             9900,
@@ -5247,7 +6054,7 @@
           "url": "https://www.pakbyte.pk/products/antec-luna-360-argb-aio-liquid-cpu-cooler-black",
           "history": [
             18990,
-            18990,
+            18950,
             18950,
             18950,
             18950,
@@ -5299,7 +6106,7 @@
           "url": "https://www.pakbyte.pk/products/antec-f620-digital-pro-high-performance-cpu-air-cooler-with-temperature-display-white",
           "history": [
             12990,
-            12990,
+            12950,
             12950,
             12950,
             12950,
@@ -5325,7 +6132,7 @@
           "url": "https://www.pakbyte.pk/products/antec-f620-digital-pro-high-performance-cpu-air-cooler-with-temperature-display-black",
           "history": [
             12490,
-            12490,
+            12450,
             12450,
             12450,
             12450,
@@ -5351,7 +6158,7 @@
           "url": "https://www.pakbyte.pk/products/antec-f600-argb-cpu-air-cooler-black",
           "history": [
             8490,
-            8490,
+            8450,
             8450,
             8450,
             8450,
@@ -5377,7 +6184,7 @@
           "url": "https://www.pakbyte.pk/products/antec-f400-argb-cpu-air-cooler-white",
           "history": [
             5990,
-            5990,
+            5950,
             5950,
             5950,
             5950,
@@ -5403,7 +6210,7 @@
           "url": "https://www.pakbyte.pk/products/antec-f400-argb-cpu-air-cooler-black",
           "history": [
             5490,
-            5490,
+            5450,
             5450,
             5450,
             5450,
@@ -5429,7 +6236,7 @@
           "url": "https://www.pakbyte.pk/products/antec-a450-frgb-cpu-air-cooler",
           "history": [
             3690,
-            3690,
+            3449,
             3449,
             3449,
             3449,
@@ -5455,7 +6262,7 @@
           "url": "https://www.pakbyte.pk/products/antec-a35-frgb-cpu-air-cooler",
           "history": [
             2490,
-            2490,
+            2450,
             2450,
             2450,
             2450,
@@ -5481,7 +6288,7 @@
           "url": "https://www.pakbyte.pk/products/antec-ne1200-1200w-80-plus-platinum-atx-3-1-fully-modular-power-supply",
           "history": [
             44990,
-            44990,
+            44950,
             44950,
             44950,
             44950,
@@ -5507,7 +6314,7 @@
           "url": "https://www.pakbyte.pk/products/antec-neoeco-ne1000p-1000w-80-plus-platinum-atx-3-1-fully-modular-power-supply",
           "history": [
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5533,7 +6340,7 @@
           "url": "https://www.pakbyte.pk/products/antec-ne850-850w-80-plus-platinum-fully-modular-power-supply",
           "history": [
             34990,
-            34990,
+            34950,
             34950,
             34950,
             34950,
@@ -5559,7 +6366,7 @@
           "url": "https://www.pakbyte.pk/products/antec-gsk1200-1200w-80-plus-gold-atx-3-1-fully-modular-power-supply",
           "history": [
             44990,
-            44990,
+            44950,
             44950,
             44950,
             44950,
@@ -5585,7 +6392,7 @@
           "url": "https://www.pakbyte.pk/products/antec-gsk-atx-1000w-80-plus-gold-fully-modular-power-supply",
           "history": [
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5611,7 +6418,7 @@
           "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-white",
           "history": [
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5637,7 +6444,7 @@
           "url": "https://www.pakbyte.pk/products/antec-gsk-v2-850w-80-plus-gold-fully-modular-power-supply-black",
           "history": [
             30990,
-            30990,
+            30950,
             30950,
             30950,
             30950,
@@ -5663,7 +6470,7 @@
           "url": "https://www.pakbyte.pk/products/antec-gsk750-v2-atx-3-1-750w-full-modular-power-supply-black",
           "history": [
             26990,
-            26990,
+            26950,
             26950,
             26950,
             26950,
@@ -5689,7 +6496,7 @@
           "url": "https://www.pakbyte.pk/products/antec-mega1000w-fully-modular-power-supply",
           "history": [
             39990,
-            39990,
+            39950,
             39950,
             39950,
             39950,
@@ -5715,7 +6522,7 @@
           "url": "https://www.pakbyte.pk/products/antec-mega-850w-gold-80-plus-gold-fully-modular-power-supply",
           "history": [
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5741,7 +6548,7 @@
           "url": "https://www.pakbyte.pk/products/antec-csk1000-pro-1000w-atx3-1-bronze-80-plus-power-supply",
           "history": [
             29990,
-            29990,
+            29950,
             29950,
             29950,
             29950,
@@ -5767,7 +6574,7 @@
           "url": "https://www.pakbyte.pk/products/antec-csk850-pro-atx3-1-bronze-80-plus-power-supply",
           "history": [
             22990,
-            22990,
+            22950,
             22950,
             22950,
             22950,
@@ -5793,7 +6600,7 @@
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-black",
           "history": [
             18490,
-            18490,
+            18450,
             18450,
             18450,
             18450,
@@ -5819,7 +6626,7 @@
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-750w-80-plus-bronze-non-modular-power-supply-white",
           "history": [
             19490,
-            19490,
+            19450,
             19450,
             19450,
             19450,
@@ -5845,7 +6652,7 @@
           "url": "https://www.pakbyte.pk/products/antec-csk-dc-650w-80-plus-bronze-non-modular-power-supply",
           "history": [
             15490,
-            15490,
+            15450,
             15450,
             15450,
             15450,
@@ -5897,7 +6704,7 @@
           "url": "https://www.pakbyte.pk/products/antec-c5-curve-argb-mid-tower-atx-pc-case-black",
           "history": [
             33990,
-            33990,
+            33950,
             33950,
             33950,
             33950,
@@ -5923,7 +6730,7 @@
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-white",
           "history": [
             32990,
-            32990,
+            32950,
             32950,
             32950,
             32950,
@@ -5949,7 +6756,7 @@
           "url": "https://www.pakbyte.pk/products/antec-c5-argb-mid-tower-atx-pc-case-7-argb-pwm-fans-black",
           "history": [
             31990,
-            31990,
+            31950,
             31950,
             31950,
             31950,
@@ -5975,7 +6782,7 @@
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-atx-pc-case-white",
           "history": [
             27990,
-            27990,
+            27950,
             27950,
             27950,
             27950,
@@ -6001,7 +6808,7 @@
           "url": "https://www.pakbyte.pk/products/antec-c3-argb-mid-tower-pc-case-black",
           "history": [
             26990,
-            26990,
+            26950,
             26950,
             26950,
             26950,
@@ -6027,7 +6834,7 @@
           "url": "https://www.pakbyte.pk/products/antec-vx100m-argb-micro-atx-mini-tower-gaming-case-black",
           "history": [
             10490,
-            10490,
+            10450,
             10450,
             10450,
             10450,
@@ -6053,7 +6860,7 @@
           "url": "https://www.pakbyte.pk/products/antec-vcx20m-rgb-elite-matx-mini-tower-pc-case-black",
           "history": [
             10490,
-            10490,
+            10450,
             10450,
             10450,
             10450,
@@ -6079,7 +6886,7 @@
           "url": "https://www.pakbyte.pk/products/antec-vcx10m-rgb-matx-mini-tower-pc-case-black",
           "history": [
             9490,
-            9490,
+            9450,
             9450,
             9450,
             9450,
@@ -6461,8 +7268,8 @@
           "name": "Aula V9 Ultra Lightweight Tri-Mode Wireless Gaming Mouse - White",
           "brand": "Aula",
           "category": "mouse",
-          "price": 11990,
-          "oldPrice": null,
+          "price": 11450,
+          "oldPrice": 11990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-v9-ultra-lightweight-tri-mode-wireless-gaming-mouse-wh-price-in-pakistan-pakbyte.webp?v=1796902623",
@@ -6479,7 +7286,7 @@
             11990,
             11990,
             11990,
-            11990
+            11450
           ]
         },
         {
@@ -6513,8 +7320,8 @@
           "name": "AULA V9+ Tri-Mode Wireless Gaming Mouse - White",
           "brand": "AULA",
           "category": "mouse",
-          "price": 10350,
-          "oldPrice": null,
+          "price": 9950,
+          "oldPrice": 10350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-V9-Tri-Mode-Wireless-Gaming-Mouse-price-in-pakistan-pakbyte.webp?v=1796901855",
@@ -6531,7 +7338,7 @@
             10350,
             10350,
             10350,
-            10350
+            9950
           ]
         },
         {
@@ -6539,8 +7346,8 @@
           "name": "Aula SC900 Pro Wireless Gaming Mouse - Black",
           "brand": "Aula",
           "category": "mouse",
-          "price": 11850,
-          "oldPrice": null,
+          "price": 11450,
+          "oldPrice": 11850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc900-price-in-pakistan-pakbyte.webp?v=1796901605",
@@ -6557,7 +7364,7 @@
             11850,
             11850,
             11850,
-            11850
+            11450
           ]
         },
         {
@@ -6565,8 +7372,8 @@
           "name": "AULA SC380 Pro Tri-mode Lightweight Gaming Mouse – Black",
           "brand": "AULA",
           "category": "mouse",
-          "price": 5750,
-          "oldPrice": null,
+          "price": 5450,
+          "oldPrice": 5750,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc380pro-tri-mode-lightweight-gaming-mouse-bk-price-in-pakistan-pakbyte.webp?v=1766253573",
@@ -6583,7 +7390,7 @@
             5750,
             5750,
             5750,
-            5750
+            5450
           ]
         },
         {
@@ -6617,8 +7424,8 @@
           "name": "Aula SC580MAX Tri Mode Wireless Gaming Mouse - Black",
           "brand": "Aula",
           "category": "mouse",
-          "price": 6850,
-          "oldPrice": null,
+          "price": 6700,
+          "oldPrice": 6850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc580max-tri-mode-wireless-gaming-mouse-black-price-in-pakistan-pakbyte.webp?v=1796899776",
@@ -6635,7 +7442,7 @@
             6850,
             6850,
             6850,
-            6850
+            6700
           ]
         },
         {
@@ -6643,8 +7450,8 @@
           "name": "Aula SC620 2.4G/USB-C/BT Wireless Gaming Mouse - Black",
           "brand": "Aula",
           "category": "mouse",
-          "price": 4990,
-          "oldPrice": null,
+          "price": 4650,
+          "oldPrice": 4990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc620-price-in-pakistan-pakbyte_1.webp?v=1796899392",
@@ -6661,7 +7468,7 @@
             4990,
             4990,
             4990,
-            4990
+            4650
           ]
         },
         {
@@ -6747,8 +7554,8 @@
           "name": "AULA S100 Full-Size Mechanical Gaming Keyboard - Blue - Blue Switches",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 8450,
-          "oldPrice": null,
+          "price": 7950,
+          "oldPrice": 8450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-S100-PRO-Wireless-English-Keyboard-LIGHT-BLUE-Price-in-Pakistan-Pakbyte.webp?v=1796896854",
@@ -6765,7 +7572,7 @@
             8450,
             8450,
             8450,
-            8450
+            7950
           ]
         },
         {
@@ -6825,8 +7632,8 @@
           "name": "Aula A600 Wireless Gaming Headset - White",
           "brand": "Aula",
           "category": "headset",
-          "price": 9050,
-          "oldPrice": null,
+          "price": 8750,
+          "oldPrice": 9050,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-a600-wireless-gaming-headset-white-price-in-pakistan-pakbyte.webp?v=1796887342",
@@ -6843,7 +7650,7 @@
             9050,
             9050,
             9050,
-            9050
+            8750
           ]
         },
         {
@@ -6903,8 +7710,8 @@
           "name": "Aula S12 Optical Rainbow Backlit 4800DPI Wired Gaming Mouse - Black",
           "brand": "Aula",
           "category": "mouse",
-          "price": 1690,
-          "oldPrice": 1650,
+          "price": 1650,
+          "oldPrice": 1690,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s12-usb-wired-gaming-mouse-price-in-pakistan-pakbyte_1.webp?v=1796882131",
@@ -6920,8 +7727,8 @@
             1650,
             1650,
             1650,
-            1650,
-            1690
+            1690,
+            1650
           ]
         },
         {
@@ -6943,7 +7750,7 @@
             99990,
             99990,
             99990,
-            99990,
+            102999,
             102999,
             102999,
             102999,
@@ -6981,8 +7788,8 @@
           "name": "Aula MINI60 HE PRO Wireless Gaming Keyboard - White - Stormrise Magnetic Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 8850,
-          "oldPrice": null,
+          "price": 7950,
+          "oldPrice": 8850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-mini60-he-pro-price-in-pakistan-pakbyte_1_c8f5f818-4248-42eb-b7b7-87a9d56977ec.webp?v=1796813139",
@@ -6999,7 +7806,7 @@
             8850,
             8850,
             8850,
-            8850
+            7950
           ]
         },
         {
@@ -7085,8 +7892,8 @@
           "name": "AULA WIN60 HE Wired Magnetic Gaming Keyboard – Black Contour -  Wing Chun Magnetic Switch",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 9850,
-          "oldPrice": null,
+          "price": 9450,
+          "oldPrice": 9850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-WIN60-HE-Wired-Magnetic-Gaming-Keyboard-price-in-pakistan-pakbyte.webp?v=1796801428",
@@ -7103,7 +7910,7 @@
             9850,
             9850,
             9850,
-            9850
+            9450
           ]
         },
         {
@@ -7137,8 +7944,8 @@
           "name": "AULA L99 Smart-Screen Mechanical Gaming Keyboard - Blackstorm - Raindrop Switch",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 21850,
-          "oldPrice": null,
+          "price": 20950,
+          "oldPrice": 21850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-L99-Smart-Screen-Mechanical-Gaming-Keyboard-Blackstorm-price-in-pakistan-pakbyte_1.jpg?v=1796799285",
@@ -7155,7 +7962,7 @@
             21850,
             21850,
             21850,
-            21850
+            20950
           ]
         },
         {
@@ -7215,8 +8022,8 @@
           "name": "AULA F99 PRO Gasket-Mounted Triple-Mode Mechanical Keyboard - Black/Gray/Green - Star Vect",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 14950,
-          "oldPrice": null,
+          "price": 13950,
+          "oldPrice": 14950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F99-PRO-Gasket-Mounted-Triple-Mode-Mechanical-Keyboard-Star-Vector-Switch-Black-Green-Price-in-Pakistan-Pakbyte.jpg?v=1796796248",
@@ -7233,7 +8040,7 @@
             14950,
             14950,
             14950,
-            14950
+            13950
           ]
         },
         {
@@ -7267,8 +8074,8 @@
           "name": "Aula F99 PRO Wireless Gaming Hot Swappable Keyboard - Light Blue/White/Dark Purple - Greyw",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 14850,
-          "oldPrice": null,
+          "price": 13950,
+          "oldPrice": 14850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F99-Pro-Wireless-Mechanical-Gaming-Keyboard-Light-Blue-White-Dark-Purple-price-in-pakistan-pakbyte.webp?v=1796795525",
@@ -7285,7 +8092,7 @@
             14850,
             14850,
             14850,
-            14850
+            13950
           ]
         },
         {
@@ -7865,8 +8672,8 @@
           "name": "Aula F87 PRO V2 Wireless Gaming Keyboard - Glacier Blue - Star Vector Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 14350,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 14350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f87-pro-v2-price-in-pakistan-pakbyte-glacier-blue_1.webp?v=1796217737",
@@ -7883,7 +8690,7 @@
             14350,
             14350,
             14350,
-            14350
+            13450
           ]
         },
         {
@@ -7891,8 +8698,8 @@
           "name": "Aula F87 PRO V2 Wireless Gaming Keyboard - Gradient Grey - Greywood Switch V4",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 14350,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 14350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f87-pro-v2-wireless-gaming-keyboard-gradient-grey-price-in-pakistan-pakbyte_1.webp?v=1796215695",
@@ -7909,7 +8716,7 @@
             14350,
             14350,
             14350,
-            14350
+            13450
           ]
         },
         {
@@ -7917,8 +8724,8 @@
           "name": "Aula F87 Wireless Mechanical Keyboard – Gradient Grey Side Engraved – Greywood V4 Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13350,
-          "oldPrice": null,
+          "price": 12950,
+          "oldPrice": 13350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F87-Gradient-Gray-Keyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1796211377",
@@ -7935,7 +8742,7 @@
             13350,
             13350,
             13350,
-            13350
+            12950
           ]
         },
         {
@@ -7943,8 +8750,8 @@
           "name": "AULA F87 Wireless Tri-Mode Mechanical Keyboard - Sea Salt Blue - Greywood Switch V3",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 12450,
-          "oldPrice": null,
+          "price": 11450,
+          "oldPrice": 12450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F87-Wireless-mechanical-keyboard-price-in-pakistan-pakbyte.jpg?v=1796209080",
@@ -7961,7 +8768,7 @@
             12450,
             12450,
             12450,
-            12450
+            11450
           ]
         },
         {
@@ -7969,8 +8776,8 @@
           "name": "Aula F87 TKL Tri-Mode Side Engraved Keyboard - Gradient Blue - Greywood V4 Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13350,
-          "oldPrice": null,
+          "price": 12950,
+          "oldPrice": 13350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F87-wireless-mechanical-keyboard-price-in-pakistan_1.webp?v=1796191400",
@@ -7987,7 +8794,7 @@
             13350,
             13350,
             13350,
-            13350
+            12950
           ]
         },
         {
@@ -8047,8 +8854,8 @@
           "name": "Aula F75 Wireless Gaming Mechanical Keyboard - Cedar Green - Greywood Switch V3",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12150,
-          "oldPrice": null,
+          "price": 11950,
+          "oldPrice": 12150,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Cedar-Green-keyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1796132200",
@@ -8065,7 +8872,7 @@
             12150,
             12150,
             12150,
-            12150
+            11950
           ]
         },
         {
@@ -8177,8 +8984,8 @@
           "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Black Contour - Turquoise Swit",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 15350,
-          "oldPrice": null,
+          "price": 13950,
+          "oldPrice": 15350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-Leobog-HI75C-Pro-Mechanical-Gaming-Aluminum-Keyboard-Black-Contour--Turquoise-Switches-Price-in-Pakistan-Pakbyte.jpg?v=1796109079",
@@ -8195,7 +9002,7 @@
             15350,
             15350,
             15350,
-            15350
+            13950
           ]
         },
         {
@@ -8203,8 +9010,8 @@
           "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Vanilla Ice Cream - Star Vecto",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 16850,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 16850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-vanilla-keyboard-price-in-pakistan-pakbyte.webp?v=1796107052",
@@ -8221,7 +9028,7 @@
             16850,
             16850,
             16850,
-            16850
+            13450
           ]
         },
         {
@@ -8229,8 +9036,8 @@
           "name": "Aula Leobog HI75C Pro Mechanical Gaming Aluminum Keyboard - Baileys Irish Cream",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 17850,
-          "oldPrice": null,
+          "price": 13950,
+          "oldPrice": 17850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi75c-pro-mechanical-gaming-aluminum-keyboard-price-in-pakistan-pakbyte.webp?v=1796105026",
@@ -8247,7 +9054,7 @@
             17850,
             17850,
             17850,
-            17850
+            13950
           ]
         },
         {
@@ -8255,8 +9062,8 @@
           "name": "Aula Leobog HI65 Tri-Mode Mechanical Keyboard - Silent Cotton Candy Switch - Obsidian Blac",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 25850,
-          "oldPrice": null,
+          "price": 24450,
+          "oldPrice": 25850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi65-tri-mode-aluminum-gasket-mechanical-keyboard-price-in-pakistan-pakbyte_7.webp?v=1796027748",
@@ -8273,7 +9080,7 @@
             25850,
             25850,
             25850,
-            25850
+            24450
           ]
         },
         {
@@ -8281,8 +9088,8 @@
           "name": "Aula Leobog HI65 Tri-Mode Mechanical Keyboard - Stardust Purple - Jasper Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 25850,
-          "oldPrice": null,
+          "price": 24450,
+          "oldPrice": 25850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi65-tri-mode-aluminum-gasket-mechanical-keyboard-price-in-pakistan-pakbyte_3.webp?v=1796027169",
@@ -8299,7 +9106,7 @@
             25850,
             25850,
             25850,
-            25850
+            24450
           ]
         },
         {
@@ -8333,8 +9140,8 @@
           "name": "Aula Leobog AMG65 Gasket Mechanical Wireless Gaming Keyboard - Jasper Switch - Pink Meow S",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 21850,
-          "oldPrice": null,
+          "price": 19450,
+          "oldPrice": 21850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-hi65-tri-mode-aluminum-gasket-mechanical-keyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1795848245",
@@ -8351,7 +9158,7 @@
             21850,
             21850,
             21850,
-            21850
+            19450
           ]
         },
         {
@@ -8359,8 +9166,8 @@
           "name": "Aula LEOBOG AMG65  Dual Screen Mechanical Gaming Wireless Keyboard - Arctic Starlight - Ja",
           "brand": "Arctic",
           "category": "keyboard",
-          "price": 21850,
-          "oldPrice": null,
+          "price": 19450,
+          "oldPrice": 21850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-leobog-amg65-arctic-starlight-price-in-pakistan-pakbyte-1.jpg?v=1797798398",
@@ -8377,7 +9184,7 @@
             21850,
             21850,
             21850,
-            21850
+            19450
           ]
         },
         {
@@ -8815,7 +9622,7 @@
             104990,
             104990,
             104990,
-            104990,
+            102999,
             102999,
             102999,
             102999,
@@ -8867,7 +9674,7 @@
             74990,
             74990,
             74990,
-            74990,
+            74999,
             74999,
             74999,
             74999,
@@ -8893,7 +9700,7 @@
             74990,
             74990,
             74990,
-            74990,
+            74999,
             74999,
             74999,
             74999,
@@ -8945,7 +9752,7 @@
             56990,
             56990,
             56990,
-            56990,
+            56999,
             56999,
             56999,
             56999,
@@ -8971,7 +9778,7 @@
             55990,
             55990,
             55990,
-            55990,
+            55999,
             55999,
             55999,
             55999,
@@ -8997,7 +9804,7 @@
             229999,
             229999,
             229999,
-            229999,
+            249999,
             249999,
             249999,
             249999,
@@ -9205,7 +10012,7 @@
             19950,
             19950,
             19950,
-            19950,
+            19850,
             19850,
             19850,
             19850,
@@ -9407,7 +10214,7 @@
           "url": "https://www.pakbyte.pk/products/msi-mag-z890-tomahawk-wifi-ii-motherboard",
           "history": [
             120490,
-            120490,
+            127949,
             127949,
             127949,
             127949,
@@ -11455,7 +12262,7 @@
           "category": "case",
           "price": 22350,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/lian-li-b4-matx-compact-case-black-price-in-pakistan-pakbyte_1.webp?v=1793991981",
           "url": "https://www.pakbyte.pk/products/lian-li-b4-matx-mesh-compact-21-3l-micro-atx-pc-case-black",
@@ -13507,8 +14314,8 @@
           "name": "AULA F75 HE Hall Effect Tri-Mode Gaming Keyboard - Black/Grey - Dragon King Magnetic Switc",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 13950,
-          "oldPrice": null,
+          "price": 12850,
+          "oldPrice": 13950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-he-hall-effect-gaming-keyboard-black-grey-dragon-king-price-in-pakistan-pakbyte-1.jpg?v=1797851478",
@@ -13525,7 +14332,7 @@
             13950,
             13950,
             13950,
-            13950
+            12850
           ]
         },
         {
@@ -13611,8 +14418,8 @@
           "name": "Philips 32E1N1100L 100Hz FHD LCD Monitor",
           "brand": "Philips",
           "category": "monitor",
-          "price": 56950,
-          "oldPrice": null,
+          "price": 57950,
+          "oldPrice": 56950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Philips-32E1N1100L-FHD-Monitor-Price-in-Pakistan-Pakbyte.jpg?v=1792675008",
@@ -13629,7 +14436,7 @@
             56950,
             56950,
             56950,
-            56950
+            57950
           ]
         },
         {
@@ -14532,7 +15339,7 @@
             29999,
             29999,
             29999,
-            29999,
+            27499,
             27499,
             27499,
             27499,
@@ -14581,7 +15388,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b550m-a-pro-amd-am4-microatx-motherboard",
           "history": [
             28990,
-            28990,
+            29650,
             29650,
             29650,
             29650,
@@ -14729,9 +15536,9 @@
           "name": "Viewsonic CDE8614-2C 86\" 4K Commercial Display with Pro AV Integration",
           "brand": "Viewsonic",
           "category": "monitor",
-          "price": 564950,
-          "oldPrice": null,
-          "inStock": true,
+          "price": 509950,
+          "oldPrice": 564950,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Viewsonic-CDE8614-2C-Price-in-Pakistan-Pakbyte_1_2b62ceda-746a-4cbf-8be5-6395cd424cf6.webp?v=1791561624",
           "url": "https://www.pakbyte.pk/products/viewsonic-cde8614-2c-86-4k-commercial-display-with-pro-av-integration",
@@ -14747,7 +15554,7 @@
             564950,
             564950,
             564950,
-            564950
+            509950
           ]
         },
         {
@@ -14755,9 +15562,9 @@
           "name": "Viewsonic CDE7531-1C 75\" 4K Professional Commercial Display with Pro AV Integration",
           "brand": "Viewsonic",
           "category": "monitor",
-          "price": 429950,
-          "oldPrice": null,
-          "inStock": true,
+          "price": 409950,
+          "oldPrice": 429950,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Viewsonic-CDE7531-1C-Commercial-Display-Price-in-Pakistan-Pakbyte_1.webp?v=1791546897",
           "url": "https://www.pakbyte.pk/products/viewsonic-cde7531-1c-75-4k-professional-commercial-display-with-pro-av-integration",
@@ -14773,7 +15580,7 @@
             429950,
             429950,
             429950,
-            429950
+            409950
           ]
         },
         {
@@ -14807,8 +15614,8 @@
           "name": "AOC 22B40HM 21.45′ Full HD VA Gaming Monitor",
           "brand": "AOC",
           "category": "monitor",
-          "price": 21750,
-          "oldPrice": null,
+          "price": 22750,
+          "oldPrice": 21750,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aoc-22b40hm-monitor-price-in-pakistan-pakbyte_1.webp?v=1791441065",
@@ -14825,7 +15632,7 @@
             21750,
             21750,
             21750,
-            21750
+            22750
           ]
         },
         {
@@ -15197,8 +16004,8 @@
           "name": "Aula F87 Mechanical Wireless Keyboard - Black/Cyan/Blue - Greywood Switch V4",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12450,
-          "oldPrice": null,
+          "price": 11950,
+          "oldPrice": 12450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f87-pro-black-price-in-pakistan-pakbyte.webp?v=1790663951",
@@ -15215,7 +16022,7 @@
             12450,
             12450,
             12450,
-            12450
+            11950
           ]
         },
         {
@@ -15249,8 +16056,8 @@
           "name": "AULA F87 Tri-Mode Mechanical Gaming Keyboard - Black/Dark Blue/Orange - Graywood Switch V3",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 12490,
-          "oldPrice": null,
+          "price": 11450,
+          "oldPrice": 12490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F87-Wireless-keyboard-price-in-pakistan-pakbyte_1.webp?v=1790662668",
@@ -15267,7 +16074,7 @@
             12490,
             12490,
             12490,
-            12490
+            11450
           ]
         },
         {
@@ -15301,8 +16108,8 @@
           "name": "Aula F75 Wireless Gaming Mechanical Keyboard - Retro White Panel - Milk White Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12990,
-          "oldPrice": null,
+          "price": 11350,
+          "oldPrice": 12990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Wireless-Gaming-Keyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1790661271",
@@ -15319,7 +16126,7 @@
             12990,
             12990,
             12990,
-            12990
+            11350
           ]
         },
         {
@@ -15327,8 +16134,8 @@
           "name": "AULA F75 Tri-Mode Mechanical Gaming Keyboard - Black Panel + Black/Dark Gray - Milk White ",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 11450,
-          "oldPrice": null,
+          "price": 10950,
+          "oldPrice": 11450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F75-Tri-Mode-Mechanical-Gaming-Keyboard-Price-in-Pakistan_2.webp?v=1790660770",
@@ -15345,7 +16152,7 @@
             11450,
             11450,
             11450,
-            11450
+            10950
           ]
         },
         {
@@ -15379,8 +16186,8 @@
           "name": "AULA F87 Pro V2 Side Engraved Tri-Mode Mechanical Gaming Keyboard - Black Frosted - Leobog",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 15850,
-          "oldPrice": null,
+          "price": 15450,
+          "oldPrice": 15850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F87-Pro-V2-Side-Engraved-GamingKeyboard-Price-in-Pakistan-Pakbyte_1.webp?v=1790611748",
@@ -15397,7 +16204,7 @@
             15850,
             15850,
             15850,
-            15850
+            15450
           ]
         },
         {
@@ -15405,8 +16212,8 @@
           "name": "AULA F99 Pro Side Engraved V3 Tri-Mode Mechanical Gaming Keyboard - Gradient Grey - Nimbus",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 15850,
-          "oldPrice": null,
+          "price": 14950,
+          "oldPrice": 15850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F99-Pro-Gradient-Grey-Side-Engraved-Nimbus-Switch-V3-Price-in-Pakistan-Pakbyte_1.webp?v=1790610462",
@@ -15423,7 +16230,7 @@
             15850,
             15850,
             15850,
-            15850
+            14950
           ]
         },
         {
@@ -15483,8 +16290,8 @@
           "name": "Aula S500 Mechanical Wired Keyboard - Light Blue/Light Grey/Dark Blue - Blue Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 4650,
-          "oldPrice": null,
+          "price": 4350,
+          "oldPrice": 4650,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-s500-mechanical-gaming-keyboard-price-in-pakistan-pakbyte.webp?v=1790606866",
@@ -15501,7 +16308,7 @@
             4650,
             4650,
             4650,
-            4650
+            4350
           ]
         },
         {
@@ -16003,8 +16810,8 @@
           "name": "AULA A700 Wireless Gaming Headset with 7.1 Surround Sound - Black/Grey",
           "brand": "AULA",
           "category": "headset",
-          "price": 10850,
-          "oldPrice": null,
+          "price": 10450,
+          "oldPrice": 10850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-A700-wireless-gaming-headset-prce-in-pakistan-pakbyte_1.jpg?v=1789672056",
@@ -16021,7 +16828,7 @@
             10850,
             10850,
             10850,
-            10850
+            10450
           ]
         },
         {
@@ -16029,8 +16836,8 @@
           "name": "Aula G7 Wireless Gaming Headset - Black",
           "brand": "Aula",
           "category": "headset",
-          "price": 6050,
-          "oldPrice": null,
+          "price": 5650,
+          "oldPrice": 6050,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-g7-price-in-pakistan-pakbyte_1.webp?v=1789671800",
@@ -16047,7 +16854,7 @@
             6050,
             6050,
             6050,
-            6050
+            5650
           ]
         },
         {
@@ -16055,8 +16862,8 @@
           "name": "AULA G7 Wireless Gaming Headset - White",
           "brand": "AULA",
           "category": "headset",
-          "price": 6050,
-          "oldPrice": null,
+          "price": 5750,
+          "oldPrice": 6050,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-G7-Wireless-Gaming-Headset-White-Price-in-Pakistan-Pakbyte_1.webp?v=1789671333",
@@ -16073,7 +16880,7 @@
             6050,
             6050,
             6050,
-            6050
+            5750
           ]
         },
         {
@@ -16081,9 +16888,9 @@
           "name": "Aula G7 Pro Wireless Gaming Headset with 7.1 Surround Sound - White",
           "brand": "Aula",
           "category": "headset",
-          "price": 8490,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 8350,
+          "oldPrice": 8490,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-g7-pro-price-in-pakistan-pakbyte_1.webp?v=1789670833",
           "url": "https://www.pakbyte.pk/products/aula-g7-pro-wireless-gaming-headset-with-7-1-surround-sound-white",
@@ -16099,7 +16906,7 @@
             8490,
             8490,
             8490,
-            8490
+            8350
           ]
         },
         {
@@ -16393,15 +17200,14 @@
           "name": "Aula F75 Gasket 75% Wireless Hot Swappable Mechanical Gaming Keyboard - White Contour - St",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 15999,
-          "oldPrice": null,
+          "price": 12750,
+          "oldPrice": 15999,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-white-contour-price-in-pakistan-Pakbyte.webp?v=1789629072",
           "url": "https://www.pakbyte.pk/products/aula-f75-gasket-mechanical-keyboard-white-contour-star-vector-switches",
           "history": [
             12350,
-            12350,
             15999,
             15999,
             15999,
@@ -16411,7 +17217,8 @@
             15999,
             15999,
             15999,
-            15999
+            15999,
+            12750
           ]
         },
         {
@@ -17849,8 +18656,8 @@
           "name": "ViewSonic VA27G1-H 27\" 144Hz FHD Gaming Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 35950,
-          "oldPrice": null,
+          "price": 36950,
+          "oldPrice": 35950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/viewsonic-va27g1-h-price-in-pakistan-pakbyte_1.webp?v=1787121379",
@@ -17867,7 +18674,7 @@
             35950,
             35950,
             35950,
-            35950
+            36950
           ]
         },
         {
@@ -18473,8 +19280,8 @@
           "name": "Aula F87 PRO V2 Keyboard – Star Vector Switches – White Contours",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 14350,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 14350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-F87-PRO-V2-Keyboard-White-Price-in-Pakistan-Pakbyte_1.webp?v=1785482148",
@@ -18491,7 +19298,7 @@
             14350,
             14350,
             14350,
-            14350
+            13450
           ]
         },
         {
@@ -19774,7 +20581,7 @@
           "brand": "Gigabyte",
           "category": "gpu",
           "price": 169999,
-          "oldPrice": 129990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gigabyte-geforce-rtx-5060-eagle-max-oc-8gb-gddr7-graphics-card-price-in-pakistan-pakbyte.webp?v=1784734515",
@@ -19790,7 +20597,7 @@
             129990,
             129990,
             129990,
-            129990,
+            169999,
             169999
           ]
         },
@@ -23291,7 +24098,7 @@
           "url": "https://www.pakbyte.pk/products/msi-z890-gaming-plus-wifi6e-motherboard",
           "history": [
             97990,
-            97990,
+            97450,
             97450,
             97450,
             97450,
@@ -23343,7 +24150,7 @@
           "url": "https://www.pakbyte.pk/products/msi-z790-wifi-project-zero-gaming-motherboard",
           "history": [
             81990,
-            81990,
+            81949,
             81949,
             81949,
             81949,
@@ -23369,7 +24176,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-h610m-s-ddr5-motherboard",
           "history": [
             24990,
-            24990,
+            26450,
             26450,
             26450,
             26450,
@@ -23933,8 +24740,8 @@
           "name": "Cougar Poseidon Vistek Pro ARGB 3.95-inch IPS LCD 360mm Liquid CPU Cooler - White",
           "brand": "Cougar",
           "category": "cooler",
-          "price": 29850,
-          "oldPrice": null,
+          "price": 23950,
+          "oldPrice": 29850,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cougar-poseidon-vistek-pro-argb-360-price-in-pakistan-pakbyte_5.webp?v=1783103428",
@@ -23951,7 +24758,7 @@
             29850,
             29850,
             29850,
-            29850
+            23950
           ]
         },
         {
@@ -24519,7 +25326,7 @@
             7990,
             7990,
             7990,
-            7990,
+            7900,
             7900,
             7900,
             7900,
@@ -24545,7 +25352,7 @@
             7590,
             7590,
             7590,
-            7590,
+            7500,
             7500,
             7500,
             7500,
@@ -24571,7 +25378,7 @@
             9590,
             9590,
             9590,
-            9590,
+            9500,
             9500,
             9500,
             9500,
@@ -24597,7 +25404,7 @@
             3790,
             3790,
             3790,
-            3790,
+            3700,
             3700,
             3700,
             3700,
@@ -24649,7 +25456,7 @@
             68390,
             68390,
             68390,
-            68390,
+            68350,
             68350,
             68350,
             68350,
@@ -24843,8 +25650,8 @@
           "name": "Logitech MK250 Bluetooth Wireless Mouse and Keyboard - Graphite",
           "brand": "Logitech",
           "category": "keyboard",
-          "price": 5990,
-          "oldPrice": null,
+          "price": 5750,
+          "oldPrice": 5990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/logitech-mk250-price-in-pakistan-pakbyte_1.webp?v=1781939993",
@@ -24861,7 +25668,7 @@
             5990,
             5990,
             5990,
-            5990
+            5750
           ]
         },
         {
@@ -24869,8 +25676,8 @@
           "name": "Logitech G PRO X SUPERLIGHT 2 SE Wireless Gaming Mouse - Black",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 28490,
-          "oldPrice": null,
+          "price": 27950,
+          "oldPrice": 28490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-superlight2-SE-wireless-mouse-price-in-pakistan-pakbyte_1.webp?v=1781872604",
@@ -24887,7 +25694,7 @@
             28490,
             28490,
             28490,
-            28490
+            27950
           ]
         },
         {
@@ -26131,7 +26938,7 @@
             74990,
             74990,
             74990,
-            74990,
+            74999,
             74999,
             74999,
             74999,
@@ -26183,7 +26990,7 @@
             74990,
             74990,
             74990,
-            74990,
+            74999,
             74999,
             74999,
             74999,
@@ -26282,7 +27089,7 @@
           "history": [
             40990,
             40990,
-            40990,
+            37849,
             37849,
             37849,
             37849,
@@ -27729,8 +28536,8 @@
           "name": "Aula Hero68 HE Wired Mechanical Keyboard - White Contour - Black King Magnetic Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12450,
-          "oldPrice": null,
+          "price": 11950,
+          "oldPrice": 12450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-68-he-price-in-pakistan-pakbyte_1.webp?v=1778415041",
@@ -27747,7 +28554,7 @@
             12450,
             12450,
             12450,
-            12450
+            11950
           ]
         },
         {
@@ -27755,8 +28562,8 @@
           "name": "AULA WIN68 HE Gaming Keyboard - Black - Gray Wood Magnetic Switches",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 7750,
-          "oldPrice": null,
+          "price": 7550,
+          "oldPrice": 7750,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/AULA-WIN68HE-Black-Price-in-pakistan-pakbyte.jpg?v=1778414397",
@@ -27773,7 +28580,7 @@
             7750,
             7750,
             7750,
-            7750
+            7550
           ]
         },
         {
@@ -27859,8 +28666,8 @@
           "name": "Aula F99 PRO Wireless Gaming Keyboard - Comic Star Vector Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 16450,
-          "oldPrice": null,
+          "price": 15450,
+          "oldPrice": 16450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f99-pro-price-in-pakistan-pakbyte_1.webp?v=1778411259",
@@ -27877,7 +28684,7 @@
             16450,
             16450,
             16450,
-            16450
+            15450
           ]
         },
         {
@@ -28041,8 +28848,8 @@
           "name": "AULA F75 HE Tri-Mode Gaming Keyboard - White Contour - Black King Magnetic Switch",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 13950,
-          "oldPrice": null,
+          "price": 12550,
+          "oldPrice": 13950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-white-contour-price-in-pakistan-pakbyte_1.webp?v=1778402103",
@@ -28059,7 +28866,7 @@
             13950,
             13950,
             13950,
-            13950
+            12550
           ]
         },
         {
@@ -28093,8 +28900,8 @@
           "name": "Aula F75 Gasket 75% Wireless Gaming Keyboard - Sea Salt Blue Graywood V3 Switch",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 12450,
-          "oldPrice": null,
+          "price": 11950,
+          "oldPrice": 12450,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Aula-F75-Gasket--Wireless-Gaming-Keyboard-Sea-Salt-Blue-Price-in-Pakistan-Pakbyte_1.jpg?v=1778400396",
@@ -28111,7 +28918,7 @@
             12450,
             12450,
             12450,
-            12450
+            11950
           ]
         },
         {
@@ -29003,8 +29810,8 @@
           "name": "AOC AG326UZD 31.5 inch 4K UHD 240Hz, QD-OLED Panel Monitor",
           "brand": "AOC",
           "category": "monitor",
-          "price": 271950,
-          "oldPrice": null,
+          "price": 268950,
+          "oldPrice": 271950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aoc-ag326uzd-price-in-pakistan-pakbyte_1.webp?v=1777303798",
@@ -29021,7 +29828,7 @@
             271950,
             271950,
             271950,
-            271950
+            268950
           ]
         },
         {
@@ -29081,8 +29888,8 @@
           "name": "Philips 322E1CB 32\" FHD, VA, 100Hz, 1ms MPRT, Adaptive-Sync Curved LCD Monitor",
           "brand": "Philips",
           "category": "monitor",
-          "price": 64950,
-          "oldPrice": null,
+          "price": 61950,
+          "oldPrice": 64950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Philips-32E1CB-100hz-monitor-price-in-pakistan-pakbyte_5.webp?v=1777273740",
@@ -29099,7 +29906,7 @@
             64950,
             64950,
             64950,
-            64950
+            61950
           ]
         },
         {
@@ -29142,7 +29949,7 @@
           "history": [
             41790,
             41790,
-            41790,
+            38450,
             38450,
             38450,
             38450,
@@ -29168,7 +29975,7 @@
           "history": [
             35790,
             35790,
-            35790,
+            32449,
             32449,
             32449,
             32449,
@@ -29939,9 +30746,9 @@
           "name": "KZ EDX Pro X in Ear Earphone IEMs Single Dynamic Driver Wired Gaming Earbud - Black",
           "brand": "KZ",
           "category": "headset",
-          "price": 2990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 2950,
+          "oldPrice": 2990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/kz-edx-pro-x-iem-earphones-black-mic-price-in-pakistan-pakbyte_1_52320ffa-0755-4df2-a7b8-41af8873370a.jpg?v=1776269139",
           "url": "https://www.pakbyte.pk/products/kz-edx-pro-x-in-ear-earphone-iems-single-dynamic-driver-wired-gaming-earbud-black",
@@ -29957,7 +30764,7 @@
             2990,
             2990,
             2990,
-            2990
+            2950
           ]
         },
         {
@@ -30225,8 +31032,8 @@
           "name": "KZ Duonic USB-C Headphones with Microphone",
           "brand": "KZ",
           "category": "headset",
-          "price": 6990,
-          "oldPrice": null,
+          "price": 6950,
+          "oldPrice": 6990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/kz-duonic-USB-price-in-pakistan-pakbyte_1.webp?v=1776076886",
@@ -30243,7 +31050,7 @@
             6990,
             6990,
             6990,
-            6990
+            6950
           ]
         },
         {
@@ -30251,9 +31058,9 @@
           "name": "KZ Duonic with 3.5mm Mic in-Ear Monitor Headphones",
           "brand": "KZ",
           "category": "monitor",
-          "price": 5990,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 5950,
+          "oldPrice": 5990,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/kz-duonic-price-in-pakistan-pakbyte_1.webp?v=1776076596",
           "url": "https://www.pakbyte.pk/products/kz-duonic-with-3-5mm-mic-in-ear-monitor-headphones",
@@ -30269,7 +31076,7 @@
             5990,
             5990,
             5990,
-            5990
+            5950
           ]
         },
         {
@@ -30702,7 +31509,7 @@
           "history": [
             50990,
             50990,
-            50990,
+            49750,
             49750,
             49750,
             49750,
@@ -30728,7 +31535,7 @@
           "history": [
             47990,
             47990,
-            47990,
+            46750,
             46750,
             46750,
             46750,
@@ -30780,7 +31587,7 @@
           "history": [
             35990,
             35990,
-            35990,
+            34750,
             34750,
             34750,
             34750,
@@ -30806,7 +31613,7 @@
           "history": [
             30990,
             30990,
-            30990,
+            29750,
             29750,
             29750,
             29750,
@@ -31785,8 +32592,8 @@
           "name": "Logitech G PRO X Superlight 2 SE Wireless Gaming Mouse",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 28490,
-          "oldPrice": null,
+          "price": 27950,
+          "oldPrice": 28490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G-Pro-X-Superlight-2-SE-price-in-pakistan-pakbyte_1.jpg?v=1774365243",
@@ -31803,7 +32610,7 @@
             28490,
             28490,
             28490,
-            28490
+            27950
           ]
         },
         {
@@ -34385,8 +35192,8 @@
           "name": "ViewSonic LDC027-180-0365IP All-in-One LED Displays LDC Series",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 7499950,
-          "oldPrice": null,
+          "price": 7199950,
+          "oldPrice": 7499950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ViewSonic-LDC027-180-0365IP-All-in-One-LED-Displays-LDC-Series-Price-in-Pakistan-Pakbyte.webp?v=1773412142",
@@ -34403,7 +35210,7 @@
             7499950,
             7499950,
             7499950,
-            7499950
+            7199950
           ]
         },
         {
@@ -35061,8 +35868,8 @@
           "name": "GameOn GOES22FHD120IPS 22\", 120Hz Full HD Monitor - Black",
           "brand": "GameOn",
           "category": "monitor",
-          "price": 24750,
-          "oldPrice": null,
+          "price": 23950,
+          "oldPrice": 24750,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/gameon-goes22fhd120ips-price-in-pakistan-pakbyte_1.webp?v=1773225961",
@@ -35079,7 +35886,7 @@
             24750,
             24750,
             24750,
-            24750
+            23950
           ]
         },
         {
@@ -36240,7 +37047,7 @@
           "history": [
             26990,
             26990,
-            26990,
+            25750,
             25750,
             25750,
             25750,
@@ -36292,7 +37099,7 @@
           "history": [
             22990,
             22990,
-            22990,
+            21750,
             21750,
             21750,
             21750,
@@ -36474,7 +37281,7 @@
           "history": [
             20990,
             20990,
-            20990,
+            19750,
             19750,
             19750,
             19750,
@@ -38163,7 +38970,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-a620am-b-evo-ddr5-amd-am5-microatx-motherboard",
           "history": [
             31490,
-            31490,
+            31350,
             31350,
             31350,
             31350,
@@ -38215,7 +39022,7 @@
           "url": "https://www.pakbyte.pk/products/msi-x870e-gaming-plus-wifi-atx-motherboard",
           "history": [
             104990,
-            104990,
+            104949,
             104949,
             104949,
             104949,
@@ -42705,8 +43512,8 @@
           "name": "AULA F75 Max Wireless Keyboard with TFT Screen and Knob - Glacier White - Reaper Switches",
           "brand": "AULA",
           "category": "keyboard",
-          "price": 13550,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 13550,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-max-wireless-keyboard-glacier-white-price-in-pakistan-pakbyte-2.webp?v=1768578749",
@@ -42723,7 +43530,7 @@
             13550,
             13550,
             13550,
-            13550
+            13450
           ]
         },
         {
@@ -45001,7 +45808,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b760m-gaming-plus-wifi-ddr5-intel-12-13-14th-gen-microatx-motherboard",
           "history": [
             48490,
-            48490,
+            55949,
             55949,
             55949,
             55949,
@@ -46588,7 +47395,7 @@
           "history": [
             18790,
             18790,
-            18790,
+            18750,
             18750,
             18750,
             18750,
@@ -46614,7 +47421,7 @@
           "history": [
             49790,
             49790,
-            49790,
+            49750,
             49750,
             49750,
             49750,
@@ -46666,7 +47473,7 @@
           "history": [
             44790,
             44790,
-            44790,
+            39750,
             39750,
             39750,
             39750,
@@ -47004,7 +47811,7 @@
           "history": [
             10790,
             10790,
-            10790,
+            8749,
             8749,
             8749,
             8749,
@@ -47056,7 +47863,7 @@
           "history": [
             1290,
             1290,
-            1290,
+            1449,
             1449,
             1449,
             1449,
@@ -47082,7 +47889,7 @@
           "history": [
             2190,
             2190,
-            2190,
+            1930,
             1930,
             1930,
             1930,
@@ -47108,7 +47915,7 @@
           "history": [
             22790,
             22790,
-            22790,
+            14750,
             14750,
             14750,
             14750,
@@ -47134,7 +47941,7 @@
           "history": [
             22790,
             22790,
-            22790,
+            14750,
             14750,
             14750,
             14750,
@@ -47177,9 +47984,9 @@
           "name": "Aula Hero 84 HE 75% Mechanical Hall Effect Magnetic Switches Keyboard - White Contour",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 16490,
-          "oldPrice": null,
-          "inStock": false,
+          "price": 13350,
+          "oldPrice": 16490,
+          "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-84-he-price-in-pakistan-pakbyte_7.webp?v=1766312157",
           "url": "https://www.pakbyte.pk/products/aula-hero-84-he-75-mechanical-hall-effect-magnetic-switches-keyboard-white-contour",
@@ -47195,7 +48002,7 @@
             16490,
             16490,
             16490,
-            16490
+            13350
           ]
         },
         {
@@ -47255,8 +48062,8 @@
           "name": "Aula HERO68 HE Wired Mechanical Keyboard – White - Meteor Magnetic Switches",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 10990,
-          "oldPrice": null,
+          "price": 10850,
+          "oldPrice": 10990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-hero-68-he-keyboard-price-in-pakistan-white-price-in-pakistan-pakbyte_2.webp?v=1766310758",
@@ -47273,7 +48080,7 @@
             10990,
             10990,
             10990,
-            10990
+            10850
           ]
         },
         {
@@ -47749,8 +48556,8 @@
           "name": "Aula F75 Wireless 75% Gasket Hot Swappable Side Engraved Custom Keyboard - Gradient Gray  ",
           "brand": "Aula",
           "category": "keyboard",
-          "price": 13650,
-          "oldPrice": null,
+          "price": 13450,
+          "oldPrice": 13650,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-f75-gradient-gray-keyboard-price-in-pakistan-pakbyte_1.jpg?v=1766254202",
@@ -47767,7 +48574,7 @@
             13650,
             13650,
             13650,
-            13650
+            13450
           ]
         },
         {
@@ -47775,8 +48582,8 @@
           "name": "AULA SC380 Pro Tri-mode Lightweight Gaming Mouse – White",
           "brand": "AULA",
           "category": "mouse",
-          "price": 5750,
-          "oldPrice": null,
+          "price": 5450,
+          "oldPrice": 5750,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aula-sc380pro-tri-mode-lightweight-gaming-mouse-wh-price-in-pakistan-pakbyte.webp?v=1766253254",
@@ -47793,7 +48600,7 @@
             5750,
             5750,
             5750,
-            5750
+            5450
           ]
         },
         {
@@ -49609,7 +50416,7 @@
             85990,
             85990,
             85990,
-            85990,
+            85850,
             85850,
             85850,
             85850,
@@ -50904,7 +51711,7 @@
           "history": [
             53790,
             53790,
-            53790,
+            47249,
             47249,
             47249,
             47249,
@@ -50930,7 +51737,7 @@
           "history": [
             46790,
             46790,
-            46790,
+            38249,
             38249,
             38249,
             38249,
@@ -50956,7 +51763,7 @@
           "history": [
             24790,
             24790,
-            24790,
+            23450,
             23450,
             23450,
             23450,
@@ -50982,7 +51789,7 @@
           "history": [
             20790,
             20790,
-            20790,
+            19850,
             19850,
             19850,
             19850,
@@ -51008,7 +51815,7 @@
           "history": [
             24790,
             24790,
-            24790,
+            23450,
             23450,
             23450,
             23450,
@@ -51034,7 +51841,7 @@
           "history": [
             20790,
             20790,
-            20790,
+            19850,
             19850,
             19850,
             19850,
@@ -51164,7 +51971,7 @@
           "history": [
             36990,
             36990,
-            36990,
+            35249,
             35249,
             35249,
             35249,
@@ -51268,7 +52075,7 @@
           "history": [
             20290,
             20290,
-            20290,
+            20249,
             20249,
             20249,
             20249,
@@ -51346,7 +52153,7 @@
           "history": [
             5190,
             5190,
-            5190,
+            4249,
             4249,
             4249,
             4249,
@@ -51372,7 +52179,7 @@
           "history": [
             8190,
             8190,
-            8190,
+            6249,
             6249,
             6249,
             6249,
@@ -52040,7 +52847,7 @@
           "brand": "Adata",
           "category": "ram",
           "price": 29999,
-          "oldPrice": 28990,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/adata-premier_16gb-ddr4_3200_u-dimm_memory-price-in-pakistan.jpg?v=1765210364",
@@ -52056,7 +52863,7 @@
             28990,
             28990,
             28990,
-            28990,
+            29999,
             29999
           ]
         },
@@ -53989,8 +54796,8 @@
           "name": "Viewsonic CDE4314-2C 43\" 4K Commercial Display with Pro AV Integration",
           "brand": "Viewsonic",
           "category": "monitor",
-          "price": 198949,
-          "oldPrice": null,
+          "price": 169950,
+          "oldPrice": 198949,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Viewsonic-CDE4314-2C-43-4K-Commercial-Display-with-Pro-AV-Integration-Price-in-Pakistan-Pakbyte_4.webp?v=1764755520",
@@ -54007,7 +54814,7 @@
             198949,
             198949,
             198949,
-            198949
+            169950
           ]
         },
         {
@@ -55713,7 +56520,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b850-gaming-plus-wifi6e-ddr5-motherboard",
           "history": [
             67990,
-            67990,
+            67850,
             67850,
             67850,
             67850,
@@ -55739,7 +56546,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-b850-s-wifi6e-ddr5-motherboard",
           "history": [
             54990,
-            54990,
+            58350,
             58350,
             58350,
             58350,
@@ -57447,8 +58254,8 @@
           "name": "Logitech G304 HERO Lightspeed Wireless Gaming Mouse - White",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 7499,
-          "oldPrice": null,
+          "price": 6949,
+          "oldPrice": 7499,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/logitech-g304-lightspeed-white-gaming-mouse-price-in-pakistan-pakbyte_1.jpg?v=1763213136",
@@ -57465,7 +58272,7 @@
             7499,
             7499,
             7499,
-            7499
+            6949
           ]
         },
         {
@@ -57473,8 +58280,8 @@
           "name": "Logitech G304 HERO Lightspeed Wireless Gaming Mouse - Black",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 7290,
-          "oldPrice": null,
+          "price": 6950,
+          "oldPrice": 7290,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/logitech-g304-lightspeed-black-gaming-mouse-price-in-pakistan-pakbyte_1.jpg?v=1763213059",
@@ -57491,7 +58298,7 @@
             7290,
             7290,
             7290,
-            7290
+            6950
           ]
         },
         {
@@ -58964,7 +59771,7 @@
           "history": [
             99990,
             99990,
-            99990,
+            87750,
             87750,
             87750,
             87750,
@@ -59068,7 +59875,7 @@
           "history": [
             51990,
             51990,
-            51990,
+            47350,
             47350,
             47350,
             47350,
@@ -59094,7 +59901,7 @@
           "history": [
             37490,
             37490,
-            37490,
+            34350,
             34350,
             34350,
             34350,
@@ -59146,7 +59953,7 @@
           "history": [
             57990,
             57990,
-            57990,
+            54449,
             54449,
             54449,
             54449,
@@ -60589,6 +61396,21 @@
           ]
         },
         {
+          "id": "pakbyte_300358e9",
+          "name": "FGG MadLions MAD68 HE PRO RGB 60% Wired Magnetic Switch Gaming Keyboard",
+          "brand": "FGG",
+          "category": "keyboard",
+          "price": 10949,
+          "oldPrice": null,
+          "inStock": false,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/madlions-mad68-he-pro-black-price-in-pakistan-pakbyte_1.webp?v=1761345285",
+          "url": "https://www.pakbyte.pk/products/fgg-madlions-mad68-he-pro-rgb-60-wired-magnetic-switch-gaming-keyboard",
+          "history": [
+            10949
+          ]
+        },
+        {
           "id": "pakbyte_dde55b00",
           "name": "FGG Madlions MAD60 HE Flagship V2 60% Wired, Magnetic Switch Gaming Keyboard - White",
           "brand": "FGG",
@@ -61083,6 +61905,21 @@
           ]
         },
         {
+          "id": "pakbyte_243bce37",
+          "name": "Ease 8GB 3200MHz DDR4 SO-DIMM Laptop Memory",
+          "brand": "EASE",
+          "category": "ram",
+          "price": 5250,
+          "oldPrice": null,
+          "inStock": false,
+          "lowStock": false,
+          "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/ease-8gb-3200mhz-laptop-ram-price-in-pakistan-pakbyte.jpg?v=1761130528",
+          "url": "https://www.pakbyte.pk/products/ease-8gb-3200mhz-ddr4-so-dimm-laptop-memory",
+          "history": [
+            5250
+          ]
+        },
+        {
           "id": "pakbyte_30177083",
           "name": "Ease EM512M2 512GB M.2 NVMe SSD",
           "brand": "EASE",
@@ -61244,7 +62081,7 @@
           "brand": "XPG",
           "category": "ram",
           "price": 67990,
-          "oldPrice": 60490,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/xpg-d35g-rgb-white-price-in-pakistan-pakbyte_1.webp?v=1760695184",
@@ -61260,7 +62097,7 @@
             60490,
             60490,
             60490,
-            60490,
+            67990,
             67990
           ]
         },
@@ -61277,7 +62114,7 @@
           "url": "https://www.pakbyte.pk/products/xpg-spectrix-d35g-rgb-32gb-2x16gb-3200mhz-c16-ddr4-desktop-memory-black",
           "history": [
             60490,
-            60490,
+            67490,
             67490,
             67490,
             67490,
@@ -64059,7 +64896,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b760-gaming-plus-wifi-gaming-motherboard",
           "history": [
             49490,
-            49490,
+            58949,
             58949,
             58949,
             58949,
@@ -66041,7 +66878,7 @@
             109990,
             109990,
             109990,
-            109990,
+            109999,
             109999,
             109999,
             109999,
@@ -66093,7 +66930,7 @@
             74990,
             74990,
             74990,
-            74990,
+            74999,
             74999,
             74999,
             74999,
@@ -66171,7 +67008,7 @@
             56990,
             56990,
             56990,
-            56990,
+            56999,
             56999,
             56999,
             56999,
@@ -66197,7 +67034,7 @@
             55990,
             55990,
             55990,
-            55990,
+            55999,
             55999,
             55999,
             55999,
@@ -67341,7 +68178,7 @@
             19990,
             19990,
             19990,
-            19990,
+            19900,
             19900,
             19900,
             19900,
@@ -67367,7 +68204,7 @@
             53990,
             53990,
             53990,
-            53990,
+            53850,
             53850,
             53850,
             53850,
@@ -71643,8 +72480,8 @@
           "name": "AOC C27G4ZE 27\" 280Hz, FHD Curved Ultra-Fast Gaming Monitor",
           "brand": "AOC",
           "category": "monitor",
-          "price": 57950,
-          "oldPrice": null,
+          "price": 58949,
+          "oldPrice": 57950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/aoc-c27g4ze-monitor-price-in-pakistan_1.jpg?v=1753853680",
@@ -71661,7 +72498,7 @@
             57950,
             57950,
             57950,
-            57950
+            58949
           ]
         },
         {
@@ -73595,7 +74432,7 @@
           "category": "case",
           "price": 40850,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Lian-Li-O11-Vision-Compact-ATX-Mid-Tower-Gaming-Case-White-PakByte-Computers-26336992657475.jpg?v=1753669720",
           "url": "https://www.pakbyte.pk/products/lian-li-o11-vision-compact-atx-mid-tower-gaming-case-white",
@@ -73647,7 +74484,7 @@
           "category": "case",
           "price": 23850,
           "oldPrice": null,
-          "inStock": true,
+          "inStock": false,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Lian-Li-Lancool-207-Compact-ATX-RGB-Computer-Case-White-PakByte-Computers-26336965394499.jpg?v=1753669732",
           "url": "https://www.pakbyte.pk/products/lian-li-lancool-207-compact-atx-rgb-computer-case-white",
@@ -74381,7 +75218,7 @@
           "url": "https://www.pakbyte.pk/products/glorious-model-d-forge-wireless-gaming-mouse-skyline-blue-pink",
           "history": [
             17999,
-            17999,
+            12999,
             12999,
             12999,
             12999,
@@ -81089,7 +81926,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-b760m-e-ddr5-intel-12-13-14th-gen-microatx-motherboard",
           "history": [
             29490,
-            29490,
+            31350,
             31350,
             31350,
             31350,
@@ -83551,8 +84388,8 @@
           "name": "Zidli Magnetic Power ZGH05-C 7.1 Wired USB Gaming Headset - Orange",
           "brand": "Zidli",
           "category": "headset",
-          "price": 8490,
-          "oldPrice": null,
+          "price": 7650,
+          "oldPrice": 8490,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Zidli-Magnetic-Power-ZGH05-C-Gaming-Headset-Wired-USB-Interface-7-1-Orange-PakByte-Computers-25911879270467.jpg?v=1753671629",
@@ -83569,7 +84406,7 @@
             8490,
             8490,
             8490,
-            8490
+            7650
           ]
         },
         {
@@ -84929,8 +85766,8 @@
           "name": "Cougar APOLAR 120 ARGB Forward Blade Fan 3 Fan Pack - Black",
           "brand": "Cougar",
           "category": "cooler",
-          "price": 15350,
-          "oldPrice": null,
+          "price": 11450,
+          "oldPrice": 15350,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/cougar-apolar-120-argb-3-fan-pack-black-price-in-pakistan-pakbyte_1.jpg?v=1755572770",
@@ -84947,7 +85784,7 @@
             15350,
             15350,
             15350,
-            15350
+            11450
           ]
         },
         {
@@ -88583,7 +89420,7 @@
             7990,
             7990,
             7990,
-            7990,
+            7900,
             7900,
             7900,
             7900,
@@ -88609,7 +89446,7 @@
             7499,
             7499,
             7499,
-            7499,
+            7400,
             7400,
             7400,
             7400,
@@ -88635,7 +89472,7 @@
             10490,
             10490,
             10490,
-            10490,
+            9400,
             9400,
             9400,
             9400,
@@ -89115,8 +89952,8 @@
           "name": "Logitech Pebble Mouse 2 M350s Slim Bluetooth Wireless Mouse - Tonal Graphite",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 6299,
-          "oldPrice": null,
+          "price": 6449,
+          "oldPrice": 6299,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-Pebble-Mouse-2-M350s-Slim-Bluetooth-Wireless-Mouse-Tonal-Graphite-PakByte-Computers-25788233089091.jpg?v=1753672795",
@@ -89133,7 +89970,7 @@
             6299,
             6299,
             6299,
-            6299
+            6449
           ]
         },
         {
@@ -89141,8 +89978,8 @@
           "name": "Logitech Pebble Mouse 2 M350s Slim Bluetooth Wireless Mouse – Tonal White",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 5399,
-          "oldPrice": null,
+          "price": 5299,
+          "oldPrice": 5399,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-Pebble-Mouse-2-M350s-Slim-Bluetooth-Wireless-Mouse-Tonal-White-PakByte-Computers-25788232269891.webp?v=1753672811",
@@ -89159,7 +89996,7 @@
             5399,
             5399,
             5399,
-            5399
+            5299
           ]
         },
         {
@@ -94531,7 +95368,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b450m-a-pro-max-ii-proseries-motherboard",
           "history": [
             22990,
-            22990,
+            22850,
             22850,
             22850,
             22850,
@@ -104393,6 +105230,7 @@
             7190,
             7190,
             7190,
+            7190,
             7190
           ]
         },
@@ -105559,7 +106397,7 @@
             17990,
             17990,
             17990,
-            17990,
+            17900,
             17900,
             17900,
             17900,
@@ -105611,7 +106449,7 @@
             13490,
             13490,
             13490,
-            13490,
+            13900,
             13900,
             13900,
             13900,
@@ -106039,8 +106877,8 @@
           "name": "Logitech M221 Silent Wireless Mouse – Charcoal",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 3240,
-          "oldPrice": null,
+          "price": 3199,
+          "oldPrice": 3240,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-M221-Silent-Wireless-Mouse-Charcoal-PakByte-Computers-25232454221891.webp?v=1753676767",
@@ -106057,7 +106895,7 @@
             3240,
             3240,
             3240,
-            3240
+            3199
           ]
         },
         {
@@ -106385,7 +107223,7 @@
           "url": "https://www.pakbyte.pk/products/xp-pen-innovator-16-graphic-drawing-tablet-display",
           "history": [
             89990,
-            89990,
+            88990,
             88990,
             88990,
             88990,
@@ -110051,7 +110889,7 @@
           "url": "https://www.pakbyte.pk/products/msi-b760m-bomber-wifi-ddr5-intel-12-13-14th-gen-microatx-motheboard",
           "history": [
             39990,
-            39990,
+            42350,
             42350,
             42350,
             42350,
@@ -110130,7 +110968,7 @@
           "history": [
             88999,
             88999,
-            88999,
+            85949,
             85949,
             85949,
             85949,
@@ -110181,7 +111019,7 @@
           "url": "https://www.pakbyte.pk/products/msi-a520m-a-pro-amd-am4-microatx-motherboard",
           "history": [
             21490,
-            21490,
+            24350,
             24350,
             24350,
             24350,
@@ -110207,7 +111045,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-b550m-pro-vdh-wifi-micro-atx-amd-motherboard",
           "history": [
             34990,
-            34990,
+            34450,
             34450,
             34450,
             34450,
@@ -110233,7 +111071,7 @@
           "url": "https://www.pakbyte.pk/products/msi-pro-b650m-b-ddr5-amd-am5-microatx-motherboard",
           "history": [
             32490,
-            32490,
+            32350,
             32350,
             32350,
             32350,
@@ -110291,7 +111129,7 @@
             175850,
             175850,
             175850,
-            175850,
+            114999,
             114999,
             114999,
             114999,
@@ -110889,7 +111727,7 @@
             16450,
             16450,
             16450,
-            16450,
+            16400,
             16400,
             16400,
             16400,
@@ -110915,7 +111753,7 @@
             9450,
             9450,
             9450,
-            9450,
+            9400,
             9400,
             9400,
             9400,
@@ -110967,7 +111805,7 @@
             4490,
             4490,
             4490,
-            4490,
+            4900,
             4900,
             4900,
             4900,
@@ -112834,7 +113672,7 @@
           "history": [
             50790,
             50790,
-            50790,
+            39750,
             39750,
             39750,
             39750,
@@ -112860,7 +113698,7 @@
           "history": [
             55790,
             55790,
-            55790,
+            52750,
             52750,
             52750,
             52750,
@@ -128387,7 +129225,7 @@
             63990,
             63990,
             63990,
-            63990,
+            67990,
             67990,
             67990,
             67990,
@@ -128841,8 +129679,8 @@
           "name": "Philips 27E1N5600HE - 75Hz 2K 1440p QHD IPS 27\" LCD Monitor",
           "brand": "Philips",
           "category": "monitor",
-          "price": 87950,
-          "oldPrice": null,
+          "price": 84950,
+          "oldPrice": 87950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/PHILIPS-27E1N5600HE-27-with-Windows-Hello-Webcam-LCD-monitor-PakByte-Computers-24397647577155.webp?v=1753680585",
@@ -128859,7 +129697,7 @@
             87950,
             87950,
             87950,
-            87950
+            84950
           ]
         },
         {
@@ -133391,8 +134229,8 @@
           "name": "ViewSonic TD2423 24\" 1080p 75Hz VA IR Touch Monitor",
           "brand": "ViewSonic",
           "category": "monitor",
-          "price": 84950,
-          "oldPrice": null,
+          "price": 81950,
+          "oldPrice": 84950,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/VIEWSONIC-TD2423-24-IR-Touch-Monitor-PakByte-Computers-24397567230019.webp?v=1753681340",
@@ -133409,7 +134247,7 @@
             84950,
             84950,
             84950,
-            84950
+            81950
           ]
         },
         {
@@ -137525,8 +138363,8 @@
           "name": "Logitech G102 Lightsync RGB Gaming Mouse - White",
           "brand": "Logitech",
           "category": "mouse",
-          "price": 4990,
-          "oldPrice": null,
+          "price": 4920,
+          "oldPrice": 4990,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-G102-Lightsync-RGB-Gaming-Mouse-White-PakByte-Computers-24397452509251.webp?v=1753682187",
@@ -137543,7 +138381,7 @@
             4990,
             4990,
             4990,
-            4990
+            4920
           ]
         },
         {
@@ -139163,8 +140001,8 @@
           "name": "Logitech MK270R Wireless Keyboard and Mouse Combo",
           "brand": "Logitech",
           "category": "keyboard",
-          "price": 6599,
-          "oldPrice": null,
+          "price": 7049,
+          "oldPrice": 6599,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK270R-Wireless-Keyboard-and-Mouse-Combo-PakByte-Computers-24397395624003.jpg?v=1753682620",
@@ -139181,7 +140019,7 @@
             6599,
             6599,
             6599,
-            6599
+            7049
           ]
         },
         {
@@ -139397,8 +140235,8 @@
           "name": "Logitech MK275 Wireless Keyboard and Mouse Combo",
           "brand": "Logitech",
           "category": "keyboard",
-          "price": 6440,
-          "oldPrice": null,
+          "price": 5950,
+          "oldPrice": 6440,
           "inStock": true,
           "lowStock": false,
           "img": "https://cdn.shopify.com/s/files/1/0589/8049/9523/files/Logitech-MK275-Wireless-Keyboard-and-Mouse-Combo-PakByte-Computers-24397395066947.jpg?v=1753682633",
@@ -139415,7 +140253,7 @@
             6440,
             6440,
             6440,
-            6440
+            5950
           ]
         },
         {
@@ -162633,6 +163471,21 @@
       "verified": true,
       "products": [
         {
+          "id": "rbtechgames_b1a39127",
+          "name": "MSI GeForce RTX 3060 Ventus 2X 12GB OC Graphics Card &#8211; USED",
+          "brand": "MSI",
+          "category": "gpu",
+          "price": 124999,
+          "oldPrice": null,
+          "inStock": true,
+          "lowStock": false,
+          "img": "https://rbtechngames.com/wp-content/uploads/2024/09/rbtech_msi_rtx_3060_ventus_2x_oc.png",
+          "url": "https://rbtechngames.com/product/msi-geforce-rtx-3060-ventus-2x-12gb-oc-graphics-card-used",
+          "history": [
+            124999
+          ]
+        },
+        {
           "id": "rbtechgames_5ee7865e",
           "name": "Lenovo Legion Pro 5 (16IRX8), Intel Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 4060, 16&#8",
           "brand": "Intel",
@@ -162644,6 +163497,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/61kLryrqdtL._AC_SL1200_.jpg",
           "url": "https://rbtechngames.com/product/lenovo-legion-pro-5-16irx8-intel-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-4060-16-qhd-ips-165hz-display-onyx-grey-used",
           "history": [
+            342999,
             342999
           ]
         },
@@ -162659,6 +163513,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2025/01/02_fa507_2_2.jpg",
           "url": "https://rbtechngames.com/product/asus-tuf-gaming-a15-fa507uv-bs71-cb-amd-ryzen-7-8845hs-32gb-ram-1tb-ssd-rtx-4060-15-6-fhd-144hz-ips-display-mecha-grey-used",
           "history": [
+            322999,
             322999
           ]
         },
@@ -162674,6 +163529,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/05/rbtech_msi_pro_b650m-b.png",
           "url": "https://rbtechngames.com/product/msi-pro-b650m-b-ddr5-am5-gaming-motherboard-used",
           "history": [
+            23499,
             23499,
             23499,
             23499,
@@ -162700,6 +163556,7 @@
             39499,
             39499,
             39499,
+            39499,
             39499
           ]
         },
@@ -162715,6 +163572,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2023/10/rbtech_asus_prime_B760M-A_wifi.png",
           "url": "https://rbtechngames.com/product/asus-prime-b760m-a-wifi-ddr5-m-atx-motherboard-used",
           "history": [
+            32499,
             32499,
             32499,
             32499,
@@ -162744,6 +163602,7 @@
             16499,
             16499,
             16499,
+            16499,
             16499
           ]
         },
@@ -162759,6 +163618,7 @@
           "img": "https://rbtechngames.com/wp-content/uploads/2024/10/rbtech_gigabyte_x870e_aorus_elite_wifi7.webp",
           "url": "https://rbtechngames.com/product/gigabyte-x870e-aorus-elite-wifi7-atx-am5-ddr5-gaming-motherboard-open-box",
           "history": [
+            84999,
             84999,
             84999,
             84999,
@@ -162856,7 +163716,7 @@
           "brand": "ASUS",
           "category": "gpu",
           "price": 194999,
-          "oldPrice": 199999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/12/rbtech_asus_dual_rx_9060_xt_white.webp",
@@ -162872,7 +163732,7 @@
             199999,
             199999,
             199999,
-            199999,
+            194999,
             194999
           ]
         },
@@ -163186,32 +164046,6 @@
             314999,
             314999,
             314999
-          ]
-        },
-        {
-          "id": "rbtechgames_ac82bef5",
-          "name": "Zotac Gaming GeForce RTX 4070 Ti Trinity 12GB Graphics Card &#8211; REFURB",
-          "brand": "Zotac",
-          "category": "gpu",
-          "price": 224999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2023/03/rbtech_zotac_rtx4070ti_1.webp",
-          "url": "https://rbtechngames.com/product/zotac-gaming-geforce-rtx-4070-ti-trinity-12gb-graphics-card-refurb",
-          "history": [
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999,
-            224999
           ]
         },
         {
@@ -165403,8 +166237,8 @@
           "name": "SteelSeries QCK Cloth Gaming Mouse Pad &#8211; Large (Black/White)",
           "brand": "SteelSeries",
           "category": "mouse",
-          "price": 5499,
-          "oldPrice": null,
+          "price": 6499,
+          "oldPrice": 5499,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2026/10/rbtech_steelseries_qck_cloth_large_black.webp",
@@ -165421,7 +166255,7 @@
             5499,
             5499,
             5499,
-            5499
+            6499
           ]
         },
         {
@@ -168285,32 +169119,6 @@
           ]
         },
         {
-          "id": "rbtechgames_9a1511ab",
-          "name": "Rapoo V1L Gaming Mouse Pad &#8211; Black",
-          "brand": "Rapoo",
-          "category": "mouse",
-          "price": 2499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2026/04/rbtech_rapoo_v1l.jpg",
-          "url": "https://rbtechngames.com/product/rapoo-v1l-gaming-mouse-pad-black",
-          "history": [
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499,
-            2499
-          ]
-        },
-        {
           "id": "rbtechgames_edccb4b8",
           "name": "Rapoo E9550L Multi-Device Wireless Keyboard &#8211; Black/White",
           "brand": "Rapoo",
@@ -169273,32 +170081,6 @@
           ]
         },
         {
-          "id": "rbtechgames_4f1ebaf9",
-          "name": "ZOTAC GAMING Twin Edge GeForce RTX 4060 Ti 16GB &#8211; REFURB",
-          "brand": "Zotac",
-          "category": "gpu",
-          "price": 159999,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2024/03/rbtech_zotac_twin_edge_rtx_4060TI_16GB.jpg",
-          "url": "https://rbtechngames.com/product/zotac-gaming-twin-edge-geforce-rtx-4060-ti-16gb-refurb",
-          "history": [
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999,
-            159999
-          ]
-        },
-        {
           "id": "rbtechgames_d9dbb81f",
           "name": "ZOTAC GAMING GeForce RTX 4060 8GB Twin Edge &#8211; REFURB",
           "brand": "Zotac",
@@ -169330,7 +170112,7 @@
           "brand": "ASUS",
           "category": "gpu",
           "price": 699999,
-          "oldPrice": 749999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/12/rbtech_asus_rog_astral_rtx_5080_16gb_oc_white.png",
@@ -169346,7 +170128,7 @@
             749999,
             749999,
             749999,
-            749999,
+            699999,
             699999
           ]
         },
@@ -170630,7 +171412,7 @@
           "brand": "Zotac",
           "category": "gpu",
           "price": 599999,
-          "oldPrice": 649999,
+          "oldPrice": null,
           "inStock": true,
           "lowStock": false,
           "img": "https://rbtechngames.com/wp-content/uploads/2025/04/rbtech_zotac_rtx_5080_solid_core_oc_16gb.jpg",
@@ -170646,7 +171428,7 @@
             649999,
             649999,
             649999,
-            649999,
+            599999,
             599999
           ]
         },
@@ -170778,32 +171560,6 @@
             299999,
             299999,
             299999
-          ]
-        },
-        {
-          "id": "rbtechgames_d583685a",
-          "name": "Lexar 16GB (1x16GB) 3200MHz DDR4 Memory",
-          "brand": "Lexar",
-          "category": "ram",
-          "price": 31499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2025/03/rbtech_lexar_16gb.webp",
-          "url": "https://rbtechngames.com/product/lexar-16gb-1x16gb-3200mhz-ddr4-memory",
-          "history": [
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499,
-            31499
           ]
         },
         {
@@ -171922,32 +172678,6 @@
             26999,
             26999,
             26999
-          ]
-        },
-        {
-          "id": "rbtechgames_dd8948c5",
-          "name": "ASUS ROG Falchion Ace M602 65% Compact Gaming Keyboard &#8211; Black (NX Red Switches with",
-          "brand": "ASUS",
-          "category": "keyboard",
-          "price": 28499,
-          "oldPrice": null,
-          "inStock": true,
-          "lowStock": false,
-          "img": "https://rbtechngames.com/wp-content/uploads/2024/05/rbtech_asus_rog_falchion_ace_m602.png",
-          "url": "https://rbtechngames.com/product/asus-rog-falchion-ace-m602-65-compact-gaming-keyboard-black-nx-red-switches-with-abs-keycaps",
-          "history": [
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499,
-            28499
           ]
         },
         {
